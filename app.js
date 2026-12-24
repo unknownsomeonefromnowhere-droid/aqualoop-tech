@@ -105,22 +105,6 @@ $('recovery').addEventListener('input',showWaterSplit);
 window.addEventListener('pageshow',showWaterSplit);
 showWaterSplit();
 
-const capacityResults=[
- [86.123758,86.110755,'The first wash clears the model’s threshold. Physical checks would still be required before reloading.'],
- [81.260205,81.245274,'Both results clear the threshold. Using unrounded values, the modeled gap is 0.015 percentage points.'],
- [78.657005,78.641617,'Both results fall below the threshold. This model would retire the beads before a fourth batch.']
-];
-const washes=[...document.querySelectorAll('[data-wash]')];
-for(const button of washes)button.onclick=()=>{
- const [lit,dark,conclusion]=capacityResults[Number(button.dataset.wash)-1];
- for(const b of washes)b.setAttribute('aria-pressed',String(b===button));
- for(const [id,n] of Object.entries({lit,dark})){
-  $(id).textContent=n.toFixed(2)+'%';
-  $(id+'Bar').style.width=n+'%';
- }
- $('interpret').textContent=conclusion;
-};
-
 // Two qualitative views of the same liquid. The dispersed symbols stay in place.
 const skimmer=document.querySelector('.skim');
 for (const button of skimmer.querySelectorAll('button')) button.addEventListener('click',()=>{
@@ -139,36 +123,3 @@ function showNotes(){
 window.addEventListener('hashchange',showNotes);
 window.addEventListener('load',showNotes);
 document.querySelectorAll('a[href="#methods"]').forEach(a=>a.addEventListener('click',()=>{$('methods').open=true}));
-
-const pairedLife={"400":{"Dark":[5,5],"Original":[5,5],"Half":[5,5],"Three quarters":[5,5],"Benchmark":[5,5]},"414":{"Dark":[5,5],"Original":[5,5],"Half":[5,5],"Three quarters":[5,5],"Benchmark":[5,5]},"415":{"Dark":[4,4],"Original":[5,5],"Half":[5,5],"Three quarters":[5,5],"Benchmark":[5,5]},"425":{"Dark":[4,4],"Original":[4,4],"Half":[4,4],"Three quarters":[4,4],"Benchmark":[4,4]},"450":{"Dark":[4,4],"Original":[4,4],"Half":[4,4],"Three quarters":[4,4],"Benchmark":[4,4]},"460":{"Dark":[4,4],"Original":[4,4],"Half":[4,4],"Three quarters":[4,4],"Benchmark":[4,4]},"463":{"Dark":[4,4],"Original":[4,4],"Half":[4,4],"Three quarters":[4,4],"Benchmark":[4,4]},"463.2":{"Dark":[3,3],"Original":[4,4],"Half":[4,4],"Three quarters":[4,4],"Benchmark":[4,4]},"463.4":{"Dark":[3,3],"Original":[4,4],"Half":[3,3],"Three quarters":[4,4],"Benchmark":[4,4]},"464":{"Dark":[3,3],"Original":[3,3],"Half":[3,3],"Three quarters":[3,3],"Benchmark":[3,3]},"475":{"Dark":[3,3],"Original":[3,3],"Half":[3,3],"Three quarters":[3,3],"Benchmark":[3,3]},"490":{"Dark":[3,3],"Original":[3,3],"Half":[3,3],"Three quarters":[3,3],"Benchmark":[3,3]},"500":{"Dark":[3,3],"Original":[3,3],"Half":[3,3],"Three quarters":[3,3],"Benchmark":[3,3]},"505":{"Dark":[3,3],"Original":[3,3],"Half":[3,3],"Three quarters":[3,3],"Benchmark":[3,3]},"509":{"Dark":[3,2],"Original":[3,2],"Half":[3,2],"Three quarters":[3,2],"Benchmark":[3,2]},"509.9":{"Dark":[3,2],"Original":[3,2],"Half":[3,2],"Three quarters":[3,2],"Benchmark":[3,2]},"509.95":{"Dark":[2,2],"Original":[3,2],"Half":[3,2],"Three quarters":[3,2],"Benchmark":[3,2]},"510":{"Dark":[2,2],"Original":[2,2],"Half":[2,2],"Three quarters":[2,2],"Benchmark":[3,2]},"511":{"Dark":[2,2],"Original":[2,2],"Half":[2,2],"Three quarters":[2,2],"Benchmark":[2,2]},"525":{"Dark":[2,2],"Original":[2,2],"Half":[2,2],"Three quarters":[2,2],"Benchmark":[2,2]},"550":{"Dark":[2,2],"Original":[2,2],"Half":[2,2],"Three quarters":[2,2],"Benchmark":[2,2]},"560.4":{"Dark":[1,1],"Original":[2,1],"Half":[2,1],"Three quarters":[2,1],"Benchmark":[2,1]},"561":{"Dark":[1,1],"Original":[1,1],"Half":[1,1],"Three quarters":[1,1],"Benchmark":[1,1]},"575":{"Dark":[1,1],"Original":[1,1],"Half":[1,1],"Three quarters":[1,1],"Benchmark":[1,1]},"600":{"Dark":[1,1],"Original":[1,1],"Half":[1,1],"Three quarters":[1,1],"Benchmark":[1,1]}};
-function showLife(){
- const k=$('loadset').value, rate=$('photocap').value, reserve=$('extraReserve').checked?1:0;
- const on=pairedLife[k][rate][reserve],off=pairedLife[k].Dark[reserve],d=on-off;
- $('life-delta').textContent=d?'+'+d:'0';
- $('life-unit').textContent=d===1?'extra batch with UV':'extra batches with UV';
- for(const [key,n] of [['On',on],['Off',off]]){
-  $('total'+key).textContent=n+(n===1?' use':' uses');
-  Array.from($('live'+key).children).forEach((el,i)=>el.classList.toggle('filled',i<n));
- }
- const times=n=>n===1?'0 reuses':n===2?'1 reuse':(n-1)+' reuses';
- $('reuse-summary').textContent=times(on)+' with UV and '+times(off)+' without.';
- let note='The beads need to capture '+(Number(k)*66*.30*(reserve?1.01:1)/1000).toFixed(3)+' g in oxygen equivalents'+(reserve?' including the reserve.':' per batch.');
- if(d)note+=' The apparent gain occurs near a cutoff and still needs testing.';
- if(k==='510'){
-  if(reserve)note='A 1% reserve requires another 100.98 mg of capacity. Neither pack has that margin after two washes, even at the optimistic rate.';
-  else if(d)note='After two washes the lit pack clears a 10,098 mg load by only 0.49 mg. The dark pack falls 2.09 mg short. Try a 1% reserve or 75% of the benchmark. Either change removes the extra reuse.';
-  else note='At this rate, both packs fall short of the next load after two washes. Only the optimistic rate clears it, by less than 1 mg.';
- }else if(k==='500'){
-  note=rate==='Original'?'After three washes, UV adds about 1.83 mg of capacity in oxygen equivalents. The pack still falls about 567 mg short of a fourth batch before any reserve.':'Even at the optimistic rate, the pack falls below 80% of fresh capacity per dry gram after the third wash. Neither pack qualifies for a fourth batch.';
- }else if(k==='463.2'&&rate==='Original')note='After three washes, 80.008% with UV and 79.993% without fall on opposite sides of our 80% cutoff. Both packs cover the load. The gain depends on this tiny difference.';
- else if(k==='464')note='Both packs stop after three batches. Moving just 0.8 mg/L from 463.2 to 464 removes the apparent extra use.';
- else if(k==='600')note='Even after the first wash, neither pack can cover the next 11.88 g load. Both would need replacing after one use.';
- $('life-note').textContent=note;
-}
-for(const id of ['loadset','photocap','extraReserve'])$(id).addEventListener('change',showLife);
-function setLife(k,rate){
- $('loadset').value=k;$('photocap').value=rate;$('extraReserve').checked=false;showLife();
-}
-$('trial510').addEventListener('click',()=>setLife('510','Benchmark'));
-$('life-reset').addEventListener('click',()=>setLife('500','Original'));
-showLife();

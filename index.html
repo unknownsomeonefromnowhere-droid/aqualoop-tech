@@ -19,8 +19,8 @@
 <link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="assets/dm-sans.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/instrument-serif.woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=4">
-<script defer src="app.js?v=4"></script>
+<link rel="stylesheet" href="style.css?v=5">
+<script defer src="app.js?v=5"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true"><defs>
@@ -70,7 +70,7 @@
 <p>We want schools to treat food liquids on site and use the same carbon for several batches. To earn a place in a busy kitchen, the extra treatment has to justify the water and staff time it takes.</p>
 <details class="team-roles"><summary>Our team and what guides us</summary>
 <p>Two project leads coordinate the design, model the equipment and study the carbon. Two teammates focus on water treatment and the light-assisted wash. Our business lead works with one project lead on interviews, costs and visual design.</p>
-<p>We value staff experience and honest reporting. That means asking the people who clean the equipment what needs to change, and sharing results that challenge our ideas, like the <a href="#research">small predicted effect of UV light</a>.</p>
+<p>We want to learn from the people who clean the equipment and report what our models can and cannot tell us. One example is <a href="#lifetime">whether UV helps a pack last longer</a>.</p>
 </details>
 </div>
 <figure class="skim" data-skim="before" aria-label="Interactive illustration of cafeteria wastewater">
@@ -152,53 +152,43 @@
 <p class="fineprint">Proposed composition by dry mass</p>
 <button class="button outline" data-view="6"><svg class="icon" aria-hidden="true"><use href="#cube"/></svg>Rotate the bead</button></div>
 </div></section>
-<section id="research"><div class="wrap chapter research-layout">
-<div class="research-copy"><p class="eyebrow">Simulation results</p>
-<h2>Can we use the<br> beads <em>again?</em></h2>
-<p>Picking up the beads is only half the test. How much can they still capture? We modeled a single pack over three washes. Both tests use the same six cells with titanium dioxide. Only the light changes.</p>
-<p>At our reference load, both packs qualify for three batches. After the third wash, even the lit pack falls below both reuse limits. Each dry gram retains 78.66% of its original capacity, and the whole pack has 9.33 g left for a load of 9.90 g.</p>
+<section id="research" aria-labelledby="research-title"><div class="wrap chapter research-layout">
+<div class="research-copy"><p class="eyebrow">Photocatalysis</p>
+<h2 id="research-title">How could light<br> <em>help the beads?</em></h2>
+<p>When we wash the beads, some organic molecules leave the carbon pores and cross a membrane. Inside the six cells, UV light activates titanium dioxide suspended in water. It can then break down some of those molecules.</p>
+<p>Keeping their concentration low in the cells could draw more molecules out of the beads, freeing up space for the next batch.</p>
+<p>Our goal is one extra reuse across a range of cafeteria wastewater samples, with the same water quality each time.</p>
 <button class="text-link" data-view="2"><svg class="icon" aria-hidden="true"><use href="#cube"/></svg>Explore the membrane cell</button>
 </div>
 <div class="capacity">
-<h3>How much capacity remains?</h3>
-<div class="wash-select" role="group" aria-label="Select a simulated wash">
-<button data-wash="1" aria-pressed="false">Wash 1</button><button data-wash="2" aria-pressed="true">Wash 2</button><button data-wash="3" aria-pressed="false">Wash 3</button></div>
-<div aria-live="polite" aria-atomic="true">
-<div class="cap-row"><span>UV on</span><strong id="lit">81.26%</strong></div>
-<div class="cap-bar" aria-hidden="true"><i id="litBar" style="width:81.26%"></i></div>
-<div class="cap-row"><span>UV off</span><strong id="dark">81.25%</strong></div>
-<div class="cap-bar gray" aria-hidden="true"><i id="darkBar" style="width:81.25%"></i></div>
-<p class="key">80% minimum for further checks</p>
-<p id="interpret">Both results clear the threshold. Using unrounded values, the modeled gap is 0.015 percentage points.</p>
-</div>
-<p class="caption">Fixed reference case at 500 mg/L soluble chemical oxygen demand (COD). Percentages show capacity per dry gram relative to fresh beads. Water quality needs a separate test.</p>
-<a class="note-link" href="#methods">See assumptions and model data</a>
+<h3>What we plan to test</h3>
+<ol class="wash-ideas"><li><span aria-hidden="true">01</span><div><h4>Help organics leave the pores</h4><p>Compare steady flow with short pulses of wash water to see which releases more trapped material without damaging the beads.</p></div></li>
+<li><span aria-hidden="true">02</span><div><h4>Spread the light evenly</h4><p>Measure UV exposure across all six cells and adjust the lamp spacing to reduce shadows.</p></div></li>
+<li><span aria-hidden="true">03</span><div><h4>Keep oxygen available</h4><p>Test gentle aeration inside each cell and check whether it helps the catalyst break down more dissolved organics.</p></div></li>
+</ol>
 </div></div></section>
 <section id="lifetime" aria-labelledby="life-title">
 <div class="wrap chapter lifegrid">
 <div class="lifeinfo">
 <p class="eyebrow">Bead life · Simulation</p>
-<h2 id="life-title">Does light add<br> <em>another batch?</em></h2>
-<p>Light could help a pack last longer. If a pollutant leaves the carbon and crosses the membrane, UV-activated titanium dioxide can break it down. That could help more molecules leave the beads.</p>
-<p>At <strong>500 mg/L</strong>, our model allows two reuses with or without UV. At <strong>510 mg/L</strong>, an optimistic reaction rate allows <strong>two reuses with UV and one in darkness</strong>. A 1% capacity reserve erases that advantage.</p>
-<p>We have yet to test our beads. An extra reuse would count only if the same pack meets the same water quality target again without fresh beads.</p>
-<div class="life-downloads"><a class="text-link" href="assets/V55-rate-scenarios.csv" download><svg class="icon" aria-hidden="true"><use href="#download"/></svg>125 rate scenarios <small>CSV</small></a>
-<a class="text-link" href="assets/V55-UV-site.csv" download><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Original 25 cases <small>CSV</small></a></div>
+<h2 id="life-title">How many times<br> <em>can we reuse a pack?</em></h2>
+<p>We count a reuse when the same beads treat another batch without a top-up. <strong>Two reuses mean three batches</strong>, including the first.</p>
+<p>Our model requires at least <strong>80% of the original adsorption capacity per dry gram</strong> and enough capacity across the whole pack for the next batch.</p>
+<p>Before reusing real beads, we would also check for damage, test for residues and verify that the water meets the same target.</p>
+<a class="text-link" href="#methods">How we compare the washes <span aria-hidden="true">↓</span></a>
 </div>
 <div class="lifechart">
-<div class="life-choices"><button type="button" id="trial510">Try 510 mg/L</button><button type="button" id="life-reset">Reset to 500 mg/L</button></div>
-<label for="loadset">Soluble COD entering the bead bed</label>
-<select id="loadset" aria-describedby="load-hint"><option value="400">400 mg/L · Lower load</option><option value="414">414 mg/L</option><option value="415">415 mg/L</option><option value="425">425 mg/L</option><option value="450">450 mg/L</option><option value="460">460 mg/L</option><option value="463">463 mg/L</option><option value="463.2">463.2 mg/L · Near the cutoff</option><option value="463.4">463.4 mg/L</option><option value="464">464 mg/L</option><option value="475">475 mg/L</option><option value="490">490 mg/L</option><option value="500" selected>500 mg/L · Reference</option><option value="505">505 mg/L</option><option value="509">509 mg/L</option><option value="509.9">509.9 mg/L</option><option value="509.95">509.95 mg/L</option><option value="510">510 mg/L · Trial case</option><option value="511">511 mg/L</option><option value="525">525 mg/L</option><option value="550">550 mg/L</option><option value="560.4">560.4 mg/L</option><option value="561">561 mg/L</option><option value="575">575 mg/L</option><option value="600">600 mg/L · Higher load</option></select>
-<label for="photocap">Assumed UV reaction rate limit</label>
-<select id="photocap" aria-describedby="load-hint"><option value="Original" selected>Original · 0.458</option><option value="Half">50% of benchmark · 0.323</option><option value="Three quarters">75% of benchmark · 0.484</option><option value="Benchmark">Optimistic · 0.645</option></select>
-<p id="load-hint">Rates in mg of oxygen equivalent per liter per minute. Both packs get the same load and extra aeration.</p>
-<label class="reserve-box"><input type="checkbox" id="extraReserve"> Require a 1% capacity reserve</label>
-<div class="life-output" aria-live="polite" aria-atomic="true">
-<div class="lifetop"><span id="life-delta">0</span><b id="life-unit">extra batches with UV</b></div>
-<div class="sequence"><b>UV on</b><div id="liveOn" aria-hidden="true"><i class="filled">1</i><i class="filled">2</i><i class="filled">3</i><i class="">4</i><i class="">5</i></div><span id="totalOn">3 uses</span></div>
-<div class="sequence darkline"><b>UV off</b><div id="liveOff" aria-hidden="true"><i class="filled">1</i><i class="filled">2</i><i class="filled">3</i><i class="">4</i><i class="">5</i></div><span id="totalOff">3 uses</span></div>
-<p id="reuse-summary">Two reuses with UV and two without.</p><p id="life-note">After three washes, UV adds about 1.83 mg of capacity in oxygen equivalents. The pack still falls about 567 mg short of a fourth batch.</p>
-</div><p class="life-end">Each filled circle is one batch. Reuses exclude the first. We require 80% of fresh capacity per dry gram and enough total capacity for the next load. <a href="#methods">See the calculation</a>.</p>
+<table class="reuse-table">
+<caption>Reuses per pack</caption>
+<thead><tr><th scope="col">Model scenario</th><th scope="col">UV off</th><th scope="col">UV on</th></tr></thead>
+<tbody>
+<tr><th scope="row">Reference<span>500 mg/L</span></th><td>2</td><td>2</td></tr>
+<tr><th scope="row">Faster reaction<span>510 mg/L · Optimistic</span></th><td>1</td><td>2</td></tr>
+</tbody></table>
+<p class="chart-units">Concentrations refer to soluble chemical oxygen demand (COD) entering the bead bed.</p>
+<p class="life-verdict">At the reference load, UV makes little difference. If photocatalysis works faster, the same pack could serve one extra batch at the higher load. Requiring a small capacity reserve removes that gain.</p>
+<p class="life-stage">AI-assisted simulation · No physical trials yet</p>
+<a class="next-wash" href="#research">What we plan to improve <span aria-hidden="true">↑</span></a>
 </div>
 </div></section>
 <section id="specs" class="wrap chapter">
@@ -253,7 +243,7 @@
 <section class="offer wrap" aria-labelledby="offer-title">
 <h3 id="offer-title">What would a school buy?</h3>
 <p>We would start by asking ten nearby cafeterias about treatment after skimming. We would sell a complete unit only if a school has a budget and the benefit covers the cost per liter meeting its target. Later, compatible sites could buy 2 kg packs of drained beads separately.</p>
-<p>UV is optional. Moving from two to three total uses could save about 57% of what we budget for the six sheets per batch. Going from three to four would cover only 29%. Both lamp settings keep the sheets. We count no savings from UV today.</p></section>
+<p>UV is optional. We would keep it only if the value of extra reuses justifies the cost of the wash system. Our current budget assumes no savings from UV.</p></section>
 <section id="irrigation" aria-labelledby="reuse-title"><div class="chapter wrap">
 <p class="eyebrow">Optional water reuse</p>
 <h2 id="reuse-title">A path to <em>campus irrigation.</em></h2>
@@ -296,18 +286,13 @@
 <div class="sources-body">
 <div class="credits"><h3>What supports the design</h3>
 <p>Our starting point was a conversation with a school cafeteria manager. The AquaLoop V55 drawings and simulations are from December 2026. We have yet to test a physical unit.</p>
-<p>OpenAI <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a> and <a href="https://openai.com/codex/" target="_blank" rel="noopener noreferrer">Codex</a> assisted with research, engineering design, simulations, cost estimates, English drafts, illustrations, 3D assets and website code in December 2026. The images show concepts and digital models. AI assistance included comparing the same bead pack with the lamps on and off. We have no measured life extension.</p>
+<p>This site was created with assistance from OpenAI <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a> and <a href="https://openai.com/codex/" target="_blank" rel="noopener noreferrer">Codex</a> in December 2026.</p>
 </div>
 <div class="refs">
-<details id="methods"><summary>How we modeled bead reuse</summary>
-<p>The model assumes 66 L enter the bead bed at a soluble chemical oxygen demand of 500 mg/L. We assigned the beads 30% of that load, or 9.90 g in oxygen equivalents. Both the concentration and the share are assumptions.</p>
-<p>We compare capacity per dry gram with fresh beads. A bed also needs enough total capacity for another batch. With UV, the model gives 10.14 g after two washes and 9.33 g after three. The third wash falls short. Results depend on the initial load and losses during recovery.</p>
-<p>We assumed 460 g of dry solids, 30 mg of fresh capacity per gram and 95.09% usable mass retained per wash. We integrated the wash model in 16 steps per minute using fourth-order Runge–Kutta and applied both thresholds before rounding. Separate air supplies to the six cells did not add a batch in the reference scenario.</p>
-<p>At 463.2 mg/L, both packs cover the next load, but 80.008% with light and 79.993% in the dark fall on opposite sides of the 80% rule. At the original rate, all four intervals with an extra modeled batch between 400 and 600 mg/L are narrower than 0.42 mg/L. They tell us nothing about how often this might happen. The model has no measured inputs from our own beads.</p>
-<p>In the rate comparison, each cell has the same extra aeration in light and darkness. We used the initial yield in a dye study by Sioi and colleagues to set an optimistic rate limit. Multiplying 0.00063 mol of photons per liter per minute by 0.032 mol of oxygen equivalent per mol of photons and 32,000 mg/mol gives 0.64512 mg/L per minute. Our cells may never reach that rate.</p>
-<p>At 510 mg/L the next load is 10,098 mg in oxygen equivalents. After wash two the dark pack falls 2.09 mg short. The optimistic UV case clears the load by just 0.49 mg. A 1% reserve requires an additional 100.98 mg. We chose this example to show how fragile a modeled gain can be. The 25 loads are selected scenarios, so their counts cannot predict how likely an extra reuse is.</p>
-<p>To isolate the contribution of photocatalysis, we would test light and darkness with and without titanium dioxide, plus a control with inert inserts. Capacity, magnetic recovery and the quality of the water are separate outcomes.</p>
-<p><a href="assets/AquaLoop-V55-model.csv" download>Download the reference wash data (CSV)</a></p>
+<details id="methods"><summary>How we compare the washes</summary>
+<p>In each scenario, both packs start with the same beads and treat the same volume at the same concentration. Both washes use the same membranes, titanium dioxide, aeration and wash time. Only one receives UV light.</p>
+<p>The faster reaction is an optimistic assumption drawn from a study of a synthetic dye. Actual food liquids may behave differently. The two examples show when UV might help. They cannot tell us how often it will help in a cafeteria.</p>
+<p>We plan to repeat the comparison with real samples, both with and without titanium dioxide, to distinguish the effect of the catalyst from that of light alone.</p>
 </details>
 <details id="papers"><summary>Research behind the design</summary>
 <p>These studies used different materials or liquids. They informed our design choices. We still have to test them on cafeteria wastewater.</p>
@@ -317,8 +302,8 @@
 <li><a href="https://pubmed.ncbi.nlm.nih.gov/32563916/" target="_blank" rel="noopener noreferrer">Magnetic biochar for water treatment</a><span>Liyanage, A. S., et al. (2020). <i>Chemosphere</i>, 258, 127336. The authors used Douglas fir carbon and tested pharmaceuticals.</span></li>
 <li><a href="https://pubmed.ncbi.nlm.nih.gov/33511528/" target="_blank" rel="noopener noreferrer">Light-assisted carbon regeneration</a><span>Moles, S., et al. (2021). <i>Environmental Science and Pollution Research</i>, 28, 24167–24179. They mixed powdered carbon and titanium dioxide. Our design keeps them apart.</span></li>
 <li><a href="https://www.mdpi.com/2077-0375/15/6/176" target="_blank" rel="noopener noreferrer">Membrane fouling in oily wastewater</a><span>Al-Muraisy, S. A. A., et al. (2025). <i>Membranes</i>, 15(6), 176. The study compared filters for palm oil mill wastewater.</span></li>
-<li><a href="https://patents.google.com/patent/US10987653B2/en" target="_blank" rel="noopener noreferrer">Five cycles with a different carbon composite</a><span>Zhao, D., and Liu, W. (2021). US 10,987,653 B2, Example 25, Figure 33. The patent reports stable removal over five cycles with photoregeneration and saturation in two to three without regeneration. Their catalyst was attached to the carbon. This was a different comparison from our light and dark washes.</span></li>
-<li><a href="https://doi.org/10.1016/j.jphotochem.2006.03.028" target="_blank" rel="noopener noreferrer">Where the optimistic rate comes from</a><span>Sioi, M., et al. (2006). <i>Journal of Photochemistry and Photobiology A</i>, 184, 18–25. The study used a synthetic dye solution. Equation 2 and Table 2 informed our sensitivity test.</span></li>
+<li><a href="https://patents.google.com/patent/US10987653B2/en" target="_blank" rel="noopener noreferrer">A different approach to carbon regeneration</a><span>Zhao, D., and Liu, W. (2021). US 10,987,653 B2, Example 25, Figure 33. Their catalyst was attached to the carbon. Our design keeps it in a separate membrane cell.</span></li>
+<li><a href="https://doi.org/10.1016/j.jphotochem.2006.03.028" target="_blank" rel="noopener noreferrer">Evidence for the faster reaction scenario</a><span>Sioi, M., et al. (2006). <i>Journal of Photochemistry and Photobiology A</i>, 184, 18–25. The study used a synthetic dye solution. Equation 2 and Table 2 informed our sensitivity test.</span></li>
 </ol></details>
 <details><summary>Visuals and typography</summary>
 <p>The interactive views use simplified AquaLoop geometry. Some housings are hidden and some layers are spread apart to show how the parts fit. The bead and food illustrations are conceptual.</p>
