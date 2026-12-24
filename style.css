@@ -385,3 +385,56 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:490px){.quick{gap:10px 12px;font-size:.84rem}.quick a:first-child{font-size:.86rem;padding:9px 11px}.quick a:first-child:after{margin-left:6px}.wash-ideas li{grid-template-columns:2em 1fr;gap:10px}.wash-ideas p{font-size:.96rem}.reuse-table{font-size:.925rem}.lifechart{padding:16px}}
 @media(max-width:360px){.quick{font-size:.78rem}.reuse-table{font-size:.85rem}.wash-ideas li{grid-template-columns:1.8em 1fr;gap:8px}}
 @media(min-width:1021px) and (max-width:1270px){#nav #links{gap:1.48vw}#nav .headrow{gap:11px}#nav nav a{font-size:.9rem;white-space:nowrap}}
+
+/* The public language selector works without JavaScript. */
+.locale-tools,.locale-link{display:inline-flex;align-items:center;flex:none}
+.locale-tools{gap:15px}
+.locale-link{gap:7px;min-height:42px;padding:0 6px;font-size:.95rem;line-height:1.2;font-weight:580;white-space:nowrap;color:var(--foam)}
+.locale-link:hover,.locale-link:focus-visible{color:white;text-decoration:underline;text-underline-offset:5px}
+.locale-link svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.65}
+.locale-link[lang="zh-CN"]{font-family:"PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.025em}
+#nav.dual .brand{flex-shrink:0}
+#nav.dual #links{gap:clamp(16px,1.9vw,36px);white-space:nowrap}
+#nav.dual.open #links{gap:0}
+@media(min-width:1021px) and (max-width:1320px){
+ #nav.dual .headrow{width:91%;gap:12px}
+ #nav.dual #links{gap:1.35vw}
+ #nav.dual #links a{font-size:.89rem}
+ #nav.dual .brand{font-size:1.45rem}
+ #nav.dual .brief{min-height:40px;font-size:.85rem;padding:0 13px}
+ .locale-tools{gap:9px}
+}
+@media(min-width:1021px) and (max-width:1140px){
+ #nav.dual .brief{padding:0 12px}
+ #nav.dual .brief .icon{display:none}
+ #nav.dual #links{gap:1.23vw}
+}
+@media(max-width:1020px){.locale-tools{margin-left:auto}}
+@media(max-width:560px){
+ #nav.dual .headrow{width:91%;gap:10px}
+ .locale-tools{gap:8px}
+ .locale-link{font-size:.91rem;padding:0 3px;gap:6px}
+ #nav.dual .brief{font-size:.8rem;padding:0 9px}
+ #nav.dual .brief svg{display:none}
+}
+@media(max-width:460px){
+ #nav.dual .headrow{gap:8px}
+ #nav.dual .locale-tools .brief{display:none}
+}
+@media(max-width:345px){#nav.dual .locale-link svg{display:none}}
+html[lang="zh-CN"] body{font-family:DM,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.7;line-break:strict}
+html[lang="zh-CN"] :is(p,li,summary,dd,dt,h3,h4,figcaption,.intro,.button){letter-spacing:normal}
+html[lang="zh-CN"] :is(h1,h2){line-height:1.2;letter-spacing:-.03em;font-weight:620;text-wrap:balance}
+html[lang="zh-CN"] em{font:inherit;font-family:"Songti SC","STSong","Source Han Serif SC","SimSun",serif;font-weight:590;font-style:normal;letter-spacing:.004em}
+html[lang="zh-CN"] .eyebrow{letter-spacing:.105em;font-weight:590;font-size:.89rem}
+html[lang="zh-CN"] .intro{line-height:1.8}
+html[lang="zh-CN"] :is(.lifeinfo,.research-copy,#story,.offer,.comparison) p:not(.eyebrow){line-height:1.8}
+html[lang="zh-CN"] .reuse-table span{line-height:1.5}
+html[lang="zh-CN"] :is(.foot-pages a,.watch,.text-link small,.specs dd){white-space:nowrap}
+html[lang="zh-CN"] :is(.specs div,.spec-layout,.material-grid,.flow,.research-copy,.lifeinfo,.offer>*){min-width:0}
+html[lang="zh-CN"] :is(.refs,.credits) a{overflow-wrap:anywhere}
+html[lang="zh-CN"] summary{font-weight:550}
+html[lang="zh-CN"] :is(.mix dt,.mix dd){line-height:1.4}
+html[lang="zh-CN"] :is(.liquid text,.band text){font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+@media(min-width:761px){html[lang="zh-CN"] h1{font-size:clamp(3.35rem,6.1vw,6.25rem)}}
+@media(max-width:460px){html[lang="zh-CN"] .modes button{letter-spacing:0;font-size:.85rem}html[lang="zh-CN"] .legend{flex-wrap:wrap}html[lang="zh-CN"] .numbers dt{font-size:.84rem}}

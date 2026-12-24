@@ -123,3 +123,23 @@ function showNotes(){
 window.addEventListener('hashchange',showNotes);
 window.addEventListener('load',showNotes);
 document.querySelectorAll('a[href="#methods"]').forEach(a=>a.addEventListener('click',()=>{$('methods').open=true}));
+
+// Keep the section in view when following the language link.
+(() => {
+ const link=document.querySelector('[data-locale]');
+ if(!link)return;
+ const path=link.getAttribute('href');
+ const sections=[...document.querySelectorAll('main section[id]')];
+ function syncSection(){
+  const target=sections.filter(section=>section.getBoundingClientRect().top<=Math.max(108,innerHeight*.32)).at(-1);
+  let name=target?.id;
+  if(name==='sources' && ['#papers','#methods'].includes(location.hash)){
+   const active=document.getElementById(location.hash.slice(1));
+   if(active && active.open)name=active.id;
+  }
+  link.setAttribute('href',path+(name&&name!=='overview'?'#'+name:''));
+ }
+ link.addEventListener('focus',syncSection);
+ link.addEventListener('pointerenter',syncSection);
+ link.addEventListener('click',syncSection);
+})();

@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#031e28">
+<title>AquaLoop｜让厨余变成净水材料</title>
+<meta name="description" content="探索一支学生团队的水处理设计。我们计划用厨余制成磁性碳珠，吸附食堂废水中的溶解性有机物。查看三维模型和仿真结果。">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://aqualoop.tech/zh.html">
+<link rel="alternate" hreflang="en" href="https://aqualoop.tech/">
+<link rel="alternate" hreflang="zh-CN" href="https://aqualoop.tech/zh.html">
+<link rel="alternate" hreflang="x-default" href="https://aqualoop.tech/">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aqualoop.tech/zh.html">
+<meta property="og:title" content="AquaLoop｜让厨余变成净水材料">
+<meta property="og:description" content="撇掉浮油，食堂废水里还剩什么？认识 AquaLoop 的核心材料——磁性碳珠。">
+<meta property="og:image" content="https://aqualoop.tech/assets/hero.webp">
+<meta property="og:image:alt" content="水下磁性碳珠的概念示意图">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="assets/dm-sans.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/instrument-serif.woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=6">
+<script defer src="app-zh.js?v=6"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true"><defs>
+<symbol id="rings" viewBox="0 0 56 40"><g fill="none" stroke-width="4.2" stroke-linecap="round"><circle cx="19" cy="20" r="15.5" stroke="currentColor"/><circle cx="37" cy="20" r="15.5" stroke="#57e5cd"/><path d="M19 4.5A15.5 15.5 0 0 1 34.5 20" stroke="currentColor"/></g></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 3.6a1 1 0 0 1 1.5-.87l13.6 8.4a1 1 0 0 1 0 1.74l-13.6 8.4A1 1 0 0 1 6 20.4Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7Zm0 20V12l9-5m-9 5L3 7M7.5 4.5l9 5"/></symbol>
+<symbol id="reset-icon" viewBox="0 0 24 24"><path d="M3.75 4v5.75H9.5M4 9.5a8.5 8.5 0 1 1 .1 5.5"/></symbol>
+</defs></svg>
+<a class="skip" href="#content">跳转到正文</a>
+<header id="nav" class="dual"><div class="wrap headrow">
+<a class="brand" href="#overview" aria-label="AquaLoop 首页"><svg aria-hidden="true"><use href="#rings"/></svg>AquaLoop</a>
+<nav id="links" aria-label="主导航">
+<a href="#overview" aria-current="location">概览</a><a href="#story">项目缘起</a><a href="#process">工作原理</a><a href="#research">研究方向</a><a href="#lifetime">湿珠复用</a><a href="#schools">校园应用</a><a href="#faq">常见问题</a>
+</nav>
+<div class="locale-tools"><a data-locale class="locale-link" href="index.html" hreflang="en" lang="en" aria-label="Switch to English"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><ellipse cx="12" cy="12" rx="4" ry="9.3"/><path d="M3 12h18"/></svg>English</a><a class="button outline brief" download href="assets/AquaLoop-V55-Brief-zh.pdf"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>产品简介</a>
+</div><button class="hamb" aria-label="打开导航" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+</div></header>
+<main id="content">
+<section class="hero" id="overview" aria-labelledby="hero-title">
+<div class="scene"><img alt="浸在水中的多孔磁性碳珠示意图" width="1840" height="855" fetchpriority="high" src="assets/hero.webp"></div>
+<div class="wrap hero-copy">
+<p class="eyebrow">水处理设计方案</p>
+<h1 id="hero-title">把厨余变成<br><em>净水材料</em></h1>
+<p class="intro">我们计划用厨余制成磁性碳珠，吸附食堂剩汤中撇油后仍溶在水里的有机物。</p>
+<div class="actions"><a class="button primary" href="#process">了解处理流程</a>
+<button class="watch" aria-haspopup="dialog" data-view="0"><svg class="icon" aria-hidden="true"><use href="#cube"/></svg>查看三维模型</button></div><div class="quick"><a href="#lifetime">一包湿珠能用几批？</a><span>·</span><a href="lite-zh.html">轻量版</a></div>
+</div>
+<button class="bead-link" data-view="6" aria-label="查看磁性碳珠的三维模型"><span class="pulse"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></span><span class="leader"></span><span class="bead-label">磁性碳珠</span></button>
+</section>
+<div class="numbers"><dl class="wrap" aria-label="设计参数">
+<div><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M7 9v27a2 2 0 0 0 2 2h26a2 2 0 0 0 2-2V9M5 9h34M7 20c5-3 11-3 15 0s10 3 15 0M7 27h6m-6 5h4M7 14h6"/></svg><dt>设计单批进水量</dt><dd>72 <span>升</span></dd></div>
+<div><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 4C18 11 9 19 9 26a13 13 0 0 0 26 0c0-7-9-15-13-22ZM15 26a7 7 0 0 0 7 7"/></svg><dt>最大待检水量</dt><dd>58 <span>升</span></dd></div>
+<div><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="23" r="16"/><path d="M22 13v10l7 4M18 3h8M22 3v4M34 11l2.5-2.5"/></svg><dt>模拟周期</dt><dd>4 <span>小时</span> 58 <span>分</span></dd></div>
+<div><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="9"/><path d="M22 2v6m0 28v6M2 22h6m28 0h6M8 8l4.2 4.2m19.6 19.6L36 36M36 8l-4.2 4.2M12.2 31.8 8 36"/></svg><dt>紫外光波长</dt><dd>365 <span>nm</span></dd></div>
+</dl></div>
+<section class="wrap chapter" id="story" aria-labelledby="storyTitle">
+<div class="story-layout">
+<div class="story-copy">
+<p class="eyebrow">项目缘起</p>
+<h2 id="storyTitle">撇去浮油，<br><em>水里还剩什么？</em></h2>
+<p>学校食堂负责人向我们介绍了员工从剩汤里撇去浮油的过程。我们五个人一直在想，勺子捞不起来的部分去了哪里？有些来自食物的物质，其实已经溶在水里。</p>
+<p>另一种厨余能派上用场吗？我们想把柚子皮等原料制成多孔炭，吸附一部分溶解物，再用磁力回收碳珠，留给下一批使用。</p>
+<p>我们希望学校能在食堂就地处理剩汤，让同一批碳珠多用几次。不过，增加的处理步骤需要用水，也要占用员工时间。我们得弄清楚，在忙碌的后厨，这样做是否值得。</p>
+<details class="team-roles"><summary>我们的团队与做事原则</summary>
+<p>两位项目负责人统筹设计、建立设备模型并研究炭材料。另外两名同学负责水处理技术和光辅助再生。商业负责人和一位项目负责人共同开展访谈、核算成本并负责视觉设计。</p>
+<p>我们希望向清洗设备的一线员工学习，也愿意讲清模型能回答什么、还有什么需要实测，例如<a href="#lifetime">紫外光能否让一包湿珠用得更久</a>。</p>
+</details>
+</div>
+<figure class="skim" data-skim="before" aria-label="食堂废水交互示意图">
+<div class="skim-toggle" role="group" aria-label="对比撇油前后的液体">
+<button data-skim="before" aria-pressed="true">撇油前</button><button data-skim="after" aria-pressed="false">撇油后</button>
+</div>
+<svg class="liquid" viewBox="0 0 530 308" aria-hidden="true">
+<defs>
+<linearGradient id="glass" x2="1" y2="0"><stop stop-color="#c1ffff" stop-opacity=".4"/><stop offset=".16" stop-color="#70dfe9" stop-opacity=".07"/><stop offset=".6" stop-color="#7edfc8" stop-opacity=".03"/><stop offset=".95" stop-color="#96f8e8" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity=".46"/></linearGradient>
+<linearGradient id="broth" x2=".1" y2="1"><stop stop-color="#208d91"/><stop offset="1" stop-color="#0c4559"/></linearGradient>
+<linearGradient id="grease" x2="1" y2=".2"><stop stop-color="#e49e52"/><stop offset=".75" stop-color="#f9c27b"/><stop offset="1" stop-color="#d5883b"/></linearGradient>
+<radialGradient id="sh"><stop stop-color="#00141f" stop-opacity=".7"/><stop offset="1" stop-color="#00141f" stop-opacity="0"/></radialGradient>
+<g id="sol"><circle fill="#befff1" r="4"/><circle fill="#4fcdbb" cx="6" cy="-4" r="2.9"/><circle fill="#ebfffb" cx="-4" cy="-5" r="2.1"/></g>
+</defs>
+<ellipse cx="175" cy="278" rx="155" ry="28" fill="url(#sh)"/>
+<path d="M54 46v210c0 32 240 32 240 0V46" stroke="#c5fefa" stroke-width="1.8" fill="url(#glass)"/>
+<ellipse cx="174" cy="46" rx="120" ry="24" stroke="#b8e9e8" fill="none" stroke-width="2.4"/>
+<path d="M57 101v150c0 30 234 30 234 0V101" fill="url(#broth)"/>
+<ellipse cx="174" cy="101" rx="117" ry="22" fill="#46b5b4" stroke="#a9ece9" stroke-width="1.4"/>
+<g class="oil-layer">
+<path d="M57 83v18c0 29 234 29 234 0V83" fill="url(#grease)"/>
+<ellipse cx="174" cy="83" rx="117" ry="22" fill="#ecb56d" stroke="#ffe09e" stroke-width="1.7"/>
+<g fill="#ffdc9e"><ellipse cx="119" cy="84" rx="27" ry="6"/><ellipse cx="162" cy="72" rx="11" ry="3.5"/><ellipse cx="206" cy="85" rx="17" ry="4"/><ellipse cx="230" cy="76" rx="9" ry="2.8"/><ellipse cx="180" cy="94" rx="9" ry="2"/><ellipse cx="84" cy="78" rx="8" ry="2"/></g>
+</g>
+<g class="solutes">
+<use href="#sol" transform="translate(151 148) rotate(65)"/><use href="#sol" transform="translate(102 195) rotate(120) scale(.8)"/><use href="#sol" transform="translate(246 138) rotate(30) scale(.9)"/><use href="#sol" transform="translate(190 217) rotate(240)"/><use href="#sol" transform="translate(89 149) scale(.65)"/><use href="#sol" transform="translate(164 252) scale(.77)"/><use href="#sol" transform="translate(219 172) scale(1)"/><use href="#sol" transform="translate(251 210) rotate(-50) scale(.7)"/><use href="#sol" transform="translate(156 186) rotate(140) scale(.72)"/><use href="#sol" transform="translate(115 235) rotate(15)"/><use href="#sol" transform="translate(226 250) scale(.6)"/>
+</g>
+<g fill="none" stroke-linecap="round">
+<path d="M65 62v174M280 64v171" stroke="#fff" stroke-opacity=".32" stroke-width="4"/>
+<path d="M78 77h26m-26 18h14m-14 18h14m-14 18h26m-26 18h14m-14 18h14m-14 18h26m-26 18h14m-14 18h14" stroke="#c7f8f6" stroke-opacity=".68" stroke-width="1.6"/>
+<path d="M57 246c0 34 234 34 234 0" stroke="#acecea" stroke-opacity=".48"/>
+<g class="oil-guide" stroke="#ffda95" stroke-width="1.5"><path d="M262 88h65l18-18h22"/><circle cx="258" cy="88" r="4" fill="#ffda95"/></g>
+<path stroke="#80ebd5" stroke-width="1.5" d="M228 172h99l18 18h22"/>
+</g>
+<g fill="#effffd" font-size="22" font-weight="540">
+<text x="379" y="77" id="oilCaption" fill="#ffdfaa">浮油</text>
+<text x="379" y="186">溶解性<tspan x="379" dy="26">有机物</tspan></text>
+</g>
+</svg>
+<figcaption><p id="skimText" aria-live="polite">游离油浮在表面，来自食物的溶解物分散在水中。</p>
+<small>原理示意，暂无实测数据</small></figcaption>
+</figure>
+</div>
+</section>
+<section id="process" class="chapter wrap">
+<p class="eyebrow">工作原理</p>
+<h2>同一批进料，<em>两条处理路径</em></h2>
+<p class="standfirst">过滤后的水进入储水箱等待检测。用过的湿珠则进入另一条路径，经过清洗和磁力回收。选择下方步骤，或点击 V55 模型上的标记，即可查看相应部件。</p>
+<div class="flow">
+<figure class="panel">
+<div class="plate"><img width="1420" height="1420" src="assets/core.webp" loading="lazy" alt="AquaLoop 整机示意图，左侧是静置池，右侧是湿珠提升机构" id="plateImage">
+<div id="locations" class="hotspots" role="group" aria-label="查看部件的三维模型">
+<button data-view="4" class="spot filter" aria-label="查看过滤装置的三维模型"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg><span>过滤装置</span></button>
+<button data-view="1" class="spot tray" aria-label="查看再生槽的三维模型"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg><span>紫外再生槽</span></button>
+<button data-view="7" class="spot drum" aria-label="查看回收滚筒的三维模型"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg><span>磁滚筒</span></button>
+</div></div>
+<figcaption><span id="drawing">V55 整机</span><button class="button model" data-view="0" id="viewStage"><svg class="icon" aria-hidden="true"><use href="#cube"/></svg>查看三维模型</button></figcaption>
+</figure>
+<div id="steps">
+<details open data-mode="0" data-img="core" data-name="V55 整机" data-alt="V55 概念模型，左侧为静置池，右侧为提升机构">
+<summary>分离残渣和浮油</summary><div><small>每批 72 L</small><p>先用筛网拦下大块食物残渣。静置 18 分钟后，由操作人员撇去浮油并排出底部沉渣。泵从中间水层抽取 66 L 液体。</p></div></details>
+<details data-mode="6" data-img="bead" data-name="磁性碳珠" data-alt="磁性碳珠渲染图及显示中心通孔的剖视图">
+<summary>吸附溶解性有机物</summary><div><small>湿珠装填量 2 kg</small><p>水流经装有多孔碳珠的吸附床，部分溶解分子会附着在炭的表面。这就是吸附。中心通孔让水也能接触到碳珠内部。</p></div></details>
+<details data-mode="4" data-img="p07" data-name="超滤装置" data-alt="立式膜过滤器旁的清水箱和反洗泵">
+<summary>过滤并储存待检水</summary><div><small>最多 58 L 待检</small><p>可清洗滤网和超滤装置拦截细小颗粒。滤后的水进入储水箱等待检测。独立水泵抽取清水冲洗滤网，并对超滤装置进行反洗。</p></div></details>
+<details data-mode="1" data-img="photo" data-name="再生槽" data-alt="浅槽上方紫外灯与膜盒的分层示意图">
+<summary>湿珠再生</summary><div><small>槽内处理 71 分钟，可选紫外照射</small><p>水在湿珠和六个膜盒之间循环。小分子可透过膜进入盒内。紫外光可能帮助悬浮在水中的二氧化钛分解这些分子。按设计，膜将催化剂与湿珠隔开。</p></div></details>
+<details data-mode="7" data-img="drum" data-name="磁力回收滚筒" data-alt="磁力回收滚筒与刮板剖视图">
+<summary>回收并检查湿珠</summary><div><small>磁力分离</small><p>漂洗两次后，旋转的磁滚筒带起湿珠，刮板将其导入料斗。回装前要检查破损与残留情况，并确认剩余吸附容量足以处理下一批。</p></div></details>
+</div></div>
+</section>
+<section id="material"><div class="wrap material-grid">
+<figure><img src="assets/material.webp" width="1254" height="1254" alt="厨余原料、多孔炭与成品碳珠的概念示意图" loading="lazy"></figure>
+<div><p class="eyebrow">吸附材料</p>
+<h2>一颗碳珠里<br><em>有什么？</em></h2>
+<p>我们计划选用柚子皮等厨余原料制备多孔炭。加入磁铁矿后，湿珠在清洗结束时就有望被磁滚筒从水中吸起。</p>
+<p>直径 3.2 mm 的湿珠中心设有直径 0.64 mm 的通孔，为水接触内部表面多提供一条路径。</p>
+<dl class="mix" aria-label="拟定干基配方"><div><dt>炭</dt><dd>70%</dd></div><div><dt>磁铁矿</dt><dd>10%</dd></div><div><dt>黏结剂</dt><dd>20%</dd></div></dl>
+<p class="fineprint">拟定配方，按干重计算</p>
+<button class="button outline" data-view="6"><svg class="icon" aria-hidden="true"><use href="#cube"/></svg>旋转查看碳珠</button></div>
+</div></section>
+<section id="research" aria-labelledby="research-title"><div class="wrap chapter research-layout">
+<div class="research-copy"><p class="eyebrow">光催化再生</p>
+<h2 id="research-title">光照怎样帮助<br> <em>湿珠再生？</em></h2>
+<p>清洗时，部分有机分子可能从炭的孔隙中脱附，再穿过膜进入膜盒。紫外光能激活盒内悬浮在水中的二氧化钛，促使部分有机分子分解。</p>
+<p>如果能让膜盒内这些分子的浓度保持在较低水平，更多有机分子就有可能从湿珠中脱附，为下一批吸附腾出空间。</p>
+<p>我们希望用不同批次的食堂废水验证，在出水水质要求相同的前提下，能否让每包湿珠稳定地多复用一次。</p>
+<button class="text-link" data-view="2"><svg class="icon" aria-hidden="true"><use href="#cube"/></svg>查看膜盒的三维模型</button>
+</div>
+<div class="capacity">
+<h3>接下来准备验证的三项改进</h3>
+<ol class="wash-ideas"><li><span aria-hidden="true">01</span><div><h4>帮助有机物从孔隙中脱附</h4><p>对比连续水流与短时脉冲冲洗，观察哪种方式能在不损伤湿珠的前提下带走更多残留物。</p></div></li>
+<li><span aria-hidden="true">02</span><div><h4>让紫外光照得更均匀</h4><p>测量六个膜盒各处接收的紫外光剂量，调整灯间距，减少照射盲区。</p></div></li>
+<li><span aria-hidden="true">03</span><div><h4>为每个膜盒单独供氧</h4><p>在各膜盒内尝试微曝气，检验补充氧气能否帮助催化剂分解更多溶解性有机物。</p></div></li>
+</ol>
+</div></div></section>
+<section id="lifetime" aria-labelledby="life-title">
+<div class="wrap chapter lifegrid">
+<div class="lifeinfo">
+<p class="eyebrow">湿珠复用 · 仿真</p>
+<h2 id="life-title">一包湿珠<br> <em>能复用几次？</em></h2>
+<p>同一包湿珠不补新珠，再处理一批，计为复用一次。<strong>复用两次共处理三批</strong>，其中包含首次使用。</p>
+<p>模型要求<strong>每克干珠的吸附容量至少保留初始值的 80%</strong>，且整包湿珠的剩余容量足以承担下一批负荷。</p>
+<p>实际回装前还要检查湿珠是否破损、检测残留物，并确认每批出水都达到相同的水质要求。</p>
+<a class="text-link" href="#methods">我们如何对比两种清洗方式<span aria-hidden="true">↓</span></a>
+</div>
+<div class="lifechart">
+<table class="reuse-table">
+<caption>每包湿珠可复用次数</caption>
+<thead><tr><th scope="col">模拟情景</th><th scope="col">关灯</th><th scope="col">开灯</th></tr></thead>
+<tbody>
+<tr><th scope="row">基准情景<span>500 mg/L</span></th><td>2</td><td>2</td></tr>
+<tr><th scope="row">光催化反应加快<span>510 mg/L · 乐观假设</span></th><td>1</td><td>2</td></tr>
+</tbody></table>
+<p class="chart-units">表中浓度指进入吸附床的可溶性化学需氧量（COD）。</p>
+<p class="life-verdict">基准负荷下，开灯和关灯的预计复用次数相同。负荷较高时，如果光催化反应能加快，同一包湿珠有望多复用一次。但只要多预留少量吸附容量，这项优势就会消失。</p>
+<p class="life-stage">AI 辅助仿真，尚未开展实物试验</p>
+<a class="next-wash" href="#research">查看后续改进方向<span aria-hidden="true">↑</span></a>
+</div>
+</div></section>
+<section id="specs" class="wrap chapter">
+<p class="eyebrow">设计参数</p>
+<h2>每一批的<em>水量与参数</em></h2>
+<div class="spec-layout">
+<div class="balance"><h3>水去了哪里？</h3>
+<p>每批处理 72 L 废水，设计另需 30.44 L 用水，供清洗、维护和膜盒使用。</p>
+<div class="bar-label"><b>总进水</b><span>102.44 L</span></div><div class="bar in" aria-hidden="true"><i></i></div>
+<div class="legend"><span>废水 72 L</span><span>辅助用水 30.44 L</span></div>
+<div class="bar-label"><b>总排出量</b><span>102.44 L</span></div><div class="bar out" aria-hidden="true"><i></i></div>
+<div class="legend"><span>待检水 58 L</span><span>废液 44.44 L</span></div>
+<p class="fine">以上估算未计入首次注水、采样及额外清洗。全部 58 L 水仍需检测，现阶段不计入节水收益。</p></div>
+<div class="spec-box">
+<h3>V55 设计参数</h3>
+<dl class="specs">
+<div><dt>整机尺寸（长 × 宽 × 高）</dt><dd>2.50 × 0.84 × 2.39 m</dd></div>
+<div><dt>湿珠装填量</dt><dd>2 kg</dd></div>
+<div><dt>湿珠直径</dt><dd>3.20 mm</dd></div>
+<div><dt>通孔公称直径</dt><dd>0.64 mm</dd></div>
+<div><dt>超滤膜面积</dt><dd>4 m²</dd></div>
+<div><dt>紫外光源</dt><dd>42 颗 LED · 365 nm</dd></div>
+<div><dt>反洗与冲洗用水</dt><dd>每批 4 L</dd></div>
+</dl>
+<a class="text-link" href="assets/AquaLoop-V55-Brief-zh.pdf" download><svg class="icon" aria-hidden="true"><use href="#download"/></svg>下载产品简介<small>PDF · 1 页</small></a>
+</div></div>
+</section>
+<section id="schools" aria-labelledby="schoolsTitle">
+<div class="wrap chapter">
+<p class="eyebrow">校园应用</p>
+<h2 id="schoolsTitle">多一道处理，<em>值得吗？</em></h2>
+<p class="standfirst">如果食堂只需要去除浮油，人工撇油也许就够了。我们想弄清楚，在哪些情况下，进一步处理撇油后的液体能给学校带来实际价值。</p>
+<div class="comparison">
+<div class="trial">
+<h3>同一批水，三种处理方式</h3>
+<p>为公平比较，我们计划将同一批水等量分样，在试验开始前由学校与实验室共同明确水质目标。</p>
+<dl>
+<div><dt>仅撇油</dt><dd>撇去浮油后，液体中还剩多少有机物？</dd></div>
+<div><dt>撇油后使用普通活性炭</dt><dd>普通活性炭还能吸附多少有机物？多久需要更换一次？</dd></div>
+<div><dt>撇油后使用 AquaLoop</dt><dd>能否回收磁性碳珠，并让它们在下一批仍有足够的吸附能力？</dd></div>
+</dl>
+</div>
+<div class="school-decision">
+<h3>学校需要记录什么？</h3>
+<p>员工记录全过程所需的工时，包括清理设备和处理淘汰湿珠。实验室检测每份水样的溶解性有机碳。学校据此比较辅助用水量、废物量，以及每升达到目标水质的出水所需的总成本。</p>
+<p>如果普通活性炭能以更低的成本、更少的工时达到相同目标，我们会推荐普通活性炭。首次受监督试验仍待学校批准。食堂仍需人工撇油，餐厨垃圾清运也会继续。</p>
+<a class="button plan" href="assets/AquaLoop-V55-Pilot-zh.pdf" download><svg class="icon" aria-hidden="true"><use href="#download"/></svg>试点计划表</a>
+<p class="micro">可填写的 PDF · 1 页</p>
+</div>
+</div>
+</div></section>
+<section class="offer wrap" aria-labelledby="offer-title">
+<h3 id="offer-title">学校会购买什么？</h3>
+<p>我们计划先走访附近十家食堂，了解撇油后液体的处理方式。只有当学校有相应预算，且处理收益足以覆盖每升合格出水的成本时，才考虑销售整机。之后，设备兼容的用户可以单独购买湿珠，每包沥水后重 2 kg。</p>
+<p>紫外光是可选项。只有当增加复用次数带来的价值足以抵偿清洗系统的成本时，我们才会保留这一步。当前预算不计入紫外光带来的节省。</p></section>
+<section id="irrigation" aria-labelledby="reuse-title"><div class="chapter wrap">
+<p class="eyebrow">可选的水回用方案</p>
+<h2 id="reuse-title">能否用于<em>校园绿化灌溉？</em></h2>
+<p class="reuse-intro">这些水将来能浇灌观赏树木吗？拟议方案从储水箱取样开始。额外设备和检测所需的时间未计入 298 分钟的模型周期。</p>
+<div class="reuse-grid">
+<ol class="route">
+<li><h3>检测剩余杂质</h3><p>检测盐分、油脂、溶解性有机物和微生物，并核对当地对这类水源的使用要求。</p></li>
+<li><h3>评估独立脱盐装置</h3><p>如果盐分仍然偏高，我们会评估配套适当预处理的外置反渗透（RO）装置。它能产生含盐量较低的透过水和需要另行处理的浓水。</p></li>
+<li><h3>使用前核验</h3><p>拟议方案还需单独消毒、在用水点检测达标并获得当地许可。基础设备的出水尚未获准用于灌溉或饮用。</p></li>
+</ol>
+<figure class="split-card" aria-labelledby="split-title">
+<figcaption id="split-title">外置反渗透装置能产多少水？</figcaption>
+<div class="split-control"><label for="recovery">假设的反渗透水回收率</label><output for="recovery" id="recoveryPct">60%</output></div>
+<input id="recovery" type="range" min="40" max="70" value="60" step="5" aria-describedby="split-note">
+<div class="split-scale" aria-hidden="true"><span>40%</span><span>70%</span></div>
+<div class="split-graph">
+<div class="split-feed"><b>58 L</b>反渗透进水</div>
+<svg viewBox="0 0 240 160" role="presentation" aria-hidden="true" preserveAspectRatio="none">
+<defs><linearGradient id="fresh"><stop stop-color="#58c6c1"/><stop offset="1" stop-color="#93f7de"/></linearGradient>
+<linearGradient id="brine"><stop stop-color="#549ea8"/><stop offset="1" stop-color="#8eb3d2"/></linearGradient></defs>
+<path id="freshFlow" d="M0 30 H34 C116 30 123 4 207 4 H240 V64 H207 C123 64 116 90 34 90 H0Z" fill="url(#fresh)"/>
+<path id="brineFlow" d="M0 92 H34 C116 92 123 116 207 116 H240 V156 H207 C123 156 116 132 34 132 H0Z" fill="url(#brine)"/></svg>
+<div class="split-results" aria-live="polite" aria-atomic="true"><div><b id="permeate">34.8 L</b>透过水</div><div><b id="concentrate">23.2 L</b>浓水</div></div>
+</div>
+<p id="split-note">拖动滑块，查看假设进水 58 L 时的分配。回收率是透过膜的水量占进水量的比例。示例未扣除冲洗和采样损失。透过水仍须消毒和检测。</p>
+</figure></div>
+</div></section>
+<section id="faq"><div class="chapter wrap faq-grid"><div><p class="eyebrow">常见问题</p><h2>常见<em>问题解答</em></h2></div>
+<div class="faq-list">
+<details open><summary>AquaLoop 适合处理哪类废水？</summary><p>我们针对学校食堂的剩汤和食物残液设计了这套装置，进水不含洗碗水、洗涤剂或消毒剂。</p></details>
+<details><summary>已经测试过实物样机了吗？</summary><p>目前已有设计、三维模型和仿真结果，尚未制造和测试样机。下一步计划用同一批水样，对比仅撇油、普通活性炭吸附和磁性碳珠吸附，再检测湿珠回收率、剩余吸附容量和滤芯性能。</p></details>
+<details><summary>每批能在五小时内处理完吗？</summary><p>基准模型估算为 298 分钟。滤芯污染较重时，第二批预计约需 308 分钟。实际清洗、采样和实验室检测可能需要更长时间。</p></details>
+<details><summary>二氧化钛会流到哪里？</summary><p>按设计，二氧化钛悬浮在再生槽内六个膜盒的水中。可选的紫外照射只用于湿珠再生。还需检验密封性、膜的完整性及钛迁移情况，才能确认催化剂能否留在膜盒内。</p></details>
+<details><summary>剩下的废物怎么处理？</summary><p>我们计划分类收集浮油、沉渣、过滤浓缩液和清洗废水。含二氧化钛的液体另行收集。</p></details>
+<details><summary>处理后的水能在校园使用吗？</summary><p>这取决于<a class="reuse-link" href="#irrigation">进一步处理和检测</a>的结果。溶解盐可能穿过超滤膜。用于观赏树灌溉前，仍需单独评估、消毒并取得当地许可。</p></details>
+</div></div></section>
+<section class="wrap" id="sources" aria-labelledby="sourcesTitle">
+<p class="eyebrow">项目说明</p>
+<h2 id="sourcesTitle">资料来源<em>与致谢</em></h2>
+<div class="sources-body">
+<div class="credits"><h3>设计依据</h3>
+<p>项目的起点是一次与学校食堂负责人的访谈。AquaLoop V55 图纸和仿真完成于 2026 年 12 月，尚未开展实物试验。</p>
+<p>本站制作获得 OpenAI 的 <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a> 和 <a href="https://openai.com/codex/" target="_blank" rel="noopener noreferrer">Codex</a> 辅助（2026 年 12 月）。</p>
+</div>
+<div class="refs">
+<details id="methods"><summary>我们如何对比两种清洗方式</summary>
+<p>每种情景中，两组湿珠的初始条件相同，处理相同体积、相同浓度的水样。清洗时，两组使用相同的膜、二氧化钛、曝气条件和清洗时间，仅一组开启紫外灯。</p>
+<p>反应加快是根据一项合成染料研究提出的乐观假设。真实食堂残液的表现可能不同。这两个例子说明紫外光在什么条件下可能有帮助，无法预测这种情况在食堂中出现的频率。</p>
+<p>我们计划用真实水样重复试验，在添加和不添加二氧化钛两种条件下分别比较开灯与关灯，区分催化剂的作用和单独光照的作用。</p>
+</details>
+<details id="papers"><summary>相关研究与文献</summary>
+<p>以下研究采用的材料或液体与本项目不同，为我们的设计提供了参考。仍需用食堂废水进行验证。</p>
+<ol>
+<li><a href="https://patents.google.com/patent/US8097185B2/en" target="_blank" rel="noopener noreferrer">已有的磁性碳颗粒技术</a><span>Miller, J. D., and Munoz, G. A. (2012). US 8,097,185 B2. 本项目关注带通孔的湿珠、独立再生和复用判断方法。</span></li>
+<li><a href="https://www.spgykj.com/en/article/doi/10.13386/j.issn1002-0306.2018.20.005" target="_blank" rel="noopener noreferrer">用柚子皮制备活性炭</a><span>Pang, Y. H., et al. (2018). <i>Science and Technology of Food Industry</i>, 39(20), 24–29. 研究使用染料和甲醛进行测试。</span></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/32563916/" target="_blank" rel="noopener noreferrer">用于水处理的磁性生物炭</a><span>Liyanage, A. S., et al. (2020). <i>Chemosphere</i>, 258, 127336. 研究使用花旗松木炭吸附药物。</span></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/33511528/" target="_blank" rel="noopener noreferrer">通过光照促进炭再生</a><span>Moles, S., et al. (2021). <i>Environmental Science and Pollution Research</i>, 28, 24167–24179. 该研究将粉末炭与二氧化钛混合。我们的设计将两者隔开。</span></li>
+<li><a href="https://www.mdpi.com/2077-0375/15/6/176" target="_blank" rel="noopener noreferrer">含油废水中的膜污染</a><span>Al-Muraisy, S. A. A., et al. (2025). <i>Membranes</i>, 15(6), 176. 该研究比较了处理棕榈油厂废水所用的过滤装置。</span></li>
+<li><a href="https://patents.google.com/patent/US10987653B2/en" target="_blank" rel="noopener noreferrer">另一种炭再生方法</a><span>Zhao, D., and Liu, W. (2021). US 10,987,653 B2, Example 25, Figure 33. 该专利把催化剂直接附着在炭上。我们的设计将催化剂放在独立膜盒内。</span></li>
+<li><a href="https://doi.org/10.1016/j.jphotochem.2006.03.028" target="_blank" rel="noopener noreferrer">反应加快情景的依据</a><span>Sioi, M., et al. (2006). <i>Journal of Photochemistry and Photobiology A</i>, 184, 18–25. 该研究采用合成染料溶液。我们参考了式 2 和表 2 来分析模型对反应速率的敏感性。</span></li>
+</ol></details>
+<details><summary>图像与字体</summary>
+<p>交互视图使用简化的 AquaLoop 三维模型。为了展示装配关系，部分外壳被隐藏，部分部件分层展开。湿珠与食物图像均为概念示意图。</p>
+<p>本站使用 <a href="assets/dm-sans-license.txt">DM Sans</a> 和 <a href="assets/instrument-serif-license.txt">Instrument Serif</a> 字体，遵循 SIL 开放字体许可证。</p>
+</details>
+</div></div>
+</section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="#overview"><svg aria-hidden="true"><use href="#rings"/></svg>AquaLoop</a><div class="foot-pages"><a href="#specs">设计参数</a><a href="#irrigation">水回用</a><a href="#sources">资料与致谢</a></div><a href="#overview">回到顶部</a></div></footer>
+<dialog id="model" aria-labelledby="modelTitle">
+<div class="dialog-top"><h2 id="modelTitle">AquaLoop V55 三维模型</h2><button class="icon-btn" data-close aria-label="关闭三维查看器"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></div>
+<div role="group" class="modes" aria-label="装配视图"></div>
+<div id="assy">
+<img id="fallback" alt="V55 设备渲染图" src="assets/core.webp" loading="lazy">
+<canvas tabindex="0" id="cv" aria-label="三维模型。拖动或按方向键旋转，按加减键缩放。" hidden></canvas>
+<div class="tools" hidden>
+<button id="less" class="icon-btn" aria-label="缩小"><svg class="icon"><use href="#minus"/></svg></button>
+<button id="reset" class="icon-btn" aria-label="重置视角"><svg class="icon"><use href="#reset-icon"/></svg></button>
+<button id="more" class="icon-btn" aria-label="放大"><svg class="icon"><use href="#plus"/></svg></button></div>
+<button type="button" class="reveal" id="reveal" hidden>分层查看</button><div class="drag" role="status">正在加载模型…</div></div>
+<p id="label"></p></dialog>
+</body></html>

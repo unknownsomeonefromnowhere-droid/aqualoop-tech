@@ -8,6 +8,10 @@
 <meta name="description" content="Discover a student design for treating cafeteria wastewater with magnetic carbon beads made from food scraps. Explore the 3D system and its simulation results.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://aqualoop.tech/">
+<link rel="alternate" hreflang="en" href="https://aqualoop.tech/">
+<link rel="alternate" hreflang="zh-CN" href="https://aqualoop.tech/zh.html">
+<link rel="alternate" hreflang="x-default" href="https://aqualoop.tech/">
+
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aqualoop.tech/">
 <meta property="og:title" content="AquaLoop | From food waste to cleaner water">
@@ -19,8 +23,8 @@
 <link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="assets/dm-sans.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/instrument-serif.woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=5">
-<script defer src="app.js?v=5"></script>
+<link rel="stylesheet" href="style.css?v=6">
+<script defer src="app.js?v=6"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true"><defs>
@@ -34,13 +38,13 @@
 <symbol id="reset-icon" viewBox="0 0 24 24"><path d="M3.75 4v5.75H9.5M4 9.5a8.5 8.5 0 1 1 .1 5.5"/></symbol>
 </defs></svg>
 <a class="skip" href="#content">Skip to content</a>
-<header id="nav"><div class="wrap headrow">
+<header id="nav" class="dual"><div class="wrap headrow">
 <a class="brand" href="#overview" aria-label="AquaLoop home"><svg aria-hidden="true"><use href="#rings"/></svg>AquaLoop</a>
 <nav id="links" aria-label="Main navigation">
 <a href="#overview" aria-current="location">Overview</a><a href="#story">Our story</a><a href="#process">How it works</a><a href="#research">Research</a><a href="#lifetime">Bead life</a><a href="#schools">For schools</a><a href="#faq">FAQ</a>
 </nav>
-<a class="button outline brief" download href="assets/AquaLoop-V55-Brief.pdf"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Product brief</a>
-<button class="hamb" aria-label="Open navigation" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+<div class="locale-tools"><a data-locale class="locale-link" href="zh.html" hreflang="zh-CN" lang="zh-CN" aria-label="切换至简体中文"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><ellipse cx="12" cy="12" rx="4" ry="9.3"/><path d="M3 12h18"/></svg>中文</a><a class="button outline brief" download href="assets/AquaLoop-V55-Brief.pdf"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Product brief</a>
+</div><button class="hamb" aria-label="Open navigation" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
 </div></header>
 <main id="content">
 <section class="hero" id="overview" aria-labelledby="hero-title">
@@ -65,7 +69,7 @@
 <div class="story-copy">
 <p class="eyebrow">Our story</p>
 <h2 id="storyTitle">What’s left <br><em>after skimming?</em></h2>
-<p>Our school cafeteria manager described the time staff spend skimming oil from leftover soup. The five of us kept coming back to what the ladle misses. Some of the food is still there, dissolved in the water.</p>
+<p>Our school cafeteria manager described how staff skim oil from leftover soup. The five of us kept coming back to what the ladle misses. Some of the food is still there, dissolved in the water.</p>
 <p>Could another leftover help? We want to turn scraps like pomelo peel into carbon that captures some of those compounds. A magnet could then recover the carbon beads for another batch.</p>
 <p>We want schools to treat food liquids on site and use the same carbon for several batches. To earn a place in a busy kitchen, the extra treatment has to justify the water and staff time it takes.</p>
 <details class="team-roles"><summary>Our team and what guides us</summary>
@@ -186,7 +190,7 @@
 <tr><th scope="row">Faster reaction<span>510 mg/L · Optimistic</span></th><td>1</td><td>2</td></tr>
 </tbody></table>
 <p class="chart-units">Concentrations refer to soluble chemical oxygen demand (COD) entering the bead bed.</p>
-<p class="life-verdict">At the reference load, UV makes little difference. If photocatalysis works faster, the same pack could serve one extra batch at the higher load. Requiring a small capacity reserve removes that gain.</p>
+<p class="life-verdict">At the reference load, the model gives the same number of reuses with or without UV. If photocatalysis works faster, the same pack could serve one extra batch at the higher load. Requiring a small capacity reserve removes that gain.</p>
 <p class="life-stage">AI-assisted simulation · No physical trials yet</p>
 <a class="next-wash" href="#research">What we plan to improve <span aria-hidden="true">↑</span></a>
 </div>
