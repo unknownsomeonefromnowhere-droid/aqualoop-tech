@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta name="aqualoop-release" content="V55-20261225-A">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#031e28">
 <title>AquaLoop｜让厨余变成净水材料</title>
@@ -21,10 +21,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
 <link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
-<link rel="preload" as="font" type="font/woff2" href="assets/dm-sans.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="assets/instrument-serif.woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=7">
+
+
+<link rel="stylesheet" href="style.css?v=8">
 <script defer src="app-zh.js?v=6"></script>
+<link rel="stylesheet" href="evidence.css?v=20261225a">
+<script defer src="evidence.js?v=20261225a"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true"><defs>
@@ -54,7 +56,7 @@
 <h1 id="hero-title">把厨余变成<br><em>净水材料</em></h1>
 <p class="intro">我们计划用厨余制成磁性碳珠，吸附食堂剩汤中撇油后仍溶在水里的有机物。</p>
 <div class="actions"><a class="button primary" href="#process">了解处理流程</a>
-<button class="watch" aria-haspopup="dialog" data-view="0"><svg class="icon" aria-hidden="true"><use href="#cube"/></svg>查看三维模型</button></div><div class="quick"><a href="#lifetime">一包湿珠能用几批？</a><span>·</span><a href="lite-zh.html">轻量版</a></div>
+<button class="watch" aria-haspopup="dialog" data-view="0"><svg class="icon" aria-hidden="true"><use href="#cube"/></svg>查看三维模型</button></div><div class="quick"><a href="#lifetime">一包湿珠能用几批？</a><a href="#light">光催化演示</a><a href="#evidence">参考文献</a><a href="#compare">竞品对比</a><a href="lite-zh.html">轻量版</a></div>
 </div>
 <button class="bead-link" data-view="6" aria-label="查看磁性碳珠的三维模型"><span class="pulse"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></span><span class="leader"></span><span class="bead-label">磁性碳珠</span></button>
 </section>
@@ -137,11 +139,11 @@
 <details open data-mode="0" data-img="core" data-name="V55 整机" data-alt="V55 概念模型，左侧为静置池，右侧为提升机构">
 <summary>分离残渣和浮油</summary><div><small>每批 72 L</small><p>先用筛网拦下大块食物残渣。静置 18 分钟后，由操作人员撇去浮油并排出底部沉渣。泵从中间水层抽取 66 L 液体。</p></div></details>
 <details data-mode="6" data-img="bead" data-name="磁性碳珠" data-alt="磁性碳珠渲染图及显示中心通孔的剖视图">
-<summary>吸附溶解性有机物</summary><div><small>湿珠装填量 2 kg</small><p>水流经装有多孔碳珠的吸附床，部分溶解分子会附着在炭的表面。这就是吸附。中心通孔让水也能接触到碳珠内部。</p></div></details>
+<summary>吸附溶解性有机物</summary><div><small>湿珠装填量 2 kg</small><p>水以每小时 32 L 的流量通过多孔碳珠吸附床，部分溶解分子会附着在炭的表面。这就是吸附。中心通孔让水也能接触到碳珠内部。</p></div></details>
 <details data-mode="4" data-img="p07" data-name="超滤装置" data-alt="立式膜过滤器旁的清水箱和反洗泵">
 <summary>过滤并储存待检水</summary><div><small>最多 58 L 待检</small><p>可清洗滤网和超滤装置拦截细小颗粒。滤后的水进入储水箱等待检测。独立水泵抽取清水冲洗滤网，并对超滤装置进行反洗。</p></div></details>
 <details data-mode="1" data-img="photo" data-name="再生槽" data-alt="浅槽上方紫外灯与膜盒的分层示意图">
-<summary>湿珠再生</summary><div><small>槽内处理 71 分钟，可选紫外照射</small><p>水在湿珠和六个膜盒之间循环。小分子可透过膜进入盒内。紫外光可能帮助悬浮在水中的二氧化钛分解这些分子。按设计，膜将催化剂与湿珠隔开。</p></div></details>
+<summary>湿珠再生</summary><div><small>槽内处理 71 分钟，可选紫外照射</small><p>预洗 5 分钟后，水在湿珠和六个膜盒之间循环。小分子可透过膜进入盒内。紫外光可能帮助悬浮在水中的二氧化钛分解这些分子。按设计，膜将催化剂与湿珠隔开。</p></div></details>
 <details data-mode="7" data-img="drum" data-name="磁力回收滚筒" data-alt="磁力回收滚筒与刮板剖视图">
 <summary>回收并检查湿珠</summary><div><small>磁力分离</small><p>漂洗两次后，旋转的磁滚筒带起湿珠，刮板将其导入料斗。回装前要检查破损与残留情况，并确认剩余吸附容量足以处理下一批。</p></div></details>
 </div></div>
@@ -161,8 +163,8 @@
 <h2 id="research-title">光照怎样帮助<br> <em>湿珠再生？</em></h2>
 <p>清洗时，部分有机分子可能从炭的孔隙中脱附，再穿过膜进入膜盒。紫外光能激活盒内悬浮在水中的二氧化钛，促使部分有机分子分解。</p>
 <p>如果能让膜盒内这些分子的浓度保持在较低水平，更多有机分子就有可能从湿珠中脱附，为下一批吸附腾出空间。</p>
-<p>我们希望用不同批次的食堂废水验证，在出水水质要求相同的前提下，能否让每包湿珠稳定地多复用一次。</p>
-<button class="text-link" data-view="2"><svg class="icon" aria-hidden="true"><use href="#cube"/></svg>查看膜盒的三维模型</button>
+<p>我们希望用不同批次的食堂废水验证，在出水水质要求相同的前提下，能否让每包湿珠稳定地多复用一次。只有收益足以抵偿成本时，才考虑保留紫外灯。</p>
+<div class="ax-links"><a href="#light">光催化演示</a></div><button class="text-link" data-view="2"><svg class="icon" aria-hidden="true"><use href="#cube"/></svg>查看膜盒的三维模型</button>
 </div>
 <div class="capacity">
 <h3>接下来准备验证的三项改进</h3>
@@ -171,6 +173,45 @@
 <li><span aria-hidden="true">03</span><div><h4>为每个膜盒单独供氧</h4><p>在各膜盒内尝试微曝气，检验补充氧气能否帮助催化剂分解更多溶解性有机物。</p></div></li>
 </ol>
 </div></div></section>
+<section id="light" class="ax-block" data-uv="1" data-results="[[3, 3], [2, 3], [2, 2]]" aria-labelledby="ax-title"><div class="ax-inner">
+ <p class="ax-over">光催化交互演示 · V55 仿真</p><h2 id="ax-title">开灯，湿珠能多用一次吗？</h2><p class="ax-summary">先选进入湿珠床的可溶性化学需氧量（COD），再开关紫外灯。每组对照的膜片、催化剂、曝气和清洗时间都相同。</p>
+ <div class="ax-choicebar"><div class="ax-choices" role="group" aria-label="模型条件"><button type="button" data-load="0" aria-pressed="true">500 mg/L · 基准</button><button type="button" data-load="1" aria-pressed="false">510 mg/L · 快反应</button><button type="button" data-load="2" aria-pressed="false">510 mg/L · 快反应 + 预留 1%</button></div></div>
+ <div class="ax-mobile" aria-hidden="true"></div><div class="ax-box"><div class="ax-vis"><div class="ax-actions"><strong>单个膜盒剖面</strong>
+ <div class="ax-lamps" role="group" aria-label="紫外灯状态"><button type="button" data-lamp="0" aria-pressed="false">关灯</button><button type="button" data-lamp="1" aria-pressed="true">开灯</button></div></div>
+ <svg class="ax-scene" viewBox="0 0 468 271" role="img" aria-label="左侧是湿珠与洗液，溶解的有机物可以穿过中间的膜进入右侧独立的催化剂悬浮液。">
+ <defs>
+ <linearGradient id="ax-sea" x2="0" y2="1"><stop stop-color="#166076"/><stop offset="1" stop-color="#0f4454"/></linearGradient>
+ <linearGradient id="ax-ray" x2="0" y2="1"><stop stop-color="#c6a9ff" stop-opacity=".85"/><stop offset="1" stop-color="#917afd" stop-opacity="0"/></linearGradient>
+ <radialGradient id="ax-carbon" cx=".28" cy=".2" r=".76"><stop stop-color="#477783"/><stop offset=".6" stop-color="#173740"/><stop offset="1" stop-color="#071e29"/></radialGradient>
+ <clipPath id="ax-crop"><circle cx="92" cy="147" r="60"/></clipPath>
+ </defs>
+ <text x="10" y="24">湿珠洗液</text><text x="354" y="24" text-anchor="middle">365 nm 紫外灯</text>
+ <path d="M8 80Q50 73 116 80T247 80H460V215Q460 232 443 232H25Q8 232 8 215Z" fill="url(#ax-sea)" stroke="#5694a5" stroke-width="1.5"/>
+ <path d="M256 80H451V215Q451 224 442 224H256Z" fill="#0c3950"/>
+ <path d="M250 56V218Q250 229 263 229H444Q456 229 456 217V56" stroke="#90d5d9" fill="none" stroke-width="4"/>
+ <rect x="239" y="62" width="21" height="163" rx="3" stroke="#d7ffef" fill="#5bacae"/><path d="M249 67V223" stroke="#124956" stroke-width="6" stroke-dasharray="3 5"/>
+ <rect x="281" y="41" width="147" height="21" rx="9" fill="#071d2e" stroke="#61949f"/>
+ <rect class="ax-tube" x="289" y="47" width="131" height="9" rx="4"/>
+ <g class="ax-beam"><path d="M291 56H418L450 216H262Z" fill="url(#ax-ray)"/><path d="M300 61L276 158M353 61V172M407 61L435 158" fill="none" stroke="#eedfff" stroke-dasharray="5 6" opacity=".7"/></g>
+ <circle cx="92" cy="147" r="61" fill="url(#ax-carbon)" stroke="#8eb4b6" stroke-width="1.7"/>
+ <g clip-path="url(#ax-crop)"><circle cx="59" cy="64" r="4.7" fill="#010d14" opacity="0.40"/><circle cx="63" cy="66" r="1" fill="#4d828b" opacity="0.77"/><circle cx="80" cy="123" r="1" fill="#0a2730" opacity="0.57"/><circle cx="78" cy="133" r="3.8" fill="#0a2730" opacity="0.50"/><circle cx="142" cy="114" r="2.4" fill="#0a2730" opacity="0.44"/><circle cx="126" cy="192" r="3.8" fill="#4d828b" opacity="0.63"/><circle cx="140" cy="169" r="3.8" fill="#010d14" opacity="0.56"/><circle cx="135" cy="154" r="3.8" fill="#0a2730" opacity="0.81"/><circle cx="115" cy="177" r="3.8" fill="#010d14" opacity="0.58"/><circle cx="140" cy="66" r="1.8" fill="#4d828b" opacity="0.60"/><circle cx="111" cy="66" r="2.4" fill="#7dabaa" opacity="0.40"/><circle cx="142" cy="87" r="1" fill="#7dabaa" opacity="0.35"/><circle cx="92" cy="137" r="3.8" fill="#4d828b" opacity="0.41"/><circle cx="97" cy="152" r="1" fill="#4d828b" opacity="0.48"/><circle cx="54" cy="143" r="3.8" fill="#7dabaa" opacity="0.50"/><circle cx="89" cy="80" r="2.4" fill="#7dabaa" opacity="0.40"/><circle cx="119" cy="188" r="3.8" fill="#7dabaa" opacity="0.33"/><circle cx="66" cy="85" r="2.4" fill="#010d14" opacity="0.34"/><circle cx="147" cy="77" r="2.4" fill="#4d828b" opacity="0.76"/><circle cx="105" cy="185" r="3.8" fill="#010d14" opacity="0.59"/><circle cx="93" cy="82" r="4.7" fill="#7dabaa" opacity="0.44"/><circle cx="129" cy="176" r="2.4" fill="#010d14" opacity="0.64"/><circle cx="40" cy="147" r="3.8" fill="#7dabaa" opacity="0.50"/><circle cx="112" cy="139" r="4.7" fill="#7dabaa" opacity="0.49"/><circle cx="138" cy="69" r="3.8" fill="#7dabaa" opacity="0.33"/><circle cx="118" cy="151" r="4.7" fill="#7dabaa" opacity="0.80"/><circle cx="33" cy="98" r="2.4" fill="#4d828b" opacity="0.58"/><circle cx="98" cy="146" r="2.4" fill="#4d828b" opacity="0.68"/><circle cx="73" cy="187" r="2.4" fill="#010d14" opacity="0.64"/><circle cx="122" cy="119" r="2.4" fill="#010d14" opacity="0.77"/><circle cx="115" cy="191" r="1" fill="#7dabaa" opacity="0.50"/><circle cx="147" cy="94" r="2.4" fill="#010d14" opacity="0.49"/><circle cx="91" cy="202" r="4.7" fill="#7dabaa" opacity="0.62"/><circle cx="48" cy="162" r="4.7" fill="#010d14" opacity="0.37"/><circle cx="141" cy="101" r="3.8" fill="#4d828b" opacity="0.67"/><circle cx="107" cy="201" r="4.7" fill="#0a2730" opacity="0.52"/><circle cx="62" cy="195" r="1" fill="#7dabaa" opacity="0.63"/><circle cx="139" cy="148" r="3.8" fill="#7dabaa" opacity="0.34"/><circle cx="76" cy="95" r="2.4" fill="#0a2730" opacity="0.85"/><circle cx="40" cy="181" r="4.7" fill="#4d828b" opacity="0.37"/><circle cx="115" cy="126" r="1.8" fill="#010d14" opacity="0.74"/><circle cx="125" cy="175" r="4.7" fill="#4d828b" opacity="0.79"/><circle cx="62" cy="144" r="1.8" fill="#010d14" opacity="0.52"/><circle cx="61" cy="169" r="1.8" fill="#0a2730" opacity="0.72"/><circle cx="51" cy="190" r="1.8" fill="#7dabaa" opacity="0.85"/><circle cx="92" cy="181" r="4.7" fill="#4d828b" opacity="0.55"/><circle cx="87" cy="132" r="3.8" fill="#4d828b" opacity="0.67"/><circle cx="36" cy="177" r="2.4" fill="#7dabaa" opacity="0.80"/><circle cx="54" cy="70" r="4.7" fill="#010d14" opacity="0.64"/><circle cx="91" cy="175" r="1" fill="#0a2730" opacity="0.56"/><circle cx="92" cy="129" r="3.8" fill="#7dabaa" opacity="0.75"/><circle cx="84" cy="190" r="1" fill="#4d828b" opacity="0.67"/><circle cx="73" cy="177" r="3.8" fill="#0a2730" opacity="0.84"/><circle cx="106" cy="181" r="4.7" fill="#010d14" opacity="0.43"/><circle cx="61" cy="105" r="4.7" fill="#7dabaa" opacity="0.67"/><circle cx="122" cy="164" r="2.4" fill="#0a2730" opacity="0.80"/><circle cx="143" cy="177" r="2.4" fill="#4d828b" opacity="0.81"/><circle cx="67" cy="168" r="1" fill="#0a2730" opacity="0.79"/><circle cx="121" cy="118" r="2.4" fill="#4d828b" opacity="0.62"/><circle cx="70" cy="100" r="3.8" fill="#4d828b" opacity="0.83"/><circle cx="94" cy="194" r="1" fill="#4d828b" opacity="0.74"/><circle cx="83" cy="171" r="1.8" fill="#0a2730" opacity="0.75"/><circle cx="122" cy="182" r="3.8" fill="#7dabaa" opacity="0.73"/><circle cx="74" cy="159" r="2.4" fill="#0a2730" opacity="0.52"/><circle cx="118" cy="147" r="1" fill="#4d828b" opacity="0.58"/><circle cx="119" cy="120" r="4.7" fill="#010d14" opacity="0.41"/><circle cx="100" cy="140" r="2.4" fill="#4d828b" opacity="0.45"/><circle cx="65" cy="188" r="1.8" fill="#4d828b" opacity="0.77"/><circle cx="95" cy="156" r="1.8" fill="#4d828b" opacity="0.82"/><circle cx="104" cy="198" r="4.7" fill="#0a2730" opacity="0.65"/><circle cx="136" cy="72" r="2.4" fill="#010d14" opacity="0.44"/><circle cx="78" cy="162" r="2.4" fill="#0a2730" opacity="0.63"/><circle cx="108" cy="143" r="2.4" fill="#0a2730" opacity="0.54"/><circle cx="103" cy="159" r="1" fill="#7dabaa" opacity="0.79"/><circle cx="140" cy="120" r="3.8" fill="#010d14" opacity="0.68"/><circle cx="54" cy="173" r="1.8" fill="#010d14" opacity="0.35"/><circle cx="44" cy="73" r="3.8" fill="#7dabaa" opacity="0.51"/><circle cx="58" cy="199" r="2.4" fill="#010d14" opacity="0.82"/><circle cx="39" cy="151" r="4.7" fill="#0a2730" opacity="0.79"/><circle cx="98" cy="74" r="3.8" fill="#010d14" opacity="0.40"/><circle cx="107" cy="174" r="3.8" fill="#4d828b" opacity="0.69"/><circle cx="120" cy="105" r="4.7" fill="#7dabaa" opacity="0.85"/><circle cx="134" cy="118" r="3.8" fill="#0a2730" opacity="0.67"/><circle cx="96" cy="74" r="1" fill="#4d828b" opacity="0.53"/><circle cx="142" cy="134" r="2.4" fill="#010d14" opacity="0.78"/><circle cx="52" cy="194" r="1" fill="#4d828b" opacity="0.46"/><circle cx="51" cy="163" r="2.4" fill="#010d14" opacity="0.65"/><circle cx="81" cy="118" r="1" fill="#7dabaa" opacity="0.65"/><circle cx="54" cy="107" r="1.8" fill="#010d14" opacity="0.37"/><circle cx="80" cy="109" r="1.8" fill="#4d828b" opacity="0.79"/><circle cx="70" cy="172" r="1.8" fill="#7dabaa" opacity="0.45"/><circle cx="35" cy="96" r="4.7" fill="#010d14" opacity="0.85"/><circle cx="145" cy="157" r="3.8" fill="#010d14" opacity="0.58"/><circle cx="110" cy="105" r="2.4" fill="#010d14" opacity="0.70"/><circle cx="91" cy="76" r="3.8" fill="#0a2730" opacity="0.64"/><circle cx="54" cy="123" r="3.8" fill="#0a2730" opacity="0.55"/><circle cx="107" cy="163" r="2.4" fill="#7dabaa" opacity="0.36"/><circle cx="68" cy="123" r="4.7" fill="#010d14" opacity="0.37"/><circle cx="60" cy="165" r="1.8" fill="#0a2730" opacity="0.36"/><circle cx="78" cy="117" r="1" fill="#7dabaa" opacity="0.68"/><circle cx="87" cy="202" r="3.8" fill="#010d14" opacity="0.62"/><circle cx="142" cy="66" r="1" fill="#4d828b" opacity="0.37"/><circle cx="45" cy="184" r="2.4" fill="#4d828b" opacity="0.59"/><circle cx="123" cy="180" r="4.7" fill="#010d14" opacity="0.83"/><circle cx="123" cy="87" r="3.8" fill="#4d828b" opacity="0.80"/><circle cx="133" cy="67" r="1.8" fill="#7dabaa" opacity="0.47"/><circle cx="103" cy="140" r="2.4" fill="#0a2730" opacity="0.56"/><circle cx="144" cy="191" r="1.8" fill="#010d14" opacity="0.73"/><circle cx="72" cy="158" r="2.4" fill="#7dabaa" opacity="0.66"/><circle cx="67" cy="197" r="1.8" fill="#0a2730" opacity="0.56"/><circle cx="70" cy="118" r="1" fill="#0a2730" opacity="0.52"/><circle cx="140" cy="120" r="3.8" fill="#0a2730" opacity="0.66"/><circle cx="65" cy="81" r="1" fill="#4d828b" opacity="0.83"/><circle cx="41" cy="154" r="1" fill="#0a2730" opacity="0.76"/><circle cx="62" cy="138" r="1" fill="#010d14" opacity="0.42"/><circle cx="51" cy="96" r="1" fill="#0a2730" opacity="0.73"/><circle cx="141" cy="143" r="1" fill="#0a2730" opacity="0.64"/><circle cx="147" cy="100" r="4.7" fill="#010d14" opacity="0.79"/><circle cx="62" cy="195" r="1" fill="#4d828b" opacity="0.38"/><circle cx="65" cy="116" r="1.8" fill="#7dabaa" opacity="0.47"/><circle cx="49" cy="193" r="1.8" fill="#4d828b" opacity="0.65"/><circle cx="33" cy="143" r="4.7" fill="#010d14" opacity="0.39"/><circle cx="33" cy="199" r="2.4" fill="#4d828b" opacity="0.82"/><circle cx="44" cy="145" r="4.7" fill="#4d828b" opacity="0.60"/><circle cx="80" cy="88" r="3.8" fill="#4d828b" opacity="0.79"/><circle cx="39" cy="196" r="4.7" fill="#4d828b" opacity="0.77"/><circle cx="63" cy="132" r="4.7" fill="#4d828b" opacity="0.62"/><circle cx="129" cy="110" r="2.4" fill="#4d828b" opacity="0.59"/><circle cx="129" cy="75" r="1" fill="#7dabaa" opacity="0.38"/><circle cx="55" cy="158" r="4.7" fill="#7dabaa" opacity="0.36"/><circle cx="107" cy="179" r="1.8" fill="#7dabaa" opacity="0.49"/><circle cx="62" cy="158" r="1.8" fill="#0a2730" opacity="0.45"/><circle cx="48" cy="138" r="2.4" fill="#4d828b" opacity="0.73"/><circle cx="79" cy="188" r="2.4" fill="#7dabaa" opacity="0.75"/><circle cx="94" cy="179" r="3.8" fill="#7dabaa" opacity="0.42"/><circle cx="60" cy="190" r="2.4" fill="#7dabaa" opacity="0.51"/><circle cx="70" cy="146" r="1" fill="#0a2730" opacity="0.54"/><circle cx="91" cy="128" r="4.7" fill="#4d828b" opacity="0.70"/><circle cx="110" cy="180" r="4.7" fill="#010d14" opacity="0.39"/><circle cx="84" cy="157" r="1" fill="#7dabaa" opacity="0.83"/><circle cx="120" cy="128" r="4.7" fill="#7dabaa" opacity="0.67"/><circle cx="87" cy="110" r="3.8" fill="#0a2730" opacity="0.44"/><circle cx="135" cy="82" r="1.8" fill="#4d828b" opacity="0.65"/><path d="M23 148H63Q82 148 83 126M83 146L110 177H161M90 148H150" stroke="#527b84" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+ <ellipse cx="92" cy="147" rx="19" ry="17" stroke="#5d8894" stroke-width="3" fill="#031a27"/>
+ <path d="M174 139H222L215 132M222 139L215 146M273 139H310L303 132M310 139L303 146" stroke="#c6fff4" stroke-width="2.2" stroke-linejoin="round" fill="none"/>
+ <circle cx="370" cy="143" r="1.8" fill="#bafff8" opacity=".8"/><circle cx="328" cy="158" r="2.3" fill="#bafff8" opacity=".8"/><circle cx="311" cy="153" r="3.1" fill="#bafff8" opacity=".8"/><circle cx="365" cy="176" r="3.1" fill="#bafff8" opacity=".8"/><circle cx="329" cy="193" r="2.3" fill="#bafff8" opacity=".8"/><circle cx="290" cy="175" r="1.8" fill="#bafff8" opacity=".8"/><circle cx="343" cy="109" r="2.3" fill="#bafff8" opacity=".8"/><circle cx="389" cy="219" r="1.8" fill="#bafff8" opacity=".8"/><circle cx="436" cy="113" r="3.1" fill="#bafff8" opacity=".8"/><circle cx="426" cy="126" r="3.1" fill="#bafff8" opacity=".8"/><circle cx="420" cy="102" r="1.8" fill="#bafff8" opacity=".8"/><circle cx="316" cy="146" r="1.8" fill="#bafff8" opacity=".8"/><circle cx="310" cy="208" r="3.1" fill="#bafff8" opacity=".8"/><circle cx="291" cy="141" r="2.3" fill="#bafff8" opacity=".8"/><circle cx="438" cy="201" r="1.8" fill="#bafff8" opacity=".8"/><circle cx="289" cy="94" r="2.3" fill="#bafff8" opacity=".8"/><circle cx="415" cy="210" r="1.8" fill="#bafff8" opacity=".8"/><circle cx="294" cy="148" r="3.1" fill="#bafff8" opacity=".8"/><circle cx="413" cy="151" r="1.8" fill="#bafff8" opacity=".8"/><circle cx="409" cy="138" r="3.1" fill="#bafff8" opacity=".8"/><circle cx="429" cy="196" r="2.3" fill="#bafff8" opacity=".8"/><circle cx="360" cy="158" r="2.3" fill="#bafff8" opacity=".8"/><circle cx="303" cy="102" r="1.8" fill="#bafff8" opacity=".8"/><circle cx="349" cy="169" r="1.8" fill="#bafff8" opacity=".8"/><circle cx="344" cy="101" r="3.1" fill="#bafff8" opacity=".8"/><circle cx="293" cy="211" r="2.3" fill="#bafff8" opacity=".8"/><circle cx="300" cy="183" r="3.1" fill="#bafff8" opacity=".8"/><circle cx="285" cy="125" r="2.3" fill="#bafff8" opacity=".8"/><circle cx="331" cy="205" r="1.8" fill="#bafff8" opacity=".8"/><circle cx="406" cy="173" r="2.3" fill="#bafff8" opacity=".8"/><circle cx="327" cy="138" r="3.1" fill="#bafff8" opacity=".8"/><circle cx="307" cy="206" r="2.3" fill="#bafff8" opacity=".8"/><circle cx="413" cy="110" r="1.8" fill="#bafff8" opacity=".8"/><circle cx="340" cy="174" r="1.8" fill="#bafff8" opacity=".8"/><circle cx="349" cy="137" r="2.3" fill="#bafff8" opacity=".8"/><circle cx="350" cy="168" r="3.1" fill="#bafff8" opacity=".8"/><circle cx="416" cy="105" r="2.3" fill="#bafff8" opacity=".8"/><circle cx="409" cy="158" r="3.1" fill="#bafff8" opacity=".8"/><circle cx="363" cy="128" r="1.8" fill="#bafff8" opacity=".8"/><circle cx="376" cy="126" r="1.8" fill="#bafff8" opacity=".8"/><circle cx="86" cy="180" r="4.3" fill="#ffb355"/><circle cx="91" cy="89" r="4.3" fill="#ffb355"/><circle cx="115" cy="114" r="4.3" fill="#ffb355"/><circle cx="168" cy="131" r="4.3" fill="#ffb355"/><circle cx="177" cy="194" r="4.3" fill="#ffb355"/><circle cx="152" cy="101" r="4.3" fill="#ffb355"/><circle cx="209" cy="165" r="4.3" fill="#ffb355"/><circle cx="207" cy="115" r="4.3" fill="#ffb355"/><circle cx="393" cy="199" r="4.3" fill="#ffb355"/><circle cx="416" cy="152" r="4.3" fill="#ffb355"/><g class="ax-extra"><circle cx="420" cy="120" r="4.3" fill="#ffb355"/><circle cx="366" cy="175" r="4.3" fill="#ffb355"/><circle cx="314" cy="188" r="4.3" fill="#ffb355"/><circle cx="382" cy="113" r="4.3" fill="#ffb355"/><circle cx="328" cy="149" r="4.3" fill="#ffb355"/><circle cx="302" cy="106" r="4.3" fill="#ffb355"/></g><circle class="ax-particle" cx="118" cy="117" r="5" style="animation-delay:-1s" fill="#ffb355"/><circle class="ax-particle" cx="118" cy="148" r="5" style="animation-delay:-3.2s" fill="#ffb355"/><circle class="ax-particle" cx="118" cy="174" r="5" style="animation-delay:-4.9s" fill="#ffb355"/>
+ <path d="M341 119V146M328 132H354M374 181V198M365 190H383" stroke-width="3" stroke-linecap="round" stroke="#ece0ff" class="ax-photo"/>
+ <text x="92" y="258" text-anchor="middle">磁性碳珠</text><text x="249" y="258" text-anchor="middle">隔离膜</text><text x="389" y="258" text-anchor="middle">水中 TiO₂</text>
+ </svg><div class="ax-legend"><span>有机物</span><span>悬浮 TiO₂</span><button type="button" class="ax-pause">暂停</button></div>
+ <p class="ax-mechanism">紫外光激活膜盒水中的 TiO₂，消耗部分有机物，有助于维持跨膜扩散。</p></div>
+ <div class="ax-out" role="status" aria-live="polite" aria-atomic="true"><p class="ax-load">500 mg/L · 开灯</p>
+ <div class="ax-count"><b>3</b><span>批 · 复用 2 次</span></div>
+ <div class="ax-row" aria-hidden="true"><span>首次使用</span><span>复用 1</span><span>复用 2</span></div>
+ <p class="ax-effect">开灯后跨膜净转移量约增加 5.5%，模型中氧化量仍不足吸附总量的 1%。</p>
+ <p class="ax-compare">关灯 3 批 / 开灯 3 批</p></div></div>
+ <div class="ax-note"><p>图中画出六个膜盒中的一个，分子运动只示意扩散方向。批次按整包湿珠不补料计算，结果均为模型预测，尚无实测。</p><a href="#lifetime">查看复用条件 ↓</a></div>
+ <details id="ax-method"><summary>模型依据与实物验证计划</summary><p>基准情景下，三批湿珠假设吸附量为 66 L × 500 mg/L × 30% × 3 = 29.70 g COD 当量。三次清洗累计进入六个膜盒的净转移量，关灯为 1.192 g，开灯为 1.258 g，其中 0.127 g 由模型计为氧化。30% 是吸附假设，预算未计入开灯节省。</p><p>模型假设撇油前的油体积分数为 0.5%。进入湿珠床的 66 L 液体另设可溶性 COD 负荷。每包湿珠沥水后为 2 kg。计划检查膜泄漏、珠体破损及铁、钛残留。</p><p>计划取膜两侧水样，用新一批残液检验旧珠容量。分别在有、无 TiO₂ 条件下对比开灯与关灯，另设封闭对照。再逐项调整洗液循环、灯距和曝气量，判断哪一项影响下一轮复用。</p>
+ <p>AquaLoop V55 配对计算 [18、24、35]，2026 年 12 月 24 日。以下研究使用其他液体或材料。</p><p><a href="https://doi.org/10.1016/j.apcatb.2006.10.007" rel="noopener noreferrer" target="_blank">分隔式反应器 [33]</a> · <a href="https://doi.org/10.3390/catal7080224" rel="noopener noreferrer" target="_blank">跨膜扩散 [33a]</a> · <a href="https://doi.org/10.1016/j.desal.2009.06.015" rel="noopener noreferrer" target="_blank">孔内扩散限制 [34]</a> · <a href="https://doi.org/10.1016/j.jphotochem.2006.03.028" rel="noopener noreferrer" target="_blank">合成染料研究 [23]</a></p></details>
+ </div></section>
+
 <section id="lifetime" aria-labelledby="life-title">
 <div class="wrap chapter lifegrid">
 <div class="lifeinfo">
@@ -190,7 +231,7 @@
 <tr><th scope="row">光催化反应加快<span>510 mg/L · 乐观假设</span></th><td>1</td><td>2</td></tr>
 </tbody></table>
 <p class="chart-units">表中浓度指进入吸附床的可溶性化学需氧量（COD）。</p>
-<p class="life-verdict">基准负荷下，开灯和关灯的预计复用次数相同。负荷较高时，如果光催化反应能加快，同一包湿珠有望多复用一次。但只要多预留少量吸附容量，这项优势就会消失。</p>
+<p class="life-verdict">基准负荷下，开灯和关灯的预计复用次数相同。负荷较高时，如果光催化反应能加快，同一包湿珠有望多复用一次。但只要多预留 1% 的吸附容量，这项优势就会消失。</p>
 <p class="life-stage">AI 辅助仿真，尚未开展实物试验</p>
 <a class="next-wash" href="#research">查看后续改进方向<span aria-hidden="true">↑</span></a>
 </div>
@@ -225,7 +266,7 @@
 <p class="eyebrow">校园应用</p>
 <h2 id="schoolsTitle">多一道处理，<em>值得吗？</em></h2>
 <p class="standfirst">如果目的只是除去浮油，撇油可能已经足够。我们会先了解那些把撇油后的残液单独收集、并已为进一步处理付费的学校。</p>
-<a class="pricing-link" href="#pricing">查看拟售价与成本估算 <span aria-hidden="true">↓</span></a>
+<a class="pricing-link" href="#compare">对比六款产品 ↓</a>　<a class="pricing-link" href="#pricing">查看拟售价与成本估算 <span aria-hidden="true">↓</span></a>
 <div class="comparison">
 <div class="trial">
 <h3>同一批水，三种处理方式</h3>
@@ -239,29 +280,45 @@
 <div class="school-decision">
 <h3>学校需要记录什么？</h3>
 <p>后勤和财务人员先约定水质目标、工时和价格上限。实验室在超滤前检测可溶性化学需氧量和溶解性有机碳。计算每升达到目标水质的出水成本时，清理设备和失败批次也要计入总成本。</p>
-<p>如果普通活性炭能以更低的成本、更少的工时达到同一目标，我们会推荐普通活性炭。食堂仍需人工撇油，学校也要继续履行清运合同。</p>
+<p>如果普通活性炭计入清洗和失败批次后的每升合格出水成本更低，我们会推荐普通活性炭。食堂仍需人工撇油，学校也要继续履行清运合同。</p>
 <a class="button plan" href="assets/AquaLoop-V55-Pilot-zh.pdf" download><svg class="icon" aria-hidden="true"><use href="#download"/></svg>试点计划表</a>
 <p class="micro">可填写的 PDF · 1 页</p>
 </div>
 </div>
 </div></section>
+<section id="compare" aria-labelledby="ax-compare-title" class="ax-block"><div class="ax-inner"><p class="ax-over">竞品对比 · 六款产品</p><h2 id="ax-compare-title">食堂还可以选什么？</h2><p class="ax-summary">处理溶解性有机物时，最接近的替代方案是普通颗粒活性炭床。若只需去除浮油，撇油或隔油设备可能已经够用。</p>
+ <table aria-labelledby="ax-compare-title" aria-describedby="ax-caption"><thead><tr><th scope="col">品牌与型号</th><th scope="col">用途与规格</th><th scope="col">价格与口径</th><th scope="col">来源</th></tr></thead><tbody><tr><th scope="row">AquaLoop<span>V55</span></th><td>磁性碳珠回收 · 每批 72 L</td><td><b>13,000 元</b><small>整机拟售价</small></td><td><a href="#pricing">成本模型 [2, 27]</a></td></tr><tr><th scope="row">和泰 HHitech<span>PC-10AC-G</span></th><td>10 英寸颗粒活性炭滤芯</td><td><b>89 元</b><small>单支，另配滤壳</small></td><td><a href="https://www.instrument.com.cn/netshow/SH100315/H1085529.htm" rel="noopener noreferrer" target="_blank">目录 [36]</a></td></tr><tr><th scope="row">Pure Water Products<span>bw001</span></th><td>1 立方英尺炭床 · 最高 5 美制加仑/分钟</td><td><b>US$799</b><small>零售价</small></td><td><a href="https://www.purewaterproducts.com/fleck-5600-backwashing-filters/" rel="noopener noreferrer" target="_blank">零售商 [29]</a></td></tr><tr><th scope="row">WECO<span>CCMG-1465</span></th><td>3.5 立方英尺滤料 · 最高 13.1 美制加仑/分钟</td><td><b>US$3,945</b><small>零售价</small></td><td><a href="https://www.wecofilters.com/systems/commercial-water-filters/ccmg-1465.html" rel="noopener noreferrer" target="_blank">厂商 [37]</a></td></tr><tr><th scope="row">广州艾姆波特<span>AMTTCY-S-5/T</span></th><td>隔油提升设备 · 5 m³/小时</td><td><b>75,240 元</b><small>未税列价</small></td><td><a href="https://www.engires.com/supplierPrice.html?orgId=1010957&amp;pageNum=1&amp;title=%E5%B9%BF%E5%B7%9E%E8%89%BE%E5%A7%86%E6%B3%A2%E7%89%B9%E7%8E%AF%E4%BF%9D%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&amp;type=68" rel="noopener noreferrer" target="_blank">价格库 [28]</a></td></tr><tr><th scope="row">广州艾姆波特<span>AM-WSZ-5</span></th><td>一体化污水处理设备 · 5 m³/天</td><td><b>110,450 元</b><small>未税列价</small></td><td><a href="https://www.engires.com/supplierPrice.html?orgId=1010957&amp;pageNum=1&amp;title=%E5%B9%BF%E5%B7%9E%E8%89%BE%E5%A7%86%E6%B3%A2%E7%89%B9%E7%8E%AF%E4%BF%9D%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&amp;type=68" rel="noopener noreferrer" target="_blank">价格库 [28]</a></td></tr></tbody></table>
+ <div class="ax-note"><p id="ax-caption">价格摘自 2026 年 12 月 24 日版资料。滤芯、反冲洗过滤器和一体化设备用途各异，标称水处理流量无法预测处理食堂残液时的使用寿命。</p><a href="#pricing">试点与成本 ↓</a></div>
+ <p class="ax-proof"><strong>什么时候选择普通活性炭？</strong>分取同一批撇油残液，统一干炭质量、接触时间和末端过滤条件。将工时、清洗、废弃物和失败批次纳入核算。若普通活性炭的每升合格出水成本更低，我们会推荐它。</p>
+ <details><summary>普通活性炭采购价能有多低？</summary><p>葫芦岛一笔 50 吨的颗粒活性炭采购中标单价折合 12.37 元/kg。学校小批量采购仍要另询到校价和废炭回收费用。 <a href="https://www.hldggzyjyzx.com.cn/jyxx/003002/003002003/20260608/4304e39a-d85f-46a8-ba60-43fdfa8339d8.html" rel="noopener noreferrer" target="_blank">中标公告 [30]</a> · <a href="https://www.epa.gov/sdwa/overview-drinking-water-treatment-technologies" rel="noopener noreferrer" target="_blank">活性炭吸附原理 [17]</a></p></details></div></section>
 <section id="pricing" aria-labelledby="price-title"><div class="wrap chapter">
 <p class="eyebrow">试点与定价计划</p><h2 id="price-title">学校需要<em>花多少钱？</em></h2><p class="standfirst">我们已访谈本校一位食堂负责人。试点尚未获批，也没有订单或供货协议。以下金额均为方案估算。</p>
-<dl class="figures"><div><dt>整机拟售价</dt><dd class="amount">13,000<span class="currency"> 元</span></dd><dd>含首个主滤芯、六张再生膜、首包湿珠和催化剂。</dd></div>
+<div class="r-public-links"><a href="#delivery">交付与盈亏 ↓</a><a href="#evidence">参考文献与模型数据 ↓</a></div><dl class="figures"><div><dt>整机拟售价</dt><dd class="amount">13,000<span class="currency"> 元</span></dd><dd>含首个主滤芯、六张再生膜、首包湿珠和催化剂。</dd></div>
 <div><dt>后续每包湿珠拟售价</dt><dd class="amount">753<span class="currency"> 元</span></dd><dd>每包沥水后重 2 kg。具备兼容清洗和磁回收设备的用户可以单独购买。</dd></div>
 <div><dt>按采购价估算的单批成本</dt><dd class="amount">578<span class="currency"> 元</span></dd><dd>假设一个主滤芯用五批，一包湿珠用三批，含两次复用。</dd></div>
 <div><dt>按补充包拟售价估算的单批成本</dt><dd class="amount">615<span class="currency"> 元</span></dd><dd>学校按拟售价补充湿珠后的近似值。收入模型不计年度服务费。</dd></div>
-</dl>
+</dl><div class="r55" id="delivery"><p class="r-kick">每台设备 · 人民币元 · 情景估算 [25, 27]</p>
+ <h3>从原型到交付，每台增加 1,310 元</h3>
+ <p>整机拟售价为 13,000 元，含首套耗材。原型预算已含外协加工、包装和入厂运费。对外交付时，另按组装 16 小时、每小时 35 元计算工费，再加到校运费、安装费和保修预留。</p>
+ <div class="r-add"><div><span>付费组装</span><strong>560</strong></div><div><span>运输到校</span><strong>250</strong></div><div><span>安装</span><strong>200</strong></div><div><span>保修预留</span><strong>300</strong></div></div>
+ <div class="r-case"><div><span>集中采购 · 每台预计结余</span><b>+344.40</b><small>原型 11,345.60 + 1,310 = 12,655.60<br>13,000 − 12,655.60 = +344.40</small></div>
+ <div><span>分散采购 · 每台预计亏损</span><b>−1,584.60</b><small>原型 13,274.60 + 1,310 = 14,584.60<br>13,000 − 14,584.60 = −1,584.60</small></div></div>
+ <p class="r-caveat">目前尚无成交记录。以上为交付情景测算，尚未扣除税费、合规成本和管理费用。若目标毛利率为 15%，交付成本须控制在 11,050 元以内，目前两档都超过上限。 <a href="assets/03-AquaLoop-V55-References.pdf#page=10" target="_blank" rel="noopener">查看第 10 页计算依据 ↗</a></p></div>
 <div class="plan-grid"><div><h3>怎样找到第一所付费学校？</h3><ol><li><span aria-hidden="true">01</span><div><h4>筛选十家食堂</h4><p>从本校食堂开始，了解各家一周的残液量和专项处理账单，再核对预算、检测条件、安装空间和每批 72 L 的处理安排。</p></div></li>
 <li><span aria-hidden="true">02</span><div><h4>第一年争取完成一次受监督的对照试验</h4><p>申请开展三组对照。由学校事先约定工时和价格上限。我们用书面询价衡量购买意愿，询价不计入订单。</p></div></li>
 <li><span aria-hidden="true">03</span><div><h4>三年内争取完成首台付费安装</h4><p>若试点达标，我们会向周边学校演示磁滚筒回收湿珠的过程，展示每升合格出水的成本。团队直接销售并安装整机，之后回访食堂，记录清洁用时和补充湿珠的频率。</p></div></li>
 </ol></div>
-<div><details><summary>单批成本怎么算？</summary><p>按采购价，主滤芯每个 420 元，用五批后平均每批 84 元。每批新换六张再生膜，共 192 元。一包湿珠连同处置费共 660 元，分三批使用，平均每批 220 元。其余费用每批约 82 元。</p><p>按未取整数据，25 批合计约 14,439 元，未含人工和外部检测。若每批都换主滤芯，单批估算从 578 元升至 914 元。这里按耗材使用寿命分摊，整机已含首套耗材。</p><p>若学校按拟售价购买补充包，每包增加的 113 元分摊到三批，单批约 615 元。学校仍需支付清运费，预算也未计入灌溉节省。</p></details>
-<details><summary>销售收入能否覆盖成本？</summary><p>整机制造成本估算为 11,346–13,275 元。按 13,000 元拟售价计算，低成本情景余 1,654 元，高成本情景已差 275 元，尚未扣除人工、额外运费、安装和保修。要达到 15% 毛利率，交付总成本须降至 11,050 元以内。我们会在接单前向供应商询价。</p><p>每包湿珠预计采购价 640 元，拟售价 753 元，扣除采购成本后约余 15%，尚未计入检测和配送。假设运行 200 批，每包用三批，除首包外还需 66 包。补充包销售额为 49,698 元，扣除采购成本后余 7,458 元。实际需求和使用寿命仍待核实。</p></details>
-<details><summary>开启紫外灯能省钱吗？</summary><p>当前预算不计紫外照射带来的节省。开灯和关灯每批都用六张新膜。仅在乐观对照情景下，开灯可能让一包湿珠从两批增加到三批。按每包含处置费 660 元计算，平均每批可少支出 110 元，还须与新增电费、灯具折旧和维护费比较。</p></details>
-<details><summary>试制并验证一台设备需要多少钱？</summary><p>我们计划筹集 17,400 元，在一所学校试制和演示一台设备。其中设备 11,400 元，材料测试 1,000 元，初步台架试验 2,000 元，演示 1,000 元，预备费 2,000 元。若制造成本达到估算上限，预备费仅余 125 元。</p><p>计划申请校内经费、实验室机时和设备借用。三个滤芯各做五批，共 15 次完整试验，另行核算。抵扣整机已含的耗材后，我们会向环保科技企业申请支持。台架试验未通过或资金不足时将暂缓装配。</p></details>
+<div><details><summary>每批 578 元怎么算？</summary><p>主超滤总成按每套 420 元、使用 5 批估算，每批摊 84 元。再生膜片每批换 6 张，6 × 32 = 192 元。湿珠与报废处置按（640 + 20）÷ 3 = 220 元分摊。其他开支约 81.56 元。[25, 26]</p><p>其他开支含电费 0.50 元、水费 0.15 元、废液处置 22.22 元、催化剂 0.68 元、湿珠复核和主滤维护 45 元、日常耗材及固废处置 13 元。各项按未取整费率合计后再取小数。</p><p><b>84 + 192 + 220 + 81.56 = 577.56 元</b>，另计操作人工和外部检测。25 批水处理的分摊成本为 25 × 577.56 = 14,439 元。若每批更换主滤，总成本变为 577.56 − 84 + 420 = 913.56 元/批。原清运合同仍保留。[1, 26]</p></details>
+
+<details><summary>后续怎样单独销售湿珠？</summary><p>先向食堂直售含首套耗材的整机。之后，已有兼容清洗和磁回收设备的客户可单买 2 kg 湿珠包。每包 753 元替代 640 元采购成本，每批增加（753 − 640）÷ 3 元，学校约支出 615.22 元/批。[26, 27]</p><p>假设每包处理 3 批，200 批需要 67 包，扣除随设备供应的首包，另购 66 包。销售额 66 × 753 = 49,698 元。扣除 66 × 640 元采购成本，剩余 7,458 元仍需负担检测和交付等费用。不计年度服务收入。[27]</p></details>
+<details><summary>开灯能省钱吗？</summary><p>预算不计开灯节省。开灯和关灯均使用 6 张新膜片。若每包由两批延长至三批，湿珠和报废成本每批可少 660 ÷ 2 − 660 ÷ 3 = 110 元，还须扣除灯的使用费用。若另有可安全省掉膜片的洗法，110 元也不足以抵消 192 元膜片成本。[24, 26, 35]</p></details><details id="ax-cost-sources"><summary>这些估算依据是什么？</summary><p>团队分别估算学生自装原型和商业交付的成本。物料表、耗用费率与定价推算来自 2026 年 12 月 24 日的内部记录 [8, 25–27, 43]。以下公开资料只能核对部分单项。</p><p>以灯珠为例，365 nm 裸灯珠公开列价为每颗 6.80 或 8.80 元。预算为 6 排、每排 7 颗的装配灯板预留 471.60 元。催化剂参考列价为 79 元/100 g，预算按 95 元/100 g。材料适配性仍需验证。</p><p>每批假设耗电约 0.6246 kWh，按 0.80 元/kWh 计，辅助水量 30.44 L，按 5 元/m³ 计。组装工价和水电单价仍需用当地报价和账单核实，试点还需另计外检。</p><p><a href="https://www.912688.com/supply/4002104433.html" rel="noopener noreferrer" target="_blank">灯珠 [38]</a> · <a href="https://www.ehsy.com/product-AFV589" rel="noopener noreferrer" target="_blank">压力表 [39]</a> · <a href="https://huaxuejia.cn/goodsbuy/1734467" rel="noopener noreferrer" target="_blank">二氧化钛 [40]</a> · <a href="https://m.yupao.com/s/yp47015/" rel="noopener noreferrer" target="_blank">组装招聘参照 [41]</a> · <a href="https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202610/t20261025_4917677.html" rel="noopener noreferrer" target="_blank">工价参照 [42]</a> · <a href="https://fgw.beijing.gov.cn/bmcx/djcx/jzldj/202110/t20211025_2520169.htm" rel="noopener noreferrer" target="_blank">电价 [44]</a> · <a target="_blank" rel="noopener noreferrer" href="https://fgw.beijing.gov.cn/bmcx/djcx/jzldj/202003/t20200331_1752796.htm">水价 [44]</a> · <a href="https://swj.beijing.gov.cn/zwgk/zfcg/cghtgg/202402/P020240227632617242933.pdf#page=11" rel="noopener noreferrer" target="_blank">检测合同 [45]</a></p></details>
+<details><summary>试制并验证一台设备需要多少钱？</summary><p>我们计划筹集 17,400 元，在一所学校试制和演示一台设备。其中设备 11,400 元，材料测试 1,000 元，初步台架试验 2,000 元，演示 1,000 元，预备费 2,000 元。若制造成本达到估算上限，预备费仅余 125 元。</p><p>计划申请校内经费、实验室机时和设备借用。三个滤芯各做五批，共 15 次完整试验，另行核算。抵扣整机已含的耗材后，我们会向环保科技企业申请支持。台架试验未通过或资金不足时将暂缓装配。 [2, 8, 25, 27]</p></details>
 <details><summary>有多少食堂适合这套设备？</summary><p>据公开资料，<a href="https://www.samr.gov.cn/xw/xwfbt/art/2025/art_8dd5d8d3477f46579428739187fd5575.html">2025 年全国有 391,000 家持证学校食堂</a>，<a href="https://scjgj.beijing.gov.cn/zwxx/mtjj/202501/t20250115_3989360.html">北京 2024 年的检查覆盖 4,318 家学校食堂</a>。这些数字不能直接用于推算客户数。我们会统计本地样本中符合条件的食堂和提出试用申请的数量。</p></details>
-<p class="model-credit">以上估算来自 AquaLoop 团队 2026 年 12 月的 V55 成本模型。供应商报价、耗材寿命和学校购买意愿仍待核实。</p></div></div></div></section>
+<p class="model-credit">方括号编号对应 2026 年 12 月 24 日版 AquaLoop V55 参考资料。部件 [25]、单批成本 [26]、销售情景 [27] 均为团队估算。供应商报价、耗材寿命和学校购买意愿仍待核实。</p></div></div><div id="evidence" class="r55 r-files"><div><p class="r-kick">AquaLoop V55 · 2026 年 12 月 24 日</p>
+ <h3>参考文献与模型数据</h3>
+ <p>查阅设计依据、开关灯对照和第 9–10 页的成本计算。模型包提供筛选后的英文数据与说明。数据为仿真与估算，尚未开展湿珠整机试验。</p></div>
+ <div class="r-downloads"><a href="assets/03-AquaLoop-V55-References.pdf" target="_blank" rel="noopener"><span aria-hidden="true">↗</span>参考文献原件<small>PDF · 英文 15 页</small></a>
+ <a href="assets/AquaLoop-V55-Model-Data.zip" download><span aria-hidden="true">↓</span>V55 模型数据包<small>ZIP · 9 份 CSV 和英文说明</small></a></div></div></div></section>
 <section id="irrigation" aria-labelledby="reuse-title"><div class="chapter wrap">
 <p class="eyebrow">可选的水回用方案</p>
 <h2 id="reuse-title">能否用于<em>校园绿化灌溉？</em></h2>
@@ -330,7 +387,7 @@
 </div></div>
 </section>
 </main>
-<footer><div class="wrap foot"><a class="brand" href="#overview"><svg aria-hidden="true"><use href="#rings"/></svg>AquaLoop</a><div class="foot-pages"><a href="#specs">设计参数</a><a href="#irrigation">水回用</a><a href="#sources">资料与致谢</a></div><a href="#overview">回到顶部</a></div></footer>
+<footer><div class="wrap foot"><a class="brand" href="#overview"><svg aria-hidden="true"><use href="#rings"/></svg>AquaLoop</a><div class="foot-pages"><a href="#evidence">文献与数据</a><a href="#specs">设计参数</a><a href="#irrigation">水回用</a><a href="#sources">资料与致谢</a></div><a href="#overview">回到顶部</a></div></footer>
 <dialog id="model" aria-labelledby="modelTitle">
 <div class="dialog-top"><h2 id="modelTitle">AquaLoop V55 三维模型</h2><button class="icon-btn" data-close aria-label="关闭三维查看器"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></div>
 <div role="group" class="modes" aria-label="装配视图"></div>
