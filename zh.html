@@ -23,7 +23,7 @@
 <link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="assets/dm-sans.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/instrument-serif.woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 <script defer src="app-zh.js?v=6"></script>
 </head>
 <body>
@@ -224,11 +224,12 @@
 <div class="wrap chapter">
 <p class="eyebrow">校园应用</p>
 <h2 id="schoolsTitle">多一道处理，<em>值得吗？</em></h2>
-<p class="standfirst">如果食堂只需要去除浮油，人工撇油也许就够了。我们想弄清楚，在哪些情况下，进一步处理撇油后的液体能给学校带来实际价值。</p>
+<p class="standfirst">如果目的只是除去浮油，撇油可能已经足够。我们会先了解那些把撇油后的残液单独收集、并已为进一步处理付费的学校。</p>
+<a class="pricing-link" href="#pricing">查看拟售价与成本估算 <span aria-hidden="true">↓</span></a>
 <div class="comparison">
 <div class="trial">
 <h3>同一批水，三种处理方式</h3>
-<p>为公平比较，我们计划将同一批水等量分样，在试验开始前由学校与实验室共同明确水质目标。</p>
+<p>征得同意后，我们会记录一个班次的工时。计划独立采样三次，每次将撇油后的残液均分成三份。两组吸附试验所用的干炭质量和接触时间相同。</p>
 <dl>
 <div><dt>仅撇油</dt><dd>撇去浮油后，液体中还剩多少有机物？</dd></div>
 <div><dt>撇油后使用普通活性炭</dt><dd>普通活性炭还能吸附多少有机物？多久需要更换一次？</dd></div>
@@ -237,17 +238,30 @@
 </div>
 <div class="school-decision">
 <h3>学校需要记录什么？</h3>
-<p>员工记录全过程所需的工时，包括清理设备和处理淘汰湿珠。实验室检测每份水样的溶解性有机碳。学校据此比较辅助用水量、废物量，以及每升达到目标水质的出水所需的总成本。</p>
-<p>如果普通活性炭能以更低的成本、更少的工时达到相同目标，我们会推荐普通活性炭。首次受监督试验仍待学校批准。食堂仍需人工撇油，餐厨垃圾清运也会继续。</p>
+<p>后勤和财务人员先约定水质目标、工时和价格上限。实验室在超滤前检测可溶性化学需氧量和溶解性有机碳。计算每升达到目标水质的出水成本时，清理设备和失败批次也要计入总成本。</p>
+<p>如果普通活性炭能以更低的成本、更少的工时达到同一目标，我们会推荐普通活性炭。食堂仍需人工撇油，学校也要继续履行清运合同。</p>
 <a class="button plan" href="assets/AquaLoop-V55-Pilot-zh.pdf" download><svg class="icon" aria-hidden="true"><use href="#download"/></svg>试点计划表</a>
 <p class="micro">可填写的 PDF · 1 页</p>
 </div>
 </div>
 </div></section>
-<section class="offer wrap" aria-labelledby="offer-title">
-<h3 id="offer-title">学校会购买什么？</h3>
-<p>我们计划先走访附近十家食堂，了解撇油后液体的处理方式。只有当学校有相应预算，且处理收益足以覆盖每升合格出水的成本时，才考虑销售整机。之后，设备兼容的用户可以单独购买湿珠，每包沥水后重 2 kg。</p>
-<p>紫外光是可选项。只有当增加复用次数带来的价值足以抵偿清洗系统的成本时，我们才会保留这一步。当前预算不计入紫外光带来的节省。</p></section>
+<section id="pricing" aria-labelledby="price-title"><div class="wrap chapter">
+<p class="eyebrow">试点与定价计划</p><h2 id="price-title">学校需要<em>花多少钱？</em></h2><p class="standfirst">我们已访谈本校一位食堂负责人。试点尚未获批，也没有订单或供货协议。以下金额均为方案估算。</p>
+<dl class="figures"><div><dt>整机拟售价</dt><dd class="amount">13,000<span class="currency"> 元</span></dd><dd>含首个主滤芯、六张再生膜、首包湿珠和催化剂。</dd></div>
+<div><dt>后续每包湿珠拟售价</dt><dd class="amount">753<span class="currency"> 元</span></dd><dd>每包沥水后重 2 kg。具备兼容清洗和磁回收设备的用户可以单独购买。</dd></div>
+<div><dt>按采购价估算的单批成本</dt><dd class="amount">578<span class="currency"> 元</span></dd><dd>假设一个主滤芯用五批，一包湿珠用三批，含两次复用。</dd></div>
+<div><dt>按补充包拟售价估算的单批成本</dt><dd class="amount">615<span class="currency"> 元</span></dd><dd>学校按拟售价补充湿珠后的近似值。收入模型不计年度服务费。</dd></div>
+</dl>
+<div class="plan-grid"><div><h3>怎样找到第一所付费学校？</h3><ol><li><span aria-hidden="true">01</span><div><h4>筛选十家食堂</h4><p>从本校食堂开始，了解各家一周的残液量和专项处理账单，再核对预算、检测条件、安装空间和每批 72 L 的处理安排。</p></div></li>
+<li><span aria-hidden="true">02</span><div><h4>第一年争取完成一次受监督的对照试验</h4><p>申请开展三组对照。由学校事先约定工时和价格上限。我们用书面询价衡量购买意愿，询价不计入订单。</p></div></li>
+<li><span aria-hidden="true">03</span><div><h4>三年内争取完成首台付费安装</h4><p>若试点达标，我们会向周边学校演示磁滚筒回收湿珠的过程，展示每升合格出水的成本。团队直接销售并安装整机，之后回访食堂，记录清洁用时和补充湿珠的频率。</p></div></li>
+</ol></div>
+<div><details><summary>单批成本怎么算？</summary><p>按采购价，主滤芯每个 420 元，用五批后平均每批 84 元。每批新换六张再生膜，共 192 元。一包湿珠连同处置费共 660 元，分三批使用，平均每批 220 元。其余费用每批约 82 元。</p><p>按未取整数据，25 批合计约 14,439 元，未含人工和外部检测。若每批都换主滤芯，单批估算从 578 元升至 914 元。这里按耗材使用寿命分摊，整机已含首套耗材。</p><p>若学校按拟售价购买补充包，每包增加的 113 元分摊到三批，单批约 615 元。学校仍需支付清运费，预算也未计入灌溉节省。</p></details>
+<details><summary>销售收入能否覆盖成本？</summary><p>整机制造成本估算为 11,346–13,275 元。按 13,000 元拟售价计算，低成本情景余 1,654 元，高成本情景已差 275 元，尚未扣除人工、额外运费、安装和保修。要达到 15% 毛利率，交付总成本须降至 11,050 元以内。我们会在接单前向供应商询价。</p><p>每包湿珠预计采购价 640 元，拟售价 753 元，扣除采购成本后约余 15%，尚未计入检测和配送。假设运行 200 批，每包用三批，除首包外还需 66 包。补充包销售额为 49,698 元，扣除采购成本后余 7,458 元。实际需求和使用寿命仍待核实。</p></details>
+<details><summary>开启紫外灯能省钱吗？</summary><p>当前预算不计紫外照射带来的节省。开灯和关灯每批都用六张新膜。仅在乐观对照情景下，开灯可能让一包湿珠从两批增加到三批。按每包含处置费 660 元计算，平均每批可少支出 110 元，还须与新增电费、灯具折旧和维护费比较。</p></details>
+<details><summary>试制并验证一台设备需要多少钱？</summary><p>我们计划筹集 17,400 元，在一所学校试制和演示一台设备。其中设备 11,400 元，材料测试 1,000 元，初步台架试验 2,000 元，演示 1,000 元，预备费 2,000 元。若制造成本达到估算上限，预备费仅余 125 元。</p><p>计划申请校内经费、实验室机时和设备借用。三个滤芯各做五批，共 15 次完整试验，另行核算。抵扣整机已含的耗材后，我们会向环保科技企业申请支持。台架试验未通过或资金不足时将暂缓装配。</p></details>
+<details><summary>有多少食堂适合这套设备？</summary><p>据公开资料，<a href="https://www.samr.gov.cn/xw/xwfbt/art/2025/art_8dd5d8d3477f46579428739187fd5575.html">2025 年全国有 391,000 家持证学校食堂</a>，<a href="https://scjgj.beijing.gov.cn/zwxx/mtjj/202501/t20250115_3989360.html">北京 2024 年的检查覆盖 4,318 家学校食堂</a>。这些数字不能直接用于推算客户数。我们会统计本地样本中符合条件的食堂和提出试用申请的数量。</p></details>
+<p class="model-credit">以上估算来自 AquaLoop 团队 2026 年 12 月的 V55 成本模型。供应商报价、耗材寿命和学校购买意愿仍待核实。</p></div></div></div></section>
 <section id="irrigation" aria-labelledby="reuse-title"><div class="chapter wrap">
 <p class="eyebrow">可选的水回用方案</p>
 <h2 id="reuse-title">能否用于<em>校园绿化灌溉？</em></h2>
