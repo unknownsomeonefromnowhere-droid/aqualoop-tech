@@ -1,0 +1,126 @@
+﻿evidence,inlet_soluble_COD_mg_L,rate_option,rate_cap_mg_O2_L_min,added_kLa_per_hour,uses,reuses,extra_reuses_vs_dark,uses_with_1pct_reserve
+V55 conditional model only,400.0,Dark,0,6,5,4,0,5
+V55 conditional model only,400.0,Original,0.45755247,6,5,4,0,5
+V55 conditional model only,400.0,Half,0.32256,6,5,4,0,5
+V55 conditional model only,400.0,Three quarters,0.48384,6,5,4,0,5
+V55 conditional model only,400.0,Benchmark,0.64512,6,5,4,0,5
+V55 conditional model only,414.0,Dark,0,6,5,4,0,5
+V55 conditional model only,414.0,Original,0.45755247,6,5,4,0,5
+V55 conditional model only,414.0,Half,0.32256,6,5,4,0,5
+V55 conditional model only,414.0,Three quarters,0.48384,6,5,4,0,5
+V55 conditional model only,414.0,Benchmark,0.64512,6,5,4,0,5
+V55 conditional model only,415.0,Dark,0,6,4,3,0,4
+V55 conditional model only,415.0,Original,0.45755247,6,5,4,1,5
+V55 conditional model only,415.0,Half,0.32256,6,5,4,1,5
+V55 conditional model only,415.0,Three quarters,0.48384,6,5,4,1,5
+V55 conditional model only,415.0,Benchmark,0.64512,6,5,4,1,5
+V55 conditional model only,425.0,Dark,0,6,4,3,0,4
+V55 conditional model only,425.0,Original,0.45755247,6,4,3,0,4
+V55 conditional model only,425.0,Half,0.32256,6,4,3,0,4
+V55 conditional model only,425.0,Three quarters,0.48384,6,4,3,0,4
+V55 conditional model only,425.0,Benchmark,0.64512,6,4,3,0,4
+V55 conditional model only,450.0,Dark,0,6,4,3,0,4
+V55 conditional model only,450.0,Original,0.45755247,6,4,3,0,4
+V55 conditional model only,450.0,Half,0.32256,6,4,3,0,4
+V55 conditional model only,450.0,Three quarters,0.48384,6,4,3,0,4
+V55 conditional model only,450.0,Benchmark,0.64512,6,4,3,0,4
+V55 conditional model only,460.0,Dark,0,6,4,3,0,4
+V55 conditional model only,460.0,Original,0.45755247,6,4,3,0,4
+V55 conditional model only,460.0,Half,0.32256,6,4,3,0,4
+V55 conditional model only,460.0,Three quarters,0.48384,6,4,3,0,4
+V55 conditional model only,460.0,Benchmark,0.64512,6,4,3,0,4
+V55 conditional model only,463.0,Dark,0,6,4,3,0,4
+V55 conditional model only,463.0,Original,0.45755247,6,4,3,0,4
+V55 conditional model only,463.0,Half,0.32256,6,4,3,0,4
+V55 conditional model only,463.0,Three quarters,0.48384,6,4,3,0,4
+V55 conditional model only,463.0,Benchmark,0.64512,6,4,3,0,4
+V55 conditional model only,463.2,Dark,0,6,3,2,0,3
+V55 conditional model only,463.2,Original,0.45755247,6,4,3,1,4
+V55 conditional model only,463.2,Half,0.32256,6,4,3,1,4
+V55 conditional model only,463.2,Three quarters,0.48384,6,4,3,1,4
+V55 conditional model only,463.2,Benchmark,0.64512,6,4,3,1,4
+V55 conditional model only,463.4,Dark,0,6,3,2,0,3
+V55 conditional model only,463.4,Original,0.45755247,6,4,3,1,4
+V55 conditional model only,463.4,Half,0.32256,6,3,2,0,3
+V55 conditional model only,463.4,Three quarters,0.48384,6,4,3,1,4
+V55 conditional model only,463.4,Benchmark,0.64512,6,4,3,1,4
+V55 conditional model only,464.0,Dark,0,6,3,2,0,3
+V55 conditional model only,464.0,Original,0.45755247,6,3,2,0,3
+V55 conditional model only,464.0,Half,0.32256,6,3,2,0,3
+V55 conditional model only,464.0,Three quarters,0.48384,6,3,2,0,3
+V55 conditional model only,464.0,Benchmark,0.64512,6,3,2,0,3
+V55 conditional model only,475.0,Dark,0,6,3,2,0,3
+V55 conditional model only,475.0,Original,0.45755247,6,3,2,0,3
+V55 conditional model only,475.0,Half,0.32256,6,3,2,0,3
+V55 conditional model only,475.0,Three quarters,0.48384,6,3,2,0,3
+V55 conditional model only,475.0,Benchmark,0.64512,6,3,2,0,3
+V55 conditional model only,490.0,Dark,0,6,3,2,0,3
+V55 conditional model only,490.0,Original,0.45755247,6,3,2,0,3
+V55 conditional model only,490.0,Half,0.32256,6,3,2,0,3
+V55 conditional model only,490.0,Three quarters,0.48384,6,3,2,0,3
+V55 conditional model only,490.0,Benchmark,0.64512,6,3,2,0,3
+V55 conditional model only,500.0,Dark,0,6,3,2,0,3
+V55 conditional model only,500.0,Original,0.45755247,6,3,2,0,3
+V55 conditional model only,500.0,Half,0.32256,6,3,2,0,3
+V55 conditional model only,500.0,Three quarters,0.48384,6,3,2,0,3
+V55 conditional model only,500.0,Benchmark,0.64512,6,3,2,0,3
+V55 conditional model only,505.0,Dark,0,6,3,2,0,3
+V55 conditional model only,505.0,Original,0.45755247,6,3,2,0,3
+V55 conditional model only,505.0,Half,0.32256,6,3,2,0,3
+V55 conditional model only,505.0,Three quarters,0.48384,6,3,2,0,3
+V55 conditional model only,505.0,Benchmark,0.64512,6,3,2,0,3
+V55 conditional model only,509.0,Dark,0,6,3,2,0,2
+V55 conditional model only,509.0,Original,0.45755247,6,3,2,0,2
+V55 conditional model only,509.0,Half,0.32256,6,3,2,0,2
+V55 conditional model only,509.0,Three quarters,0.48384,6,3,2,0,2
+V55 conditional model only,509.0,Benchmark,0.64512,6,3,2,0,2
+V55 conditional model only,509.9,Dark,0,6,3,2,0,2
+V55 conditional model only,509.9,Original,0.45755247,6,3,2,0,2
+V55 conditional model only,509.9,Half,0.32256,6,3,2,0,2
+V55 conditional model only,509.9,Three quarters,0.48384,6,3,2,0,2
+V55 conditional model only,509.9,Benchmark,0.64512,6,3,2,0,2
+V55 conditional model only,509.95,Dark,0,6,2,1,0,2
+V55 conditional model only,509.95,Original,0.45755247,6,3,2,1,2
+V55 conditional model only,509.95,Half,0.32256,6,3,2,1,2
+V55 conditional model only,509.95,Three quarters,0.48384,6,3,2,1,2
+V55 conditional model only,509.95,Benchmark,0.64512,6,3,2,1,2
+V55 conditional model only,510.0,Dark,0,6,2,1,0,2
+V55 conditional model only,510.0,Original,0.45755247,6,2,1,0,2
+V55 conditional model only,510.0,Half,0.32256,6,2,1,0,2
+V55 conditional model only,510.0,Three quarters,0.48384,6,2,1,0,2
+V55 conditional model only,510.0,Benchmark,0.64512,6,3,2,1,2
+V55 conditional model only,511.0,Dark,0,6,2,1,0,2
+V55 conditional model only,511.0,Original,0.45755247,6,2,1,0,2
+V55 conditional model only,511.0,Half,0.32256,6,2,1,0,2
+V55 conditional model only,511.0,Three quarters,0.48384,6,2,1,0,2
+V55 conditional model only,511.0,Benchmark,0.64512,6,2,1,0,2
+V55 conditional model only,525.0,Dark,0,6,2,1,0,2
+V55 conditional model only,525.0,Original,0.45755247,6,2,1,0,2
+V55 conditional model only,525.0,Half,0.32256,6,2,1,0,2
+V55 conditional model only,525.0,Three quarters,0.48384,6,2,1,0,2
+V55 conditional model only,525.0,Benchmark,0.64512,6,2,1,0,2
+V55 conditional model only,550.0,Dark,0,6,2,1,0,2
+V55 conditional model only,550.0,Original,0.45755247,6,2,1,0,2
+V55 conditional model only,550.0,Half,0.32256,6,2,1,0,2
+V55 conditional model only,550.0,Three quarters,0.48384,6,2,1,0,2
+V55 conditional model only,550.0,Benchmark,0.64512,6,2,1,0,2
+V55 conditional model only,560.4,Dark,0,6,1,0,0,1
+V55 conditional model only,560.4,Original,0.45755247,6,2,1,1,1
+V55 conditional model only,560.4,Half,0.32256,6,2,1,1,1
+V55 conditional model only,560.4,Three quarters,0.48384,6,2,1,1,1
+V55 conditional model only,560.4,Benchmark,0.64512,6,2,1,1,1
+V55 conditional model only,561.0,Dark,0,6,1,0,0,1
+V55 conditional model only,561.0,Original,0.45755247,6,1,0,0,1
+V55 conditional model only,561.0,Half,0.32256,6,1,0,0,1
+V55 conditional model only,561.0,Three quarters,0.48384,6,1,0,0,1
+V55 conditional model only,561.0,Benchmark,0.64512,6,1,0,0,1
+V55 conditional model only,575.0,Dark,0,6,1,0,0,1
+V55 conditional model only,575.0,Original,0.45755247,6,1,0,0,1
+V55 conditional model only,575.0,Half,0.32256,6,1,0,0,1
+V55 conditional model only,575.0,Three quarters,0.48384,6,1,0,0,1
+V55 conditional model only,575.0,Benchmark,0.64512,6,1,0,0,1
+V55 conditional model only,600.0,Dark,0,6,1,0,0,1
+V55 conditional model only,600.0,Original,0.45755247,6,1,0,0,1
+V55 conditional model only,600.0,Half,0.32256,6,1,0,0,1
+V55 conditional model only,600.0,Three quarters,0.48384,6,1,0,0,1
+V55 conditional model only,600.0,Benchmark,0.64512,6,1,0,0,1

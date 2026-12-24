@@ -379,3 +379,25 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:820px){.lifegrid,.offer{grid-template-columns:1fr;gap:28px}.lifeinfo br{display:none}.offer{gap:15px;padding-block:32px 40px}.lifegrid{gap:35px}.lifechart{padding:clamp(18px,4vw,32px)}}
 @media(max-width:450px){.sequence{font-size:.84rem;grid-template-columns:3.4em 1fr 3.1em}.sequence div{gap:3px}.quick{font-size:.84rem;gap:8px}.lifechart select{padding:0 6px}.lifetop{gap:10px}.lifechart{padding:16px}.sequence i{font-size:.85em}}
 @media(max-width:360px){.quick{font-size:.78rem;gap:6px}.lifechart select{font-size:.9rem}}
+
+.quick{display:flex;align-items:center;flex-wrap:wrap;gap:16px}
+.quick span{display:none}
+.quick a:first-child{display:inline-flex;align-items:center;color:var(--mint);font-size:.97rem;line-height:1.25;font-weight:600;border:1px solid #74f1d68a;border-radius:30px;padding:11px 16px;background:#042e36a8}
+.quick a:first-child:after{content:"↓";margin-left:10px}
+.quick a:first-child:hover{background:var(--mint);color:var(--ink);text-decoration:none}
+.life-info a,.life-end a{color:var(--mint);text-decoration:underline;text-underline-offset:3px}
+.life-downloads,.life-choices{display:flex;align-items:center;gap:8px 21px;flex-wrap:wrap}
+.life-downloads{margin-top:24px}
+.life-downloads .text-link{font-size:.93rem;margin-top:0}
+.life-choices{margin-bottom:20px;gap:10px 15px}
+.life-choices button{border:1px solid #73aaa9;color:var(--foam);border-radius:32px;font-weight:600;font-size:.9rem;padding:10px 16px;line-height:1.4}
+.life-choices button:first-child,.life-choices button:hover{background:var(--mint);color:var(--ink);border-color:var(--mint)}
+.lifechart label[for=photocap]{margin-top:14px}
+.lifechart .reserve-box{display:flex;align-items:center;gap:10px;font-size:1rem;cursor:pointer;margin:14px 0}
+.reserve-box input{height:20px;width:20px;accent-color:var(--mint);margin:0;flex-shrink:0}
+#reuse-summary{font-weight:600;font-size:1.06rem;color:var(--foam);margin-top:18px}
+#life-note{margin-top:13px;padding-top:14px}
+@media(max-width:490px){.quick{gap:10px 12px}.quick a:first-child{font-size:.86rem;padding:9px 11px}.quick a:first-child:after{margin-left:6px}.life-choices{gap:9px}.life-choices button{font-size:.82rem;padding:10px 12px}.lifechart select{font-size:.92rem}.lifechart .reserve-box{font-size:.93rem}}
+@media(max-width:370px){.life-choices button{font-size:.77rem;padding:10px 8px}}
+
+@media(min-width:1021px) and (max-width:1270px){#nav #links{gap:1.48vw}#nav .headrow{gap:11px}#nav nav a{font-size:.9rem;white-space:nowrap}}
