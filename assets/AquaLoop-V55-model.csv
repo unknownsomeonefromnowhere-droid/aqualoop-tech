@@ -1,0 +1,7 @@
+Design,Evidence,UV,Wash_number,Capacity_per_dry_gram_as_percent_of_fresh,Estimated_usable_capacity_g_O2_equivalent,Required_capacity_g_O2_equivalent,Minimum_relative_capacity_percent,Meets_both_modeled_capacity_criteria,Method,Soluble_COD_mg_L
+V55,Simulation only,on,1,86.123758,11.301438,9.9,80,yes,RK4 at 16 steps per minute,500
+V55,Simulation only,on,2,81.260205,10.139588,9.9,80,yes,RK4 at 16 steps per minute,500
+V55,Simulation only,on,3,78.657005,9.332789,9.9,80,no,RK4 at 16 steps per minute,500
+V55,Simulation only,off,1,86.110755,11.299732,9.9,80,yes,RK4 at 16 steps per minute,500
+V55,Simulation only,off,2,81.245274,10.137725,9.9,80,yes,RK4 at 16 steps per minute,500
+V55,Simulation only,off,3,78.641617,9.330964,9.9,80,no,RK4 at 16 steps per minute,500
