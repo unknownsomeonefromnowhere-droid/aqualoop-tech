@@ -34,7 +34,7 @@ endobj
 /P16 7 0 R
 >>
 /XObject <<
-/FormXob.5a5700768ca826749a06a3e41389ee84 10 0 R
+/FormXob.6c44aa31319d2bad8fc5ef66479eda1a 10 0 R
 /X13 11 0 R
 >>
 /Font <<
@@ -2534,7 +2534,7 @@ endstream
 endobj
 92 0 obj
 <<
-/Length 14494
+/Length 14688
 >>
 stream
 q
@@ -2818,7 +2818,7 @@ W*
 n
 q
 230 0 0 230 329 369.92 cm
-/FormXob.5a5700768ca826749a06a3e41389ee84 Do
+/FormXob.6c44aa31319d2bad8fc5ef66479eda1a Do
 Q
 Q
 0.2 0.337255 0.407843 rg
@@ -2914,7 +2914,7 @@ BT
 1 0 0 1 36 407.92 Tm
 /F2+0 10.6 Tf
 12.72 TL
-(In six wash cells\054 optional UV light activates titanium) Tj
+(Six research cells hold titanium dioxide suspended in) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -2922,7 +2922,7 @@ BT
 1 0 0 1 36 392.62 Tm
 /F2+0 10.6 Tf
 12.72 TL
-(dioxide suspended in water to help break down organics) Tj
+(water\056 UV light may help break down organics that) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -2930,7 +2930,7 @@ BT
 1 0 0 1 36 377.32 Tm
 /F2+0 10.6 Tf
 12.72 TL
-(that cross the membranes\056 A magnetic drum collects the) Tj
+(cross the membranes\056 We would offer UV only if tests) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -2938,7 +2938,7 @@ BT
 1 0 0 1 36 362.02 Tm
 /F2+0 10.6 Tf
 12.72 TL
-(beads after two rinses\056 We plan to test pulsed washing\054) Tj
+(show longer bead life and lower operating costs\056 After) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -2946,7 +2946,7 @@ BT
 1 0 0 1 36 346.72 Tm
 /F2+0 10.6 Tf
 12.72 TL
-(more even UV exposure and aeration in each cell\056) Tj
+(two rinses\054 a magnetic drum recovers the beads\056) Tj
 T*
 ET
 0.58 w
@@ -2960,7 +2960,7 @@ BT
 1 0 0 1 36 296.92 Tm
 /F3+0 17.2 Tf
 20.64 TL
-(One modeled batch) Tj
+(Original design per batch) Tj
 T*
 ET
 0 0.423529 0.392157 rg
@@ -3047,25 +3047,33 @@ T*
 ET
 0.2 0.337255 0.407843 rg
 BT
-1 0 0 1 36 221.92 Tm
-/F2+0 10.05 Tf
-12.06 TL
-(At maximum output\054 44\05644 L becomes waste liquid\056 Initial filling\054 sampling\054 extra cleaning and lab time are excluded\056) Tj
+1 0 0 1 36 223.92 Tm
+/F2+0 9.95 Tf
+11.94 TL
+(At 58 L held for testing\054 the original design yields 44\05644 L of liquid waste\056 The trial with isolated cells would use) Tj
 T*
 ET
 0.2 0.337255 0.407843 rg
 BT
-1 0 0 1 36 207.52 Tm
-/F2+0 10.05 Tf
-12.06 TL
+1 0 0 1 36 210.72 Tm
+/F2+0 9.95 Tf
+11.94 TL
+(37 L of added water and leave 51 L of liquid waste\056 Initial filling\054 sampling\054 extra cleaning and lab time are excluded\056) Tj
+T*
+ET
+0.2 0.337255 0.407843 rg
+BT
+1 0 0 1 36 197.52 Tm
+/F2+0 9.95 Tf
+11.94 TL
 (The design awaits physical tests\056 Irrigation requires further treatment\054 disinfection\054 testing and local approval\056) Tj
 T*
 ET
 0.58 w
 0.647059 0.756863 0.776471 RG
 n
-36 188.92 m
-559 188.92 l
+36 186.92 m
+559 186.92 l
 S
 0.035294 0.192157 0.243137 rg
 BT
@@ -3080,7 +3088,7 @@ BT
 1 0 0 1 36 144.92 Tm
 /F2+0 10.15 Tf
 12.18 TL
-(The pack must retain at least 80\045 of its adsorption) Tj
+(Based on capacity alone\054 the original model predicts) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -3088,7 +3096,7 @@ BT
 1 0 0 1 36 130.52 Tm
 /F2+0 10.15 Tf
 12.18 TL
-(capacity per dry gram and handle another batch with) Tj
+(two reuses after the first batch with or without UV\056) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -3096,7 +3104,7 @@ BT
 1 0 0 1 36 116.12 Tm
 /F2+0 10.15 Tf
 12.18 TL
-(no fresh beads\056 The base model predicts two reuses) Tj
+(The trial targets three batches without new beads\056) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -3104,7 +3112,7 @@ BT
 1 0 0 1 36 101.72 Tm
 /F2+0 10.15 Tf
 12.18 TL
-(after the first batch with or without UV\056 Under a higher) Tj
+(Each wash must return at least 98\0561\045 of usable dry) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -3112,7 +3120,7 @@ BT
 1 0 0 1 36 87.32 Tm
 /F2+0 10.15 Tf
 12.18 TL
-(load\054 an optimistic model gives one reuse without UV) Tj
+(mass\056 Capacity per dry gram must stay at or above) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -3120,7 +3128,7 @@ BT
 1 0 0 1 36 72.92 Tm
 /F2+0 10.15 Tf
 12.18 TL
-(and two with it\056 A small capacity reserve erases that) Tj
+(80\045 of its initial value\056 The pack needs 5\045 spare) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -3128,7 +3136,7 @@ BT
 1 0 0 1 36 58.52 Tm
 /F2+0 10.15 Tf
 12.18 TL
-(gain\056 We budget no savings from UV\056) Tj
+(capacity for the next load\056 These targets await tests\056) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -3144,7 +3152,7 @@ BT
 1 0 0 1 309 144.92 Tm
 /F2+0 10.15 Tf
 12.18 TL
-(If the pilot meets water quality\054 staff time and cost) Tj
+(If an approved pilot meets water quality\054 staff time) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -3152,7 +3160,7 @@ BT
 1 0 0 1 309 130.52 Tm
 /F2+0 10.15 Tf
 12.18 TL
-(targets\054 we would demonstrate bead recovery and cost) Tj
+(and cost targets\054 we will show schools bead recovery) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -3160,7 +3168,7 @@ BT
 1 0 0 1 309 116.12 Tm
 /F2+0 10.15 Tf
 12.18 TL
-(per qualifying liter to nearby schools\056 We plan direct) Tj
+(and cost per qualifying liter\056 We propose direct sales) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -3168,7 +3176,7 @@ BT
 1 0 0 1 309 101.72 Tm
 /F2+0 10.15 Tf
 12.18 TL
-(sales\054 installation and follow\055up visits\056 We propose) Tj
+(at RMB 13\054000 per unit with starter supplies\054 then) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -3176,7 +3184,7 @@ BT
 1 0 0 1 309 87.32 Tm
 /F2+0 10.15 Tf
 12.18 TL
-(RMB 13\054000 per unit with starter supplies\056 Later\054 a) Tj
+(refills\056 Our original proposal was RMB 753 per 2 kg) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -3184,7 +3192,7 @@ BT
 1 0 0 1 309 72.92 Tm
 /F2+0 10.15 Tf
 12.18 TL
-(2 kg refill of drained beads would cost RMB 753\056 We) Tj
+(pack\056 New pricing is pending\056 We have no pilot) Tj
 T*
 ET
 0.035294 0.192157 0.243137 rg
@@ -3192,7 +3200,7 @@ BT
 1 0 0 1 309 58.52 Tm
 /F2+0 10.15 Tf
 12.18 TL
-(have no pilot approval\054 orders or supply contracts\056) Tj
+(approval\054 orders or supply contracts\056) Tj
 T*
 ET
 0.015686 0.145098 0.188235 rg
@@ -3327,7 +3335,7 @@ xref
 0000806925 00000 n 
 0000834492 00000 n 
 0000835242 00000 n 
-0000849790 00000 n 
+0000849984 00000 n 
 trailer
 <<
 /Size 94
@@ -3335,5 +3343,5 @@ trailer
 /Info 1 0 R
 >>
 startxref
-849968
+850162
 %%EOF
