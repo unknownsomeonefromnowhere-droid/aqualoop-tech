@@ -4,7 +4,7 @@
 <link rel="alternate" hreflang="en" href="https://aqualoop.tech/lite.html">
 <link rel="alternate" hreflang="zh-CN" href="https://aqualoop.tech/lite-zh.html">
 <link rel="alternate" hreflang="x-default" href="https://aqualoop.tech/lite.html">
-<meta name="aqualoop-release" content="V55-20261225-E"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="aqualoop-release" content="V55-20261225-F"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,"><title>AquaLoop｜V55 设计简述</title>
 
 
@@ -241,6 +241,22 @@ html[lang=zh-CN] #pricing #supplies55 :is(details p,.s55-body p){line-height:1.7
 #b55 .bnote{font-size:14px;color:#566b6a;border-left:3px solid #93b4a9;padding-left:13px;margin-top:18px}
 .bflag{font-family:system-ui,sans-serif;font-size:12px!important;font-weight:650;letter-spacing:.04em;color:#196755;line-height:1.45;margin:12px auto;width:min(1140px,91%);border-top:1px solid #bad7cd;padding-top:16px}
 @media(max-width:840px){#b55 .bgd{grid-template-columns:1fr}#b55 .bsmall{font-size:14px}#b55 select{font-size:14px}}
+</style><style id="trial-pricing-style">
+#pricing .figures#trial-costs{margin-bottom:20px}
+#pricing #trial-costs>div:first-child .amount{font-weight:680;color:#b1ffdf}
+#pricing #trial-costs>div:first-child dt{color:#b1ffdf}
+#pricing .trial-note{color:#355a60;font-size:1rem;line-height:1.55;margin:10px 0 25px;max-width:95ch}
+#pricing #original-budget{border:1px solid #bcd7d0;border-radius:16px;background:#f4faf8;color:#083f43;margin:18px 0 28px;padding:0 clamp(14px,2.1vw,30px);scroll-margin-top:96px}
+#pricing #original-budget>summary{display:flex;cursor:pointer;align-items:center;justify-content:space-between;gap:14px;padding:20px 0;list-style:none;font-size:1.12rem;font-weight:650;line-height:1.35;color:#08474d;border:0}
+#original-budget>summary::-webkit-details-marker{display:none}
+#pricing #original-budget>summary:after{content:"+";font:500 26px/1 system-ui;position:static;transform:none;width:auto;height:auto;background:none;color:#067862}
+#pricing #original-budget[open]>summary:after{content:"−"}
+#pricing #original-budget .figures{margin:18px 0 26px}
+#pricing #original-budget .figures dd.amount{font-size:clamp(1.65rem,2.55vw,2.4rem)}
+#pricing #original-budget .trial-note{margin-top:0}
+#pricing .r-public-links{flex-wrap:wrap}
+@media(min-width:741px) and (max-width:1100px){#pricing #original-budget dl.figures,#pricing #trial-costs{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}}
+#b55 #bdyn{font-weight:600;line-height:1.5}
 </style></head>
 <body><header><div><nav><strong><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#032430"/><g fill="none" stroke-width="4.5" stroke-linecap="round"><circle cx="23" cy="32" r="16" stroke="white"/><circle cx="41" cy="32" r="16" stroke="#54e6ce"/><path d="M23 16a16 16 0 0 1 16 16" stroke="white"/></g></svg>AquaLoop</strong><a data-locale class="locale-link" href="lite.html" hreflang="en" lang="en" aria-label="Switch to English">English</a><a href="zh.html">交互版</a></nav>
 <h1>把厨余变成<br><em>净水材料</em></h1><p><a href="#b55">查看新湿珠研究</a></p><p>食堂负责人向我们介绍了员工从剩汤里撇去浮油的过程。我们五个人想知道，水里还溶着什么？厨余能否帮助吸附这些物质？</p><div class="ax-links"><a href="#light">光催化演示</a><a href="#compare">竞品对比</a><a href="#pricing">成本核算</a><a href="#evidence">参考资料</a></div></div></header>
@@ -250,24 +266,24 @@ html[lang=zh-CN] #pricing #supplies55 :is(details p,.s55-body p){line-height:1.7
 <p><b>清洗。</b>在独立再生槽中，溶解物可进入六个膜盒。盒内水中悬浮有二氧化钛。我们计划验证可选的紫外照射能否促进这些物质分解。按设计，催化剂与湿珠及待检水隔离。</p>
 <p><b>回收。</b>湿珠中的磁铁矿方便磁滚筒将珠子吸起。刮板再将湿珠导入料斗。回装前须检查破损、残留和剩余吸附容量。模型估算单批周期为 298 分钟，另计实验室检测时间。滤芯污染较重时，模拟第二批需要约 308 分钟，超过五小时。[2, 11]</p></section>
 <section id="b55" data-cn="1" aria-labelledby="b55-title">
- <div class="btop">湿珠试制研究　/　待验证的替代方案</div>
+ <div class="btop">V55 降本试验　/　厨余炭湿珠</div>
  <h2 id="b55-title">一包湿珠能处理三批吗？</h2>
- <p>拟试制每包 2 kg 的湿珠，目标干重 500 g，包括 350 g 炭、60 g 四氧化三铁和 90 g 海藻酸钠。此方案用四段水洗与密闭占位件，隔离紫外灯和催化剂。每包处理三批是待验证的目标，尚无实物或实测数据。</p>
+ <p>拟试制每包 2 kg 的湿珠，目标干重 500 g，包括 350 g 炭、60 g 四氧化三铁和 90 g 海藻酸钠。此方案用四段水洗与密闭占位件，隔离紫外灯和催化剂。按 20 批全部通过、共开 7 包估算，<b>每合格批运行成本约 319.23 元</b>。每包最多使用三批仍是待验证目标，尚无实物或实测数据。</p>
  <div class="bgd"><div class="bcard"><h3>切换吸附容量和湿珠强度</h3>
  <label>每克干复合珠容量<select id="bcapacity"><option value="0">22.97 mg/g · 灰水论文折算</option><option value="1">34 mg/g · 试验目标</option></select></label>
  <label>假设单次接触破裂门槛<select id="baging"><option value="0">25 mN · 保持不变</option><option value="1">25 mN · 每洗衰减 10%</option></select></label>
- <div class="bf" aria-live="polite"><div>每包可用批次<strong id="buses">1</strong></div><div>第二次过鼓损失试算<strong id="bloss">0 / 180</strong></div></div>
+ <div class="bf" aria-live="polite"><div>模型估算批次<strong id="buses">1</strong></div><div>第二次过鼓损失试算<strong id="bloss">0 / 180</strong></div></div>
  <p id="bwhy" class="bsmall"></p><p class="bsmall">在可溶性 COD 为 500 mg/L、每洗后可用干重回装率为 98.1% 的假设下，模型估算处理三批所需的初始容量约为 30.74 mg/g。独立的 180 颗珠群仿真采用 60° 柔性刮唇。衰减情景第二次过鼓损失 14 颗，约占当次干重的 7.79%。[58、70、72]</p></div>
  <div class="bcard dark"><h3>自己制一包要多少钱？</h3>
  <label>炭料标价参照<select id="bsource"><option value="0">厨余实验炭 · ¥580/kg</option><option value="1">花生壳炭 · ¥250/kg</option></select></label>
  <label>20 次启动，先假设每包三批<select id="bfail"><option value="0">20 批通过 · 开 7 包</option><option value="1">19 批通过 · 开 8 包并涨价</option></select></label>
- <div class="bf" aria-live="polite"><div>每包成本<strong id="bpack"></strong></div><div>每合格批<strong id="bcost"></strong></div></div>
- <p id="bdyn" class="bsmall" aria-live="polite"></p><p class="bsmall">300 元是每包制造目标。若 20 批全部通过，每批留存 58 L，厨余炭和花生壳炭的单批估算分别为 319.23 元和 271.67 元。压力情景下，20 批中有 19 批通过，每合格批留存 50 L，两种炭源的每合格批成本分别升至 406.33 元和 349.11 元。假设制珠合格率 85%，不计直接人工和销售加价。未获得成品报价，壳料厨余来源、活化、计费基准和性能均待核实。[63–71、73]</p></div></div>
+ <div class="bf" aria-live="polite"><div>每包成本<strong id="bpack"></strong></div><div>三批目标下的每合格批预算<strong id="bcost"></strong></div></div>
+ <p id="bdyn" class="bsmall" aria-live="polite"></p><p class="bsmall">300 元是每包制造目标。预算假设制珠合格率为 85%，按可用干炭的批量单价计算，计费方式和湿珠寿命仍待核实。不含直接人工、额外水检和销售加价。<a style="color:inherit;text-decoration:underline" href="#pricing">对比各情景单批费用</a>。[63–71、73]</p></div></div>
  <details><summary>查看试验边界及成本推导</summary>
  <p class="bsmall">在空床接触时间约 6.54 分钟时，灰水论文中裸炭的拟合容量为 32.82 mg/g。乘以 70% 仅作类比。假设湿珠承担过柱 66 L 的 30% 可溶负荷。复用还要求每克保持至少 80% 初始容量，为下批负荷留出 5% 余量，并独立检验水质。</p>
  <p class="bsmall">料宽 226 mm 时，每秒 75 颗与 150 颗分别出现 123 和 275 对不同湿珠接触。破裂力尚未实测。接触次数、破损数和最终回装干重必须分开记录。</p>
  <p class="bsmall">隔离膜盒试验每批共补水 37 L，其中洗珠 25 L、磁鼓供水 6 L、清尾 2 L、滤芯维护 4 L。留存 58 L 待检水时产生 51 L 废液。[70]普通情景留存 58 L，计 4 套 420 元主滤和 0.50 元/L 接废。压力情景合格批留存 50 L，拒收一次，计 5 套 462 元主滤，制珠和处理接废均计 0.65 元/L。每包全额入账并另计 20 元退役费用，未计额外外检。[71–73]</p></details>
- <div class="blinks"><a href="assets/03-AquaLoop-V55-References.pdf?v=20261225e#page=19">References [58–73]</a><a href="assets/04-production.csv">制珠分项</a><a href="assets/07-coupled.csv">联合成本</a><a href="assets/10-scale.csv">产量与成本</a><a href="assets/11-cohort.csv">三轮仿真</a></div>
+ <div class="blinks"><a href="assets/03-AquaLoop-V55-References.pdf?v=20261225f#page=19">References [58–73]</a><a href="assets/04-production.csv">制珠分项</a><a href="assets/07-coupled.csv">联合成本</a><a href="assets/10-scale.csv">产量与成本</a><a href="assets/11-cohort.csv">三轮仿真</a></div>
  <p class="bnote">其余图示、紫外对照和原成本计算器对应 460 g 干料的 V55 基线。原拟售 753 元的补充包不适用于新试制方案。外部来源网页需要联网。</p></section><section id="light" class="ax-block ax-compact" data-uv="1" data-results="[[3, 3], [2, 3], [2, 2]]" aria-labelledby="ax-title"><div class="ax-inner">
  <p class="ax-over">光催化交互演示 · V55 仿真</p><h2 id="ax-title">开灯，湿珠能多用一次吗？</h2><p class="ax-summary">先选进入湿珠床的可溶性化学需氧量（COD），再开关紫外灯。每组对照的膜片、催化剂、曝气和清洗时间都相同。</p>
  <div class="ax-choicebar"><div class="ax-choices" role="group" aria-label="模型条件"><button type="button" data-load="0" aria-pressed="true">500 mg/L · 基准</button><button type="button" data-load="1" aria-pressed="false">510 mg/L · 快反应</button><button type="button" data-load="2" aria-pressed="false">510 mg/L · 快反应 + 预留 1%</button></div></div>
@@ -326,13 +342,17 @@ html[lang=zh-CN] #pricing #supplies55 :is(details p,.s55-body p){line-height:1.7
 <p>我们计划测试脉冲冲洗，帮助孔隙中的有机物脱附。同时调整灯间距，让紫外光照射更均匀，并为每个膜盒独立供氧。各组试验将使用相同的进水和清洗时长。</p></section>
 <section id="schools"><h2>怎样判断这套设备是否值得使用？</h2><p>如果目的只是除去浮油，撇油可能已经足够。我们会先了解那些把撇油后的残液单独收集、并已为进一步处理付费的学校。</p><p>将撇油后的同一批水分成三份，一份不再处理，另外两份分别使用普通活性炭和磁性碳珠。计算每升合格出水的成本时，失败批次也要计入总成本。若普通活性炭计入清洗和失败批次后的每升合格出水成本更低，我们会推荐普通活性炭。餐厨垃圾仍需清运。用于灌溉前还须进一步处理、消毒、检测并取得当地许可。</p></section>
 <section id="compare" aria-labelledby="ax-compare-title" class="ax-block ax-compact"><div class="ax-inner"><p class="ax-over">竞品对比 · 六款产品</p><h2 id="ax-compare-title">食堂还可以选什么？</h2><p class="ax-summary">处理溶解性有机物时，最接近的替代方案是普通颗粒活性炭床。若只需去除浮油，撇油或隔油设备可能已经够用。</p>
- <table aria-labelledby="ax-compare-title" aria-describedby="ax-caption"><thead><tr><th scope="col">品牌与型号</th><th scope="col">用途与规格</th><th scope="col">价格与口径</th><th scope="col">来源</th></tr></thead><tbody><tr><th scope="row">AquaLoop<span>V55</span></th><td>磁性碳珠回收 · 每批 72 L</td><td><b>13,000 元</b><small>整机拟售价</small></td><td><a href="#pricing">成本模型 [2, 27]</a></td></tr><tr><th scope="row">和泰 HHitech<span>PC-10AC-G</span></th><td>10 英寸颗粒活性炭滤芯</td><td><b>89 元</b><small>单支，另配滤壳</small></td><td><a href="https://www.instrument.com.cn/netshow/SH100315/H1085529.htm" rel="noopener noreferrer" target="_blank">目录 [36]</a></td></tr><tr><th scope="row">Pure Water Products<span>bw001</span></th><td>1 立方英尺炭床 · 最高 5 美制加仑/分钟</td><td><b>US$799</b><small>零售价</small></td><td><a href="https://www.purewaterproducts.com/fleck-5600-backwashing-filters/" rel="noopener noreferrer" target="_blank">零售商 [29]</a></td></tr><tr><th scope="row">WECO<span>CCMG-1465</span></th><td>3.5 立方英尺滤料 · 最高 13.1 美制加仑/分钟</td><td><b>US$3,945</b><small>零售价</small></td><td><a href="https://www.wecofilters.com/ccmg-1465.html" rel="noopener noreferrer" target="_blank">厂商 [37]</a></td></tr><tr><th scope="row">广州艾姆波特<span>AMTTCY-S-5/T</span></th><td>隔油提升设备 · 5 m³/小时</td><td><b>75,240 元</b><small>未税列价</small></td><td><a href="https://www.engires.com/supplierPrice.html?orgId=1010957&amp;pageNum=1&amp;title=%E5%B9%BF%E5%B7%9E%E8%89%BE%E5%A7%86%E6%B3%A2%E7%89%B9%E7%8E%AF%E4%BF%9D%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&amp;type=68" rel="noopener noreferrer" target="_blank">价格库 [28]</a></td></tr><tr><th scope="row">广州艾姆波特<span>AM-WSZ-5</span></th><td>一体化污水处理设备 · 5 m³/天</td><td><b>110,450 元</b><small>未税列价</small></td><td><a href="https://www.engires.com/supplierPrice.html?orgId=1010957&amp;pageNum=1&amp;title=%E5%B9%BF%E5%B7%9E%E8%89%BE%E5%A7%86%E6%B3%A2%E7%89%B9%E7%8E%AF%E4%BF%9D%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&amp;type=68" rel="noopener noreferrer" target="_blank">价格库 [28]</a></td></tr></tbody></table>
+ <table aria-labelledby="ax-compare-title" aria-describedby="ax-caption"><thead><tr><th scope="col">品牌与型号</th><th scope="col">用途与规格</th><th scope="col">价格与口径</th><th scope="col">来源</th></tr></thead><tbody><tr><th scope="row">AquaLoop<span>V55</span></th><td>磁性碳珠回收 · 每批 72 L</td><td><b>13,000 元</b><small>原型拟售价</small></td><td><a href="#pricing">成本模型 [2, 27]</a></td></tr><tr><th scope="row">和泰 HHitech<span>PC-10AC-G</span></th><td>10 英寸颗粒活性炭滤芯</td><td><b>89 元</b><small>单支，另配滤壳</small></td><td><a href="https://www.instrument.com.cn/netshow/SH100315/H1085529.htm" rel="noopener noreferrer" target="_blank">目录 [36]</a></td></tr><tr><th scope="row">Pure Water Products<span>bw001</span></th><td>1 立方英尺炭床 · 最高 5 美制加仑/分钟</td><td><b>US$799</b><small>零售价</small></td><td><a href="https://www.purewaterproducts.com/fleck-5600-backwashing-filters/" rel="noopener noreferrer" target="_blank">零售商 [29]</a></td></tr><tr><th scope="row">WECO<span>CCMG-1465</span></th><td>3.5 立方英尺滤料 · 最高 13.1 美制加仑/分钟</td><td><b>US$3,945</b><small>零售价</small></td><td><a href="https://www.wecofilters.com/ccmg-1465.html" rel="noopener noreferrer" target="_blank">厂商 [37]</a></td></tr><tr><th scope="row">广州艾姆波特<span>AMTTCY-S-5/T</span></th><td>隔油提升设备 · 5 m³/小时</td><td><b>75,240 元</b><small>未税列价</small></td><td><a href="https://www.engires.com/supplierPrice.html?orgId=1010957&amp;pageNum=1&amp;title=%E5%B9%BF%E5%B7%9E%E8%89%BE%E5%A7%86%E6%B3%A2%E7%89%B9%E7%8E%AF%E4%BF%9D%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&amp;type=68" rel="noopener noreferrer" target="_blank">价格库 [28]</a></td></tr><tr><th scope="row">广州艾姆波特<span>AM-WSZ-5</span></th><td>一体化污水处理设备 · 5 m³/天</td><td><b>110,450 元</b><small>未税列价</small></td><td><a href="https://www.engires.com/supplierPrice.html?orgId=1010957&amp;pageNum=1&amp;title=%E5%B9%BF%E5%B7%9E%E8%89%BE%E5%A7%86%E6%B3%A2%E7%89%B9%E7%8E%AF%E4%BF%9D%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&amp;type=68" rel="noopener noreferrer" target="_blank">价格库 [28]</a></td></tr></tbody></table>
  <div class="ax-note"><p id="ax-caption">公开价格核查于 2026 年 12 月 25 日。滤芯、反冲洗过滤器和一体化设备用途各异，标称水处理流量无法预测处理食堂残液时的使用寿命。</p><a href="#pricing">试点与成本 ↓</a></div>
  <p class="ax-proof"><strong>什么时候选择普通活性炭？</strong>分取同一批撇油残液，统一干炭质量、接触时间和末端过滤条件。将工时、清洗、废弃物和失败批次纳入核算。若普通活性炭的每升合格出水成本更低，我们会推荐它。</p>
  <details><summary>普通活性炭采购价能有多低？</summary><p>葫芦岛一笔 50 吨的煤质颗粒活性炭采购中标单价折合 12.37 元/kg。学校小批量采购仍要另询到校价和废炭回收费用。 <a href="https://www.hldggzyjyzx.com.cn/jyxx/003002/003002003/20260608/4304e39a-d85f-46a8-ba60-43fdfa8339d8.html" rel="noopener noreferrer" target="_blank">中标公告 [30]</a> · <a href="https://hldggzyjyzx.com.cn/jyxx/003002/003002001/20260511/c16a3c52-7beb-45ad-a720-e5bdeaf47d06.html" target="_blank" rel="noopener noreferrer">采购规格 [30]</a> · <a href="https://www.epa.gov/sdwa/overview-drinking-water-treatment-technologies" rel="noopener noreferrer" target="_blank">活性炭吸附原理 [17]</a></p></details></div></section>
-<div class="bflag">原 V55 预算　/　含紫外膜盒与 460 g 干料　<a href="#b55">查看试制成本</a></div><section id="pricing" aria-labelledby="price-title"><div class="lite-prices">
-<h2 id="price-title">学校需要花多少钱？</h2><p class="standfirst">我们已访谈本校一位食堂负责人。试点尚未获批，也没有订单或供货协议。以下金额按带紫外膜盒、每包干重 460 g 的原型估算。隔离膜盒的试验方案尚未定价。</p>
-<div class="r-public-links"><a href="#supplies55">单批成本试算 ↓</a><a href="#delivery">交付成本待核实 ↓</a><a href="#evidence">参考资料与模型数据 ↓</a></div><dl class="figures"><div><dt>整机拟售价</dt><dd class="amount">13,000<span class="currency"> 元</span></dd><dd>含首个主滤芯、六张再生膜、首包湿珠和催化剂。</dd></div>
+<div class="bflag">降本试验预算　/　厨余炭湿珠，每包干重 500 g　<a href="#b55">切换复用和成本情景</a></div><section id="pricing" aria-labelledby="price-title"><div class="lite-prices">
+<h2 id="price-title">处理一批水要多少钱？</h2><p class="standfirst">厨余炭降本方案预计<strong>每合格批运行成本约 319.23 元</strong>。按每批进水 72 L、留存 58 L 待检水、每包最多用三批计算。水质和复用寿命尚未实测，整机与补充包售价待定。</p>
+<div class="r-public-links"><a href="#b55">切换湿珠寿命 ↑</a><a href="#original-budget">原型费用对照 ↓</a><a href="#evidence">参考资料与模型数据 ↓</a></div><dl class="figures" id="trial-costs" aria-label="各情景每合格批运营成本估算"><div><dt>厨余炭 · 主方案</dt><dd class="amount">319.23<span class="currency"> 元</span></dd><dd>20 批全部通过，每批留存 58 L，共开 7 包，使用 4 套主滤。</dd></div>
+<div><dt>厨余炭 · 压力情景</dt><dd class="amount">406.33<span class="currency"> 元</span></dd><dd>20 批中 19 批通过，每合格批留存 50 L。开 8 包，用 5 套主滤，处置费与主滤单价上升。</dd></div>
+<div><dt>厨余炭 · 每包只用一批</dt><dd class="amount">571.12<span class="currency"> 元</span></dd><dd>仅改变寿命假设。20 批全部通过，仍按每批留存 58 L 计算，共需 20 包。</dd></div>
+<div><dt>花生壳炭 · 材料对照</dt><dd class="amount">271.67<span class="currency"> 元</span></dd><dd>花生壳炭对照按 20 批全过、每批留存 58 L 估算。同样压力情景下为每合格批 349.11 元。</dd></div>
+</dl><p class="trial-note">按整包计费，每包另计 20 元退役费用。假设厨余炭按每公斤可用干炭 580 元的批量单价计费，供应商的计费口径尚待确认。估算未计直接人工、额外水检或销售加价。[63, 71, 73] 已访谈一位学校食堂负责人。试点尚未获批，没有订单或供货协议。</p><details id="original-budget"><summary>原 V55 费用对照 · 含紫外膜盒，每包干重 460 g</summary><p class="trial-note">原型按每包使用三批分摊。以下拟售价及费用仅适用于原型。两种方案的采购分摊方式不同，预算差额不能直接视为实际节省。[25–27]</p><dl class="figures"><div><dt>整机拟售价</dt><dd class="amount">13,000<span class="currency"> 元</span></dd><dd>含首个主滤芯、六张再生膜、首包湿珠和催化剂。</dd></div>
 <div><dt>后续每包湿珠拟售价</dt><dd class="amount">753<span class="currency"> 元</span></dd><dd>每包沥水后重 2 kg。具备兼容清洗和磁回收设备的用户可以单独购买。</dd></div>
 <div><dt>团队单批预算</dt><dd class="amount">577.56<span class="currency"> 元</span></dd><dd>按原型采购预算估算。假设一套主滤用五批，一包湿珠用三批，含两次复用。</dd></div>
 <div><dt>学校补货后的单批估算</dt><dd class="amount">615.22<span class="currency"> 元</span></dd><dd>按原拟售价 753 元/2 kg 补货的长期分摊，不计年度服务收入。</dd></div>
@@ -340,7 +360,7 @@ html[lang=zh-CN] #pricing #supplies55 :is(details p,.s55-body p){line-height:1.7
 <div id="supplies55" class="s55-panel" role="region" aria-labelledby="s55-title">
  <div class="s55-body">
   <div>
-   <p class="s55-tag">单批预算 · 72 L 进水</p>
+   <p class="s55-tag">原型费用对照 · 72 L 进水</p>
    <h3 id="s55-title">哪些因素影响单批费用？</h3>
    <p>主滤、再生膜和湿珠合计约占预算的 86%。每次改变一个假设，看看单批费用如何变化。</p>
    <label for="s55-case">选择一种情景</label>
@@ -371,28 +391,28 @@ html[lang=zh-CN] #pricing #supplies55 :is(details p,.s55-body p){line-height:1.7
   <p><a href="https://doi.org/10.1016/j.biortech.2023.129225" target="_blank" rel="noopener noreferrer">Ben Salem 等（2023） [51]</a> 按干重估算用于吸附铜离子的花生壳复合珠生产成本。<a href="https://doi.org/10.3390/nano10010170" target="_blank" rel="noopener noreferrer">Yadav 等（2020） [52]</a> 在染料吸附珠再生试验中观察到质量损失。两项研究都不能证明本项目的湿珠成品价格或在食堂残液中的使用次数。</p>
  </details>
 </div>
-<div class="r55" id="delivery"><p class="r-kick">定价待核实</p><h3>交付成本待核实</h3><p>整机拟售价为 13,000 元，含首套耗材。原型预算 11,346–13,275 元是团队内部估算，包括零件、外协加工、包装和入厂运费，按学生自行组装且不领取工资核算。整机尚无正式报价。</p><p>付费组装、到校运输、安装和保修成本尚未核实。计划记录一次实际装配工时并取得书面报价，再确定售价。目前没有实际销售记录，无法确认盈亏。</p><p>15% 是规划毛利率。按拟售价倒推，交付成本上限为 11,050 元。即使暂不计交付，两档原型预算也都高于这一上限。[25, 27]</p></div>
+</details><div class="r55" id="delivery"><p class="r-kick">原型价格对照</p><h3>交付成本待核实</h3><p>原型整机拟售价为 13,000 元，含首套耗材。原型预算 11,346–13,275 元是团队内部估算，包括零件、外协加工、包装和入厂运费，按学生自行组装且不领取工资核算。整机尚无正式报价。</p><p>付费组装、到校运输、安装和保修成本尚未核实。计划记录一次实际装配工时并取得书面报价，再确定售价。目前没有实际销售记录，无法确认盈亏。</p><p>15% 是规划毛利率。按拟售价倒推，交付成本上限为 11,050 元。即使暂不计交付，两档原型预算也都高于这一上限。[25, 27]</p></div>
 <div class="plan-grid"><div><h3>怎样找到第一所付费学校？</h3><ol><li><span aria-hidden="true">01</span><div><h4>筛选十家食堂</h4><p>从本校食堂开始，了解各家一周的残液量和专项处理账单，再核对预算、检测条件、安装空间和每批 72 L 的处理安排。</p></div></li>
 <li><span aria-hidden="true">02</span><div><h4>第一年争取完成一次受监督的对照试验</h4><p>申请开展三组对照。由学校事先约定工时和价格上限。我们用书面询价衡量购买意愿，询价不计入订单。</p></div></li>
 <li><span aria-hidden="true">03</span><div><h4>三年内争取完成首台付费安装</h4><p>若试点获批并达标，我们会向周边学校演示磁滚筒回收湿珠的过程，展示每升合格出水的成本。团队直接销售并安装整机，之后回访食堂，记录清洁用时和补充湿珠的频率。</p></div></li>
 </ol></div>
-<div><details><summary>团队的单批预算怎么算？</summary>
+<div><details><summary>原型单批费用如何分摊？</summary>
  <p>主超滤总成按 420 ÷ 5 = 84 元 / 批预留。再生膜每批换六张，按 192 元计。湿珠和退役处置按（640 + 20）÷ 3 = 220 元分摊。其他开支约 81.56 元。[25, 26, 41]</p>
  <p>其他开支包括电费 0.50 元、水费 0.15 元、废液处置 22.22 元、催化剂 0.68 元、湿珠复核和主滤维护 45 元、日常耗材及固废处置 13 元。按底层费率合计后再取小数。</p>
  <p><b>84 + 192 + 220 + 81.56 = 577.56 元</b>，另计操作人工和外部检测。25 批的分摊成本按 25 × 577.5558467 取整约为 14,439 元。若每批更换整套主滤，估算为 577.56 − 84 + 420 = 913.56 元 / 批。原清运合同仍保留。[1, 26]</p>
  <p>采购按整套或整包进行。从零开始，25 批需要五套主滤、25 套再生膜和九包湿珠。拟售整机已包含首套或首包。[26]</p></details>
- <details><summary>后续怎样单独销售湿珠？</summary>
+ <details><summary>原型的补充包如何定价？</summary>
  <p>先向食堂直售含首套耗材的整机。之后，已有兼容清洗和磁回收设备的客户可单买 2 kg 湿珠包。按 640 ÷ 0.85 向上取整，拟售价为每包 753 元。学校长期补货时，按未取整的基数计算，577.5558467 +（753 − 640）÷ 3 ≈ 615.22 元 / 批，另计人工和外检。[26, 27]</p>
  <p>假设每包处理三批，200 批需要 67 包，扣除随设备供应的首包，另购 66 包。按拟售价估算，销售额为 66 × 753 = 49,698 元。按每包 640 元的预算扣除货款后余 7,458 元，还须负担检测和交付等费用。这只是测算，不计年度服务收入。[27]</p></details>
- <details><summary>开灯能省钱吗？</summary><p>预算不计开灯节省。开灯和关灯均使用 6 张新膜片。若每包由两批延长至三批，湿珠和报废成本每批可少 660 ÷ 2 − 660 ÷ 3 = 110 元，还须扣除灯的使用费用。若另有可安全省掉膜片的洗法，110 元也不足以抵消 192 元膜片成本。[24, 26, 35]</p></details><details id="ax-cost-sources"><summary>这些估算依据是什么？</summary><p>团队估算了学生自装原型的费用。物料表、耗用费率与定价推算来自 2026 年 12 月 24 至 25 日的内部记录 [8, 25–27, 43]。以下公开资料只能核对部分单项。</p><p>365 nm 裸灯珠中，60° 型号每颗 6.80 元，120° 型号 8.80 元。六排、每排七颗的装配灯板另按 471.60 元估算。[38] <a href="https://en.beyotime.com/goods.do?lcode=001008008001&amp;method=lcode" target="_blank" rel="noopener noreferrer">碧云天 Y000350-100g [54]</a> 的 10–25 nm 二氧化钛目录价为 95 元 / 100 g，与预算相同。麦克林产品为 60 nm，列价 79 元 / 100 g。两款产品均需验证催化活性和膜截留效果。[40]</p><p>每批假设耗电约 0.6246 kWh，按 0.80 元/kWh 计，辅助水量 30.44 L，按 5 元/m³ 计。在最高待检水量情景下，44.44 L 废液暂按 0.50 元 / L 计。相关费用仍需校方账单与处置报价核实，试点还需另计外检。</p><p><a href="https://www.912688.com/supply/4002104433.html" rel="noopener noreferrer" target="_blank">灯珠 [38]</a> · <a href="https://www.ehsy.com/product-AFV589" rel="noopener noreferrer" target="_blank">压力表 [39]</a> · <a href="https://huaxuejia.cn/goodsbuy/1734467" rel="noopener noreferrer" target="_blank">二氧化钛 [40]</a> · <a href="https://fgw.beijing.gov.cn/bmcx/djcx/jzldj/202110/t20211025_2520169.htm" rel="noopener noreferrer" target="_blank">电价 [44]</a> · <a target="_blank" rel="noopener noreferrer" href="https://fgw.beijing.gov.cn/bmcx/djcx/jzldj/202003/t20200331_1752796.htm">水价 [44]</a> · <a href="https://swj.beijing.gov.cn/zwgk/zfcg/cghtgg/202402/P020240227632617242933.pdf#page=11" rel="noopener noreferrer" target="_blank">检测合同 [45]</a></p></details>
+ <details><summary>原型开灯能省钱吗？</summary><p>预算不计开灯节省。开灯和关灯均使用 6 张新膜片。若每包由两批延长至三批，湿珠和报废成本每批可少 660 ÷ 2 − 660 ÷ 3 = 110 元，还须扣除灯的使用费用。若另有可安全省掉膜片的洗法，110 元也不足以抵消 192 元膜片成本。[24, 26, 35]</p></details><details id="ax-cost-sources"><summary>原型预算依据是什么？</summary><p>团队估算了学生自装原型的费用。物料表、耗用费率与定价推算来自 2026 年 12 月 24 至 25 日的内部记录 [8, 25–27, 43]。以下公开资料只能核对部分单项。</p><p>365 nm 裸灯珠中，60° 型号每颗 6.80 元，120° 型号 8.80 元。六排、每排七颗的装配灯板另按 471.60 元估算。[38] <a href="https://en.beyotime.com/goods.do?lcode=001008008001&amp;method=lcode" target="_blank" rel="noopener noreferrer">碧云天 Y000350-100g [54]</a> 的 10–25 nm 二氧化钛目录价为 95 元 / 100 g，与预算相同。麦克林产品为 60 nm，列价 79 元 / 100 g。两款产品均需验证催化活性和膜截留效果。[40]</p><p>每批假设耗电约 0.6246 kWh，按 0.80 元/kWh 计，辅助水量 30.44 L，按 5 元/m³ 计。在最高待检水量情景下，44.44 L 废液暂按 0.50 元 / L 计。相关费用仍需校方账单与处置报价核实，试点还需另计外检。</p><p><a href="https://www.912688.com/supply/4002104433.html" rel="noopener noreferrer" target="_blank">灯珠 [38]</a> · <a href="https://www.ehsy.com/product-AFV589" rel="noopener noreferrer" target="_blank">压力表 [39]</a> · <a href="https://huaxuejia.cn/goodsbuy/1734467" rel="noopener noreferrer" target="_blank">二氧化钛 [40]</a> · <a href="https://fgw.beijing.gov.cn/bmcx/djcx/jzldj/202110/t20211025_2520169.htm" rel="noopener noreferrer" target="_blank">电价 [44]</a> · <a target="_blank" rel="noopener noreferrer" href="https://fgw.beijing.gov.cn/bmcx/djcx/jzldj/202003/t20200331_1752796.htm">水价 [44]</a> · <a href="https://swj.beijing.gov.cn/zwgk/zfcg/cghtgg/202402/P020240227632617242933.pdf#page=11" rel="noopener noreferrer" target="_blank">检测合同 [45]</a></p></details>
 <details><summary>试制并验证一台设备需要多少钱？</summary><p>我们计划筹集 17,400 元，在一所学校试制和演示一台设备。其中设备 11,400 元，材料测试 1,000 元，初步台架试验 2,000 元，演示 1,000 元，预备费 2,000 元。若制造成本达到估算上限，预备费仅余 125 元。</p><p>计划申请校内经费、实验室机时和设备借用。三套主滤各试至多五批，合计至多 15 次完整试验，另行核算。抵扣整机已含的耗材后，我们会向环保科技企业申请支持。台架试验未通过或资金不足时将暂缓装配。 [2, 8, 25, 27]</p></details>
 <details><summary>有多少食堂适合这套设备？</summary><p>据公开资料，<a href="https://www.samr.gov.cn/xw/xwfbt/art/2025/art_8dd5d8d3477f46579428739187fd5575.html">2025 年全国有 391,000 家持证学校食堂</a>，<a href="https://scjgj.beijing.gov.cn/zwxx/mtjj/202501/t20250115_3989360.html">北京 2024 年的检查覆盖 4,318 家学校食堂</a>。这些数字不能直接用于推算客户数。我们会统计本地样本中符合条件的食堂和提出试用申请的数量。</p></details>
-<p class="model-credit">方括号编号对应 2026 年 12 月 25 日版 AquaLoop V55 参考资料。部件 [25]、单批成本 [26]、销售情景 [27] 均为团队估算。供应商报价、耗材寿命和学校购买意愿仍待核实。</p></div></div><div id="evidence" class="r55 r-files"><div><p class="r-kick">AquaLoop V55 · 项目资料</p>
+<p class="model-credit">方括号编号对应 2026 年 12 月 25 日版 AquaLoop V55 参考资料。降本试验费用 [71, 73] 和原型预算、销售情景 [25–27] 均为团队估算。供应商报价、耗材寿命和学校购买意愿仍待核实。</p></div></div><div id="evidence" class="r55 r-files"><div><p class="r-kick">AquaLoop V55 · 项目资料</p>
  <h3>查阅依据与计算</h3>
  <p>按编号查找产品目录和论文，或下载模型查看假设如何影响计算结果。性能数据来自仿真，尚未实测湿珠或整机。</p></div>
- <div class="r-downloads"><a href="assets/03-AquaLoop-V55-References.pdf?v=20261225e" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span>参考资料<small>英文 PDF · 价格依据、计算与论文</small></a>
- <a href="assets/AquaLoop-V55-Model-Data.zip?v=20261225e" download><span aria-hidden="true">↓</span>V55 模型数据<small>英文 ZIP · 十份 CSV 和阅读说明</small></a></div></div></div></section>
-<footer>AquaLoop 团队 · 2026 年 12 月。<span id="ai-credit" role="note" style="scroll-margin-top:100px">OpenAI 的 <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a> 和 <a href="https://openai.com/codex/" target="_blank" rel="noopener noreferrer">Codex</a> 辅助检索、建模、成本估算、撰稿、翻译与建站。<a href="assets/03-AquaLoop-V55-References.pdf?v=20261225e#page=3" target="_blank" rel="noopener noreferrer">[20]</a></span> <a href="zh.html#sources">资料来源与致谢</a>。</footer></main><script>document.querySelector('[data-locale]').addEventListener('click',function(){const s=Array.from(document.querySelectorAll('section[id]')).filter(n=>n.getBoundingClientRect().top<innerHeight*.35).at(-1);this.hash=s&&s.getBoundingClientRect().bottom>0?s.id:''})</script><script>(()=>{
+ <div class="r-downloads"><a href="assets/03-AquaLoop-V55-References.pdf?v=20261225f" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span>参考资料<small>英文 PDF · 价格依据、计算与论文</small></a>
+ <a href="assets/AquaLoop-V55-Model-Data.zip?v=20261225f" download><span aria-hidden="true">↓</span>V55 模型数据<small>英文 ZIP · 十份 CSV 和阅读说明</small></a></div></div></div></section>
+<footer>AquaLoop 团队 · 2026 年 12 月。<span id="ai-credit" role="note" style="scroll-margin-top:100px">OpenAI 的 <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a> 和 <a href="https://openai.com/codex/" target="_blank" rel="noopener noreferrer">Codex</a> 辅助检索、建模、成本估算、撰稿、翻译与建站。<a href="assets/03-AquaLoop-V55-References.pdf?v=20261225f#page=3" target="_blank" rel="noopener noreferrer">[20]</a></span> <a href="zh.html#sources">资料来源与致谢</a>。</footer></main><script>document.querySelector('[data-locale]').addEventListener('click',function(){const s=Array.from(document.querySelectorAll('section[id]')).filter(n=>n.getBoundingClientRect().top<innerHeight*.35).at(-1);this.hash=s&&s.getBoundingClientRect().bottom>0?s.id:''})</script><script>(()=>{
  const root=document.getElementById("light");
  if(!root)return;
  const q=s=>root.querySelector(s),all=s=>Array.from(root.querySelectorAll(s));
@@ -467,7 +487,12 @@ let ac=n=>(74.09958*20+fee*water+uf+(p+20)*n)/good;
 let effort=ac(Math.max(Math.ceil(20/m),packs));
 id('buses').textContent=m;id("bloss").textContent=fragile?"7.79%":"0 / 180";
 id('bpack').textContent='¥'+fmt(p);id('bcost').textContent='¥'+fmt(ac(packs));
-id('bdyn').textContent=cn?'如果按左侧模型寿命换包，至少开 '+Math.max(Math.ceil(20/m),packs)+' 包，每合格批约 ¥'+fmt(effort)+'。':'Applying the modeled lifetime requires at least '+Math.max(Math.ceil(20/m),packs)+' packs, or ¥'+fmt(effort)+' per qualifying batch.';
+id('bdyn').textContent=cn?'按当前模拟寿命（每包 '+m+' 批），需开 '+Math.max(Math.ceil(20/m),packs)+' 包，每合格批约 ¥'+fmt(effort)+'。':'At the selected lifetime of '+m+(m===1?' batch':' batches')+' per pack, the model uses '+Math.max(Math.ceil(20/m),packs)+' packs at ¥'+fmt(effort)+' per qualifying batch.';
 id('bwhy').textContent=cn?(low?'容量先失效，第二批前需换包。':fragile?'第二次过鼓的干重损失超过试验门槛。':'只有容量和回装模型通过，水质和实际寿命仍待测。'):(low?'Capacity runs out before the second batch.':fragile?'Dry mass loss blocks a third use.':'Only capacity and assumed handling pass. Water quality and lifetime still need testing.');
 }for(let e of document.querySelectorAll('#b55 select'))e.addEventListener('change',go);go()})()
-</script></body></html>
+</script><script>(()=>{const box=document.getElementById("original-budget");
+function show(){const id=location.hash.slice(1), el=id&&document.getElementById(id);
+if(el && box.contains(el) && !box.open){box.open=true;requestAnimationFrame(()=>el.scrollIntoView({block:"start"}))}}
+window.addEventListener("hashchange",show);window.addEventListener("pageshow",show);
+document.addEventListener("click",event=>{const anchor=event.target.closest('a[href^="#"]');if(anchor&&box.contains(document.getElementById(anchor.hash.slice(1))))box.open=true});
+show()})();</script></body></html>

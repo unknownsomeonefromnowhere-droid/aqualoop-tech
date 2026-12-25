@@ -131,7 +131,7 @@ document.querySelectorAll('a[href="#methods"]').forEach(a=>a.addEventListener('c
  const path=link.getAttribute('href');
  const sections=[...document.querySelectorAll('main section[id],#supplies55,#delivery,#evidence')];
  function syncSection(){
-  const target=sections.filter(section=>section.getBoundingClientRect().top<=Math.max(108,innerHeight*.32)).at(-1);
+  const target=sections.filter(section=>!section.closest("details:not([open])")&&section.getBoundingClientRect().top<=Math.max(108,innerHeight*.32)).at(-1);
   let name=target?.id;
   if(['supplies55','delivery','evidence'].includes(name)&&target.getBoundingClientRect().bottom<0) name='pricing';
   if(name==='sources' && ['#papers','#methods'].includes(location.hash)){
