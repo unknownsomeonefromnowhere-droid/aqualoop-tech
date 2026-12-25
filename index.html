@@ -8,7 +8,7 @@
 <link rel="alternate" hreflang="x-default" href="https://aqualoop.tech/">
 <meta property="og:url" content="https://aqualoop.tech/">
 <meta property="og:image" content="https://aqualoop.tech/assets/hero.webp">
-<meta name="aqualoop-release" content="V55-20261225-F">
+<meta name="aqualoop-release" content="V55-20261225-G">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#031e28">
 <title>AquaLoop | From food waste to cleaner water</title>
@@ -109,22 +109,22 @@
  <label>Capacity per dry gram<select id="bcapacity"><option value="0">22.97 mg/g · greywater comparison</option><option value="1">34 mg/g · test target</option></select></label>
  <label>Assumed break force<select id="baging"><option value="0">25 mN · unchanged</option><option value="1">25 mN · falls 10% per wash</option></select></label>
  <div class="bf" aria-live="polite"><div>Modeled batches per pack<strong id="buses">1</strong></div><div>Second pass loss test<strong id="bloss">0 / 180</strong></div></div>
- <p id="bwhy" class="bsmall"></p><p class="bsmall">At 500 mg/L soluble COD and 98.1% usable dry mass returned per wash, the model puts the three-batch threshold at about 30.74 mg/g. A separate 180-bead simulation tests a 60° compliant lip. The aging case loses 14 beads by mass equivalent to 7.79% on the second pass. [58, 70, 72]</p></div>
+ <p id="bwhy" class="bsmall"></p><p class="bsmall">At 500 mg/L soluble COD and 98.1% usable dry mass returned per wash, the model puts the three-batch threshold at about 30.74 mg/g. A separate 180-bead simulation tests a 60° compliant lip. In the aging case, the second pass loses 14 of 180 beads, or 7.79% of dry mass. [58, 70, 72]</p></div>
  <div class="bcard dark"><h3>What would a pack cost to make?</h3>
  <label>Carbon price reference<select id="bsource"><option value="0">Kitchen waste · ¥580/kg</option><option value="1">Peanut shells · ¥250/kg</option></select></label>
  <label>20 starts, assuming three uses<select id="bfail"><option value="0">20 accepted · 7 packs</option><option value="1">19 accepted · 8 packs, higher rates</option></select></label>
  <div class="bf" aria-live="polite"><div>Cost per pack<strong id="bpack"></strong></div><div>Per qualifying batch at three uses<strong id="bcost"></strong></div></div>
  <p id="bdyn" class="bsmall" aria-live="polite"></p><p class="bsmall">The ¥300 target covers one pack. The budget assumes 85% production yield and bulk pricing per kg of usable carbon. Billing terms need confirmation and pack life needs testing. It excludes direct labor, extra water tests and markup. <a style="color:inherit;text-decoration:underline" href="#pricing">Compare costs per batch</a>. [63–71, 73]</p></div></div>
  <details><summary>See how the tests and costs work</summary>
- <p class="bsmall">The greywater study fitted 32.82 mg COD/g for bare carbon at 6.54 minutes of empty-bed contact. Multiplying by 70% gives a comparison, not a measured value for our beads. We assume the bed takes 30% of the soluble load in 66 L. Reuse requires at least 80% of original capacity per gram, 5% spare capacity for the next load and verified water quality.</p>
+ <p class="bsmall">The greywater study fitted 32.82 mg total COD/g for palm kernel activated carbon at 6.54 minutes of empty-bed contact. Multiplying by 70% gives a comparison, not a measured value for our beads. We assume the bed takes 30% of the soluble load in 66 L. Reuse requires at least 80% of original capacity per gram, 5% spare capacity for the next load and verified water quality.</p>
  <p class="bsmall">A steady feed of 75 beads/s gave 123 distinct contacting pairs, versus 275 at 150 beads/s. Both use a 226 mm feed width. Force thresholds have yet to be measured. Contact, fracture and dry mass returned are three separate outcomes.</p>
  <p class="bsmall">Each isolated wash trial adds 37 L per batch, including 25 L for washing, 6 L for the drum, 2 L for the final flush and 4 L for filter care. Holding 58 L for testing leaves 51 L of waste liquid. [70] The first budget holds 58 L, uses four ¥420 main filters and charges ¥0.50/L for waste. The stress case holds 50 L per qualifying batch, rejects one batch, uses five ¥462 filters and charges ¥0.65/L for both production and operating waste. We charge every opened pack plus ¥20 for retirement. Extra testing costs are excluded. [71–73]</p></details>
- <div class="blinks"><a href="assets/03-AquaLoop-V55-References.pdf?v=20261225f#page=19">References [58–73]</a><a href="assets/04-production.csv">Pack inputs</a><a href="assets/07-coupled.csv">Combined costs</a><a href="assets/10-scale.csv">Production scale</a><a href="assets/11-cohort.csv">Three passes</a></div>
+ <div class="blinks"><a href="assets/03-AquaLoop-V55-References.pdf?v=20261225g#page=19">References [58–73]</a><a href="assets/04-production.csv">Pack inputs</a><a href="assets/07-coupled.csv">Combined costs</a><a href="assets/10-scale.csv">Production scale</a><a href="assets/11-cohort.csv">Three passes</a></div>
  <p class="bnote">The remaining diagrams, UV comparison and original price calculator describe the earlier V55 baseline with 460 g dry matter. Its proposed ¥753 refill price does not apply to the trial. Source websites require a connection.</p></section>
 <div class="numbers"><dl class="wrap" aria-label="Design specifications">
 <div><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M7 9v27a2 2 0 0 0 2 2h26a2 2 0 0 0 2-2V9M5 9h34M7 20c5-3 11-3 15 0s10 3 15 0M7 27h6m-6 5h4M7 14h6"/></svg><dt>Design batch size</dt><dd>72 <span>L</span></dd></div>
 <div><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 4C18 11 9 19 9 26a13 13 0 0 0 26 0c0-7-9-15-13-22ZM15 26a7 7 0 0 0 7 7"/></svg><dt>Max. held for testing</dt><dd>58 <span>L</span></dd></div>
-<div><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="23" r="16"/><path d="M22 13v10l7 4M18 3h8M22 3v4M34 11l2.5-2.5"/></svg><dt>Modeled cycle</dt><dd>4 <span>h</span> 58 <span>min</span></dd></div>
+<div><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="23" r="16"/><path d="M22 13v10l7 4M18 3h8M22 3v4M34 11l2.5-2.5"/></svg><dt>Prototype cycle (model)</dt><dd>4 <span>h</span> 58 <span>min</span></dd></div>
 <div><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="9"/><path d="M22 2v6m0 28v6M2 22h6m28 0h6M8 8l4.2 4.2m19.6 19.6L36 36M36 8l-4.2 4.2M12.2 31.8 8 36"/></svg><dt>UV wavelength</dt><dd>365 <span>nm</span></dd></div>
 </dl></div>
 <section class="wrap chapter" id="story" aria-labelledby="storyTitle">
@@ -183,7 +183,7 @@
 </div>
 </section>
 <section id="process" class="chapter wrap">
-<p class="eyebrow">How it works</p>
+<p class="eyebrow">How the original prototype works</p>
 <h2>One batch, <em>two paths.</em></h2>
 <p class="standfirst">Water goes to a holding tank for testing. The used beads take a separate route for washing and magnetic recovery. Choose a step or tap a marker on the V55 model to explore the equipment.</p>
 <div class="flow">
@@ -215,8 +215,8 @@
 <h2>What’s inside <br><em>a single bead?</em></h2>
 <p>We plan to turn selected food scraps, such as pomelo peel, into porous carbon. Magnetite gives each bead a way back out of the water. It lets a magnetic drum pick up the bead after washing.</p>
 <p>A 0.64 mm channel runs through the center of each 3.2 mm bead, giving water another route to the inner surface.</p>
-<dl class="mix" aria-label="Proposed dry composition"><div><dt>Carbon</dt><dd>70%</dd></div><div><dt>Magnetite</dt><dd>10%</dd></div><div><dt>Binder</dt><dd>20%</dd></div></dl>
-<p class="fineprint">Proposed composition by dry mass</p>
+<dl class="mix" aria-label="Original prototype dry composition"><div><dt>Carbon</dt><dd>70%</dd></div><div><dt>Magnetite</dt><dd>10%</dd></div><div><dt>Binder</dt><dd>20%</dd></div></dl>
+<p class="fineprint">Original dry mix (460 g). The 500 g trial uses 70% carbon, 12% magnetite and 18% alginate.</p>
 <button class="button outline" data-view="6"><svg class="icon" aria-hidden="true"><use href="#cube"/></svg>Rotate the bead</button></div>
 </div></section>
 <section id="research" aria-labelledby="research-title"><div class="wrap chapter research-layout">
@@ -280,7 +280,7 @@
 <h2 id="life-title">How many times<br> <em>can we reuse a pack?</em></h2>
 <p>We count a reuse when the same beads treat another batch without a top-up. <strong>Two reuses mean three batches</strong>, including the first.</p>
 <p>The original UV comparison requires at least <strong>80% of the original adsorption capacity per dry gram</strong> and enough capacity across the whole pack for the next batch.</p>
-<p>The counts here reflect capacity alone. The original model returns 95.09% of usable dry bead mass per wash, below the new trial requirement of at least 98.1%. The trial also requires 5% spare capacity for the next load. Neither condition has been verified in practice. [2, 18, 70]</p>
+<p>These original counts use capacity alone, without the new 5% reserve. The original model returns 95.09% of usable dry bead mass per wash, below the new trial requirement of at least 98.1%. The trial also requires 5% spare capacity for the next load. Neither condition has been verified in practice. [2, 18, 70]</p>
 <p>Before reusing real beads, we would also check for damage, test for residues and verify that the water meets the same target.</p>
 <a class="text-link" href="#methods">How we compare the washes <span aria-hidden="true">↓</span></a>
 </div>
@@ -299,7 +299,7 @@
 </div>
 </div></section>
 <section id="specs" class="wrap chapter">
-<p class="eyebrow">Specifications</p>
+<p class="eyebrow">Original prototype specifications</p>
 <h2>A batch <em>by the numbers.</em></h2>
 <div class="spec-layout">
 <div class="balance"><h3>Where the water goes</h3>
@@ -308,9 +308,9 @@
 <div class="legend"><span>72 L wastewater</span><span>30.44 L added water</span></div>
 <div class="bar-label"><b>Water out</b><span>102.44 L</span></div><div class="bar out" aria-hidden="true"><i></i></div>
 <div class="legend"><span>58 L held for testing</span><span>44.44 L waste liquid</span></div>
-<p class="fine">These estimates exclude initial filling, sampling and extra cleaning. All 58 liters still need testing. We count no water savings at this stage.</p></div>
+<p class="fine">The isolated trial instead adds 37 L and leaves 51 L of waste at the same 58 L hold. [70] Both balances exclude initial filling, sampling and extra cleaning. All 58 liters still need testing. We count no water savings at this stage.</p></div>
 <div class="spec-box">
-<h3>V55 design specifications</h3>
+<h3>Original V55 specifications</h3>
 <dl class="specs">
 <div><dt>Overall size (L × W × H)</dt><dd>2.50 × 0.84 × 2.39 m</dd></div>
 <div><dt>Wet bead load</dt><dd>2 kg</dd></div>
@@ -417,7 +417,7 @@
 <p class="model-credit">Numbers in brackets follow the AquaLoop V55 reference list of 25 December 2026. Trial costs [71, 73] and the original prototype budget and sales scenarios [25–27] are team estimates. We still need supplier quotes, lifetime tests and evidence of demand.</p></div></div><div id="evidence" class="r55 r-files"><div><p class="r-kick">AquaLoop V55 · Supporting files</p>
  <h3>Check the numbers</h3>
  <p>Follow the numbered references to product listings and studies. The model files show how our assumptions affect a batch. All performance figures are simulations. We have yet to test the beads or a working unit.</p></div>
- <div class="r-downloads"><a href="assets/03-AquaLoop-V55-References.pdf?v=20261225f" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span>References<small>PDF · Prices, calculations and research</small></a>
+ <div class="r-downloads"><a href="assets/03-AquaLoop-V55-References.pdf?v=20261225g" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span>References<small>PDF · Prices, calculations and research</small></a>
  <a href="assets/AquaLoop-V55-Model-Data.zip?v=20261225f" download><span aria-hidden="true">↓</span>V55 model data<small>ZIP · Ten CSV files and a reading guide</small></a></div></div></div></section>
 <section id="irrigation" aria-labelledby="reuse-title"><div class="chapter wrap">
 <p class="eyebrow">Optional water reuse</p>
@@ -450,8 +450,8 @@
 <div class="faq-list">
 <details open><summary>What wastewater is AquaLoop designed for?</summary><p>We designed AquaLoop for leftover soup and food liquids from school cafeterias. It excludes dishwashing water, detergents and disinfectants.</p></details>
 <details><summary>Has a working unit been tested?</summary><p>We have a design, 3D models and simulations. We have yet to build and test the system. The next steps are to compare skimming, plain carbon and magnetic beads using the same feed, then measure bead recovery, remaining capacity and filter performance.</p></details>
-<details><summary>Does a batch take less than five hours?</summary><p>The reference model estimates 298 minutes. In a scenario with heavier filter fouling, the second batch takes about 308 minutes. Actual cleaning, sampling and lab checks could take longer.</p></details>
-<details><summary>Where does the titanium dioxide go?</summary><p>The proposed design confines titanium dioxide to water inside six membrane cells in the bead bath. The optional UV stage serves bead regeneration only. We need to test seals, membrane integrity and titanium transfer before we can confirm containment.</p></details>
+<details><summary>Does a batch take less than five hours?</summary><p>The original V55 model estimates 298 minutes. The isolated trial has no verified cycle time. In a scenario with heavier filter fouling, the second batch takes about 308 minutes. Actual cleaning, sampling and lab checks could take longer.</p></details>
+<details><summary>Where does the titanium dioxide go?</summary><p>The original design confines titanium dioxide to water inside six membrane cells in the bead bath. The isolated trial uses no catalyst. The optional UV stage serves bead regeneration only. We need to test seals, membrane integrity and titanium transfer before we can confirm containment.</p></details>
 <details><summary>What happens to the remaining waste?</summary><p>We plan to collect separated oil, settled solids, filter concentrate and spent wash water. The liquid containing titanium dioxide has its own collection route.</p></details>
 <details><summary>Can we use the water on campus?</summary><p>That depends on <a class="reuse-link" href="#irrigation">additional treatment and testing</a>. Dissolved salts can pass through the ultrafilter. Water for ornamental trees would need its own assessment, disinfection and local approval.</p></details>
 </div></div></section>
@@ -461,7 +461,7 @@
 <div class="sources-body">
 <div class="credits"><h3>What supports the design</h3>
 <p>Our starting point was a conversation with a school cafeteria manager. The AquaLoop V55 drawings and simulations are from December 2026. We have yet to make the beads or test a working unit.</p>
-<p><span id="ai-credit" role="note" style="scroll-margin-top:100px">OpenAI’s <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a> and <a href="https://openai.com/codex/" target="_blank" rel="noopener noreferrer">Codex</a> supported research, modeling, cost estimates, writing, translation and site development. <a href="assets/03-AquaLoop-V55-References.pdf?v=20261225f#page=3" target="_blank" rel="noopener noreferrer">[20]</a></span></p>
+<p><span id="ai-credit" role="note" style="scroll-margin-top:100px">OpenAI’s <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a> and <a href="https://openai.com/codex/" target="_blank" rel="noopener noreferrer">Codex</a> supported research, modeling, cost estimates, writing, translation and site development. <a href="assets/03-AquaLoop-V55-References.pdf?v=20261225g#page=3" target="_blank" rel="noopener noreferrer">[20]</a></span></p>
 </div>
 <div class="refs">
 <details id="methods"><summary>How we compare the washes</summary>
