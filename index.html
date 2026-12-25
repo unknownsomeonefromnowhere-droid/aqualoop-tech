@@ -1,22 +1,29 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="aqualoop-release" content="V55-20261225-A">
+<meta charset="utf-8">
+<link rel="canonical" href="https://aqualoop.tech/">
+<link rel="alternate" hreflang="en" href="https://aqualoop.tech/">
+<link rel="alternate" hreflang="zh-CN" href="https://aqualoop.tech/zh.html">
+<link rel="alternate" hreflang="x-default" href="https://aqualoop.tech/">
+<meta property="og:url" content="https://aqualoop.tech/">
+<meta property="og:image" content="https://aqualoop.tech/assets/hero.webp">
+<meta name="aqualoop-release" content="V55-20261225-C">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#031e28">
 <title>AquaLoop | From food waste to cleaner water</title>
 <meta name="description" content="Discover a student design for treating cafeteria wastewater with magnetic carbon beads made from food scraps. Explore the 3D system and its simulation results.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="canonical" href="https://aqualoop.tech/">
-<link rel="alternate" hreflang="en" href="https://aqualoop.tech/">
-<link rel="alternate" hreflang="zh-CN" href="https://aqualoop.tech/zh.html">
-<link rel="alternate" hreflang="x-default" href="https://aqualoop.tech/">
+
+
+
+
 
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://aqualoop.tech/">
+
 <meta property="og:title" content="AquaLoop | From food waste to cleaner water">
 <meta property="og:description" content="What stays in cafeteria wastewater after the oil is gone? Explore the magnetic carbon beads at the heart of AquaLoop.">
-<meta property="og:image" content="https://aqualoop.tech/assets/hero.webp">
+
 <meta property="og:image:alt" content="A magnetic carbon bead underwater, shown in a concept illustration.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
@@ -24,10 +31,29 @@
 
 
 <link rel="stylesheet" href="style.css?v=8">
-<script defer src="app.js?v=6"></script>
+<script defer src="app.js?v=7"></script>
 <link rel="stylesheet" href="evidence.css?v=20261225a">
 <script defer src="evidence.js?v=20261225a"></script>
-</head>
+<link rel="stylesheet" href="supplies.css?v=20261225b">
+<script defer src="supplies.js?v=20261225b"></script>
+<style>
+#b55{margin:0 auto;width:min(1140px,91%);padding:clamp(38px,6vw,78px) 0;color:#113e40;font:16px/1.53 "DM Sans",system-ui,sans-serif;scroll-margin-top:68px;box-sizing:border-box}
+#b55 *{box-sizing:border-box}#b55 h2{color:#113e40;font-size:clamp(31px,4vw,55px);font-weight:500;line-height:1.09;max-width:950px;letter-spacing:-.026em;margin:15px 0 17px}
+#b55 h3{margin:0 0 10px;font:600 19px/1.32 "DM Sans",sans-serif}#b55 p{font:inherit;margin:7px 0;color:inherit;max-width:920px}
+#b55 .btop{font-size:12px;font-weight:650;letter-spacing:1.5px;color:#0c736a}
+#b55 .bgd{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:25px 0 16px}
+#b55 .bcard{border-radius:20px;padding:clamp(16px,2.2vw,28px);background:#e5f1ed;min-width:0}
+#b55 .bcard.dark{background:#123b40;color:#f6faf8}#b55 .bcard.dark label{color:#def4ec}
+#b55 label{display:block;color:#175452;font-size:14px;font-weight:600;margin:12px 0}#b55 select{box-sizing:border-box;font:500 15px/1.3 system-ui,sans-serif;background:#fff;color:#12383c;border:1px solid #bdd4d0;padding:11px 8px;display:block;width:100%;margin-top:5px;border-radius:8px}
+#b55 .bf{display:flex;flex-wrap:wrap;gap:10px 24px;margin:22px 0 12px}
+#b55 strong{display:block;letter-spacing:-.04em;font:500 clamp(29px,3vw,39px)/1.1 "DM Sans",sans-serif;color:inherit;margin:3px 0}
+#b55 .bsmall{font-size:14px;line-height:1.55}#b55 .dark strong{color:#bcf2d2}
+#b55 details{border-block:1px solid #ccdcd5;margin-top:12px;padding:13px 0}
+#b55 summary{font-size:16px;cursor:pointer;font-weight:600}#b55 .blinks{display:flex;flex-wrap:wrap;gap:9px 17px;margin:18px 0}#b55 a{font-size:15px;color:#116657;text-decoration:underline;text-underline-offset:3px}
+#b55 .bnote{font-size:14px;color:#566b6a;border-left:3px solid #93b4a9;padding-left:13px;margin-top:18px}
+.bflag{font-family:system-ui,sans-serif;font-size:12px!important;font-weight:650;letter-spacing:.04em;color:#196755;line-height:1.45;margin:12px auto;width:min(1140px,91%);border-top:1px solid #bad7cd;padding-top:16px}
+@media(max-width:840px){#b55 .bgd{grid-template-columns:1fr}#b55 .bsmall{font-size:14px}#b55 select{font-size:14px}}
+</style></head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true"><defs>
 <symbol id="rings" viewBox="0 0 56 40"><g fill="none" stroke-width="4.2" stroke-linecap="round"><circle cx="19" cy="20" r="15.5" stroke="currentColor"/><circle cx="37" cy="20" r="15.5" stroke="#57e5cd"/><path d="M19 4.5A15.5 15.5 0 0 1 34.5 20" stroke="currentColor"/></g></symbol>
@@ -56,10 +82,29 @@
 <h1 id="hero-title">From food waste<br><em>to cleaner water.</em></h1>
 <p class="intro">We’re designing magnetic carbon beads from food scraps to capture dissolved organic matter in cafeteria wastewater after skimming.</p>
 <div class="actions"><a class="button primary" href="#process">Explore the process</a>
-<button class="watch" aria-haspopup="dialog" data-view="0"><svg class="icon" aria-hidden="true"><use href="#cube"/></svg>View in 3D</button></div><div class="quick"><a href="#lifetime">How many uses per pack?</a><a href="#light">Try the UV wash</a><a href="#evidence">References</a><a href="#compare">Compare products</a><a href="lite.html">Lightweight site</a></div>
+<button class="watch" aria-haspopup="dialog" data-view="0"><svg class="icon" aria-hidden="true"><use href="#cube"/></svg>View in 3D</button></div><div class="quick"><a href="#b55">New bead study</a><a href="#lifetime">How many uses per pack?</a><a href="#light">Try the UV wash</a><a href="#evidence">References</a><a href="#compare">Compare products</a><a href="lite.html">Lightweight site</a></div>
 </div>
 <button class="bead-link" data-view="6" aria-label="Explore the magnetic carbon bead in 3D"><span class="pulse"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></span><span class="leader"></span><span class="bead-label">Magnetic carbon bead</span></button>
-</section>
+</section><section id="b55" data-cn="0" aria-labelledby="b55-title">
+ <div class="btop">BEAD TRIAL   /   PROPOSED ALTERNATIVE</div>
+ <h2 id="b55-title">Can one pack last three batches?</h2>
+ <p>We plan to test a 2 kg pack with 500 g of dry material. The mix would contain 350 g of carbon, 60 g of magnetite and 90 g of alginate. This trial uses four water washes and sealed inserts with no UV or catalyst. We have no physical beads or measured results.</p>
+ <div class="bgd"><div class="bcard"><h3>Change the capacity and strength</h3>
+ <label>Capacity per dry gram<select id="bcapacity"><option value="0">22.97 mg/g · greywater comparison</option><option value="1">34 mg/g · test target</option></select></label>
+ <label>Assumed break force<select id="baging"><option value="0">25 mN · unchanged</option><option value="1">25 mN · falls 10% per wash</option></select></label>
+ <div class="bf" aria-live="polite"><div>Uses per pack<strong id="buses">1</strong></div><div>Second pass loss test<strong id="bloss">0 / 180</strong></div></div>
+ <p id="bwhy" class="bsmall"></p><p class="bsmall">At 500 mg/L soluble COD, the wash model requires 30.74 mg/g at 98.1% dry return. A separate 180-bead simulation tests a 60° compliant lip. The aging case loses 14 beads by mass equivalent to 7.79% on the second pass. [58, 70, 72]</p></div>
+ <div class="bcard dark"><h3>What would a pack cost to make?</h3>
+ <label>Carbon price reference<select id="bsource"><option value="0">Kitchen waste · ¥580/kg</option><option value="1">Peanut shells · ¥250/kg</option></select></label>
+ <label>20 starts, assuming three uses<select id="bfail"><option value="0">20 accepted · 7 packs</option><option value="1">19 accepted · 8 packs, higher rates</option></select></label>
+ <div class="bf" aria-live="polite"><div>Cost per pack<strong id="bpack"></strong></div><div>Per accepted batch<strong id="bcost"></strong></div></div>
+ <p id="bdyn" class="bsmall" aria-live="polite"></p><p class="bsmall">The ¥300 target is for one pack. These estimates assume 85% production yield, no direct labor and no sales markup. We have no finished pack quote. Shell origin, activation, feedstock billing and performance need verification. [63–71, 73]</p></div></div>
+ <details><summary>See how the tests and costs work</summary>
+ <p class="bsmall">The greywater study fitted 32.82 mg COD/g for bare carbon at 6.54 minutes of empty-bed contact. Multiplying by 70% gives a comparison, not a measured value for our beads. We assume the bed takes 30% of the soluble load in 66 L. Reuse requires at least 80% of original capacity per gram, 5% spare capacity for the next load and verified water quality.</p>
+ <p class="bsmall">A steady feed of 75 beads/s gave 123 distinct contacting pairs, versus 275 at 150 beads/s. Both use a 226 mm feed width. Force thresholds have yet to be measured. Contact, fracture and dry mass returned are three separate outcomes.</p>
+ <p class="bsmall">Each trial uses 37 L of added water. The first budget holds 58 L, uses four ¥420 main filters and charges ¥0.50/L for waste. The stress case holds 50 L per qualifying batch, rejects one batch, uses five ¥462 filters and charges ¥0.65/L for both production and operating waste. We charge every opened pack plus ¥20 for retirement. Extra testing costs are excluded. [71–73]</p></details>
+ <div class="blinks"><a href="assets/03-AquaLoop-V55-References.pdf?v=20261225c#page=19">References [58–73]</a><a href="assets/04-production.csv">Pack inputs</a><a href="assets/07-coupled.csv">Combined costs</a><a href="assets/10-scale.csv">Production scale</a><a href="assets/11-cohort.csv">Three passes</a></div>
+ <p class="bnote">The remaining diagrams, UV comparison and original price calculator describe the earlier V55 baseline with 460 g dry matter. Its proposed ¥753 refill price does not apply to the trial. Source websites require a connection.</p></section>
 <div class="numbers"><dl class="wrap" aria-label="Design specifications">
 <div><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M7 9v27a2 2 0 0 0 2 2h26a2 2 0 0 0 2-2V9M5 9h34M7 20c5-3 11-3 15 0s10 3 15 0M7 27h6m-6 5h4M7 14h6"/></svg><dt>Design batch size</dt><dd>72 <span>L</span></dd></div>
 <div><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 4C18 11 9 19 9 26a13 13 0 0 0 26 0c0-7-9-15-13-22ZM15 26a7 7 0 0 0 7 7"/></svg><dt>Max. held for testing</dt><dd>58 <span>L</span></dd></div>
@@ -205,7 +250,7 @@
  <div class="ax-out" role="status" aria-live="polite" aria-atomic="true"><p class="ax-load">500 mg/L · UV on</p>
  <div class="ax-count"><b>3</b><span>batches · 2 reuses</span></div>
  <div class="ax-row" aria-hidden="true"><span>First use</span><span>Reuse 1</span><span>Reuse 2</span></div>
- <p class="ax-effect">With light, net transfer rises about 5.5% and modeled oxidation stays below 1% of the captured load.</p>
+ <p class="ax-effect">Under UV the model predicts 5.5% more net transfer and assigns less than 1% of the captured load to oxidation. Neither measures water purification.</p>
  <p class="ax-compare">UV off 3 batches / UV on 3 batches</p></div></div>
  <div class="ax-note"><p>One drawing represents one of six cells. Motion illustrates diffusion. The counts come from a model of the entire pack with no bead top-up. No physical trials yet.</p><a href="#lifetime">Reuse criteria ↓</a></div>
  <details id="ax-method"><summary>How we calculated the effect and how we would test it</summary><p>Across three washes at 500 mg/L, the model assumes the beads capture 66 L × 500 mg/L × 30% × 3 = 29.70 g of COD equivalent. Net transfer into six cells is 1.192 g in darkness and 1.258 g under UV. The latter includes 0.127 g assigned to oxidation. The 30% uptake is an assumption. No savings from UV enter the budget.</p><p>The model assumes 0.5% oil by volume before skimming. The 66 L passing through the bead bed has a separate soluble COD assumption. Each pack holds 2 kg of drained wet beads. We would check for leaks, bead damage and iron or titanium residues.</p><p>We would sample both sides of the membrane and test the same beads on fresh liquid. Light and dark trials with and without TiO₂, plus sealed controls, would help separate the effects of light, catalyst and washing. We would vary circulation, lamp spacing and aeration one at a time.</p>
@@ -219,6 +264,7 @@
 <h2 id="life-title">How many times<br> <em>can we reuse a pack?</em></h2>
 <p>We count a reuse when the same beads treat another batch without a top-up. <strong>Two reuses mean three batches</strong>, including the first.</p>
 <p>Our model requires at least <strong>80% of the original adsorption capacity per dry gram</strong> and enough capacity across the whole pack for the next batch.</p>
+<p>Separately, the model assumes 95.09% of usable dry bead mass returns after each wash. We aim to recover more than 98% in trials. Neither figure has been measured. [2, 18]</p>
 <p>Before reusing real beads, we would also check for damage, test for residues and verify that the water meets the same target.</p>
 <a class="text-link" href="#methods">How we compare the washes <span aria-hidden="true">↓</span></a>
 </div>
@@ -231,7 +277,7 @@
 <tr><th scope="row">Faster reaction<span>510 mg/L · Optimistic</span></th><td>1</td><td>2</td></tr>
 </tbody></table>
 <p class="chart-units">Concentrations refer to soluble chemical oxygen demand (COD) entering the bead bed.</p>
-<p class="life-verdict">At the reference load, the model gives the same number of reuses with or without UV. If photocatalysis works faster, the same pack could serve one extra batch at the higher load. Requiring a 1% capacity reserve removes that gain.</p>
+<p class="life-verdict">At 510 mg/L, the original modeled rate gives one reuse with either setting. Only the faster dye-based scenario gives two with UV. Adding a 1% capacity reserve in that scenario brings both settings back to one reuse. [18, 23, 24]</p>
 <p class="life-stage">AI-assisted simulation · No physical trials yet</p>
 <a class="next-wash" href="#research">What we plan to improve <span aria-hidden="true">↑</span></a>
 </div>
@@ -287,38 +333,72 @@
 </div>
 </div></section>
 <section id="compare" aria-labelledby="ax-compare-title" class="ax-block"><div class="ax-inner"><p class="ax-over">Alternatives · Six products</p><h2 id="ax-compare-title">What else could a <em>school buy?</em></h2><p class="ax-summary">A granular activated carbon bed is our closest alternative for dissolved organics. Skimming or a grease separator may be enough for floating oil.</p>
- <table aria-labelledby="ax-compare-title" aria-describedby="ax-caption"><thead><tr><th scope="col">Brand and model</th><th scope="col">Duty and size</th><th scope="col">Price and basis</th><th scope="col">Source</th></tr></thead><tbody><tr><th scope="row">AquaLoop<span>V55</span></th><td>Magnetic carbon bead recovery · 72 L per batch</td><td><b>RMB 13,000</b><small>Proposed system price</small></td><td><a href="#pricing">Cost model [2, 27]</a></td></tr><tr><th scope="row">HHitech<span>PC-10AC-G</span></th><td>10-inch granular carbon cartridge</td><td><b>RMB 89</b><small>One cartridge, housing extra</small></td><td><a href="https://www.instrument.com.cn/netshow/SH100315/H1085529.htm" rel="noopener noreferrer" target="_blank">Catalog [36]</a></td></tr><tr><th scope="row">Pure Water Products<span>bw001</span></th><td>1 ft³ carbon bed · up to 5 US gpm</td><td><b>US$799</b><small>Retail</small></td><td><a href="https://www.purewaterproducts.com/fleck-5600-backwashing-filters/" rel="noopener noreferrer" target="_blank">Retailer [29]</a></td></tr><tr><th scope="row">WECO<span>CCMG-1465</span></th><td>3.5 ft³ of media · up to 13.1 US gpm</td><td><b>US$3,945</b><small>Retail</small></td><td><a href="https://www.wecofilters.com/systems/commercial-water-filters/ccmg-1465.html" rel="noopener noreferrer" target="_blank">Manufacturer [37]</a></td></tr><tr><th scope="row">Aimubote<span>AMTTCY-S-5/T</span></th><td>Grease separation and lift · 5 m³/h</td><td><b>RMB 75,240</b><small>Listed, excluding tax</small></td><td><a href="https://www.engires.com/supplierPrice.html?orgId=1010957&amp;pageNum=1&amp;title=%E5%B9%BF%E5%B7%9E%E8%89%BE%E5%A7%86%E6%B3%A2%E7%89%B9%E7%8E%AF%E4%BF%9D%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&amp;type=68" rel="noopener noreferrer" target="_blank">Price list [28]</a></td></tr><tr><th scope="row">Aimubote<span>AM-WSZ-5</span></th><td>Integrated treatment · 5 m³/day</td><td><b>RMB 110,450</b><small>Listed, excluding tax</small></td><td><a href="https://www.engires.com/supplierPrice.html?orgId=1010957&amp;pageNum=1&amp;title=%E5%B9%BF%E5%B7%9E%E8%89%BE%E5%A7%86%E6%B3%A2%E7%89%B9%E7%8E%AF%E4%BF%9D%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&amp;type=68" rel="noopener noreferrer" target="_blank">Price list [28]</a></td></tr></tbody></table>
- <div class="ax-note"><p id="ax-caption">Catalog prices as recorded on 24 December 2026. A cartridge, a backwashing filter and an integrated plant serve different purposes. Rated water flow cannot predict service life in skimmed food liquid.</p><a href="#pricing">Pilot economics ↓</a></div>
+ <table aria-labelledby="ax-compare-title" aria-describedby="ax-caption"><thead><tr><th scope="col">Brand and model</th><th scope="col">Duty and size</th><th scope="col">Price and basis</th><th scope="col">Source</th></tr></thead><tbody><tr><th scope="row">AquaLoop<span>V55</span></th><td>Magnetic carbon bead recovery · 72 L per batch</td><td><b>RMB 13,000</b><small>Proposed system price</small></td><td><a href="#pricing">Cost model [2, 27]</a></td></tr><tr><th scope="row">HHitech<span>PC-10AC-G</span></th><td>10-inch granular carbon cartridge</td><td><b>RMB 89</b><small>One cartridge, housing extra</small></td><td><a href="https://www.instrument.com.cn/netshow/SH100315/H1085529.htm" rel="noopener noreferrer" target="_blank">Catalog [36]</a></td></tr><tr><th scope="row">Pure Water Products<span>bw001</span></th><td>1 ft³ carbon bed · up to 5 US gpm</td><td><b>US$799</b><small>Retail</small></td><td><a href="https://www.purewaterproducts.com/fleck-5600-backwashing-filters/" rel="noopener noreferrer" target="_blank">Retailer [29]</a></td></tr><tr><th scope="row">WECO<span>CCMG-1465</span></th><td>3.5 ft³ of media · up to 13.1 US gpm</td><td><b>US$3,945</b><small>Retail</small></td><td><a href="https://www.wecofilters.com/ccmg-1465.html" rel="noopener noreferrer" target="_blank">Manufacturer [37]</a></td></tr><tr><th scope="row">Aimubote<span>AMTTCY-S-5/T</span></th><td>Grease separation and lift · 5 m³/h</td><td><b>RMB 75,240</b><small>Listed, excluding tax</small></td><td><a href="https://www.engires.com/supplierPrice.html?orgId=1010957&amp;pageNum=1&amp;title=%E5%B9%BF%E5%B7%9E%E8%89%BE%E5%A7%86%E6%B3%A2%E7%89%B9%E7%8E%AF%E4%BF%9D%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&amp;type=68" rel="noopener noreferrer" target="_blank">Price list [28]</a></td></tr><tr><th scope="row">Aimubote<span>AM-WSZ-5</span></th><td>Integrated treatment · 5 m³/day</td><td><b>RMB 110,450</b><small>Listed, excluding tax</small></td><td><a href="https://www.engires.com/supplierPrice.html?orgId=1010957&amp;pageNum=1&amp;title=%E5%B9%BF%E5%B7%9E%E8%89%BE%E5%A7%86%E6%B3%A2%E7%89%B9%E7%8E%AF%E4%BF%9D%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&amp;type=68" rel="noopener noreferrer" target="_blank">Price list [28]</a></td></tr></tbody></table>
+ <div class="ax-note"><p id="ax-caption">We checked public listings on 25 December 2026. A cartridge, a backwashing filter and an integrated plant serve different purposes. Rated water flow cannot predict service life in skimmed food liquid.</p><a href="#pricing">Pilot economics ↓</a></div>
  <p class="ax-proof"><strong>When would we choose ordinary carbon?</strong> Split the same skimmed liquid, match dry carbon mass, contact time and final filtration, then count staff time, washing, waste and failed runs. If ordinary carbon costs less per liter meeting the same target, we would recommend it.</p>
- <details><summary>How much would ordinary carbon cost?</summary><p>A public buyer in Huludao obtained RMB 12.37/kg on a 50-tonne purchase of granular carbon. A cafeteria would need a local delivered price including spent carbon collection. <a href="https://www.hldggzyjyzx.com.cn/jyxx/003002/003002003/20260608/4304e39a-d85f-46a8-ba60-43fdfa8339d8.html" rel="noopener noreferrer" target="_blank">Award notice [30]</a> · <a href="https://www.epa.gov/sdwa/overview-drinking-water-treatment-technologies" rel="noopener noreferrer" target="_blank">Carbon adsorption [17]</a></p></details></div></section>
-<section id="pricing" aria-labelledby="price-title"><div class="wrap chapter">
+ <details><summary>How much would ordinary carbon cost?</summary><p>A public buyer in Huludao obtained RMB 12.37/kg on a 50-tonne purchase of coal-based granular activated carbon. A cafeteria would need a local delivered price including spent carbon collection. <a href="https://www.hldggzyjyzx.com.cn/jyxx/003002/003002003/20260608/4304e39a-d85f-46a8-ba60-43fdfa8339d8.html" rel="noopener noreferrer" target="_blank">Award notice [30]</a> · <a href="https://hldggzyjyzx.com.cn/jyxx/003002/003002001/20260511/c16a3c52-7beb-45ad-a720-e5bdeaf47d06.html" target="_blank" rel="noopener noreferrer">Tender specification [30]</a> · <a href="https://www.epa.gov/sdwa/overview-drinking-water-treatment-technologies" rel="noopener noreferrer" target="_blank">Carbon adsorption [17]</a></p></details></div></section>
+<div class="bflag">ORIGINAL V55 BUDGET  /  With UV cells and 460 g of dry material　<a href="#b55">See trial costs</a></div><section id="pricing" aria-labelledby="price-title"><div class="wrap chapter">
 <p class="eyebrow">Pilot plan and pricing</p><h2 id="price-title">What would a school <em>pay?</em></h2><p class="standfirst">We have interviewed one cafeteria manager at our school. We have no pilot approval, orders or supply agreements. These figures are estimates for testing the idea.</p>
-<div class="r-public-links"><a href="#delivery">Delivery and margins ↓</a><a href="#evidence">References and model data ↓</a></div><dl class="figures"><div><dt>Complete system</dt><dd class="amount"><span class="currency">RMB </span>13,000</dd><dd>Proposed price with the first filter, six membrane sheets, beads and catalyst.</dd></div>
+<div class="r-public-links"><a href="#supplies55">Batch cost explorer ↓</a><a href="#delivery">Costs to verify ↓</a><a href="#evidence">References and model data ↓</a></div><dl class="figures"><div><dt>Complete system</dt><dd class="amount"><span class="currency">RMB </span>13,000</dd><dd>Proposed price with the first filter, six membrane sheets, beads and catalyst.</dd></div>
 <div><dt>Later, per 2 kg refill</dt><dd class="amount"><span class="currency">RMB </span>753</dd><dd>Proposed price for drained beads. Buyers would need compatible washing and magnetic recovery equipment.</dd></div>
-<div><dt>Per batch at sourcing cost</dt><dd class="amount"><span class="currency">RMB </span>578</dd><dd>Assumes one filter lasts five batches and one bead pack treats three.</dd></div>
-<div><dt>Per batch with refills</dt><dd class="amount"><span class="currency">RMB </span>615</dd><dd>Approximate cost at our proposed refill price. We assume no annual service revenue.</dd></div>
-</dl><div class="r55" id="delivery"><p class="r-kick">Per system · RMB · Estimates [25, 27]</p>
- <h3>From prototype to delivery, add RMB 1,310</h3>
- <p>We propose charging RMB 13,000 with starter supplies. The prototype budget includes machining, packing and inbound freight. A paid installation would also require 16 hours of assembly at RMB 35 per hour, delivery to the school, installation and a warranty reserve.</p>
- <div class="r-add"><div><span>Paid assembly</span><strong>560</strong></div><div><span>Freight to school</span><strong>250</strong></div><div><span>Installation</span><strong>200</strong></div><div><span>Warranty reserve</span><strong>300</strong></div></div>
- <div class="r-case"><div><span>Group purchase · balance per unit</span><b>+344.40</b><small>Build 11,345.60 + 1,310 = 12,655.60<br>13,000 − 12,655.60 = +344.40</small></div>
- <div><span>Separate orders · loss per unit</span><b>−1,584.60</b><small>Build 13,274.60 + 1,310 = 14,584.60<br>13,000 − 14,584.60 = −1,584.60</small></div></div>
- <p class="r-caveat">We have no sales yet. These balances exclude taxes, compliance costs and overhead. A 15% gross margin requires delivered cost at or below RMB 11,050. Both estimates exceed that limit. <a href="assets/03-AquaLoop-V55-References.pdf#page=10" target="_blank" rel="noopener">See the calculation on page 10 ↗</a></p></div>
+<div><dt>Our estimate per batch</dt><dd class="amount"><span class="currency">RMB </span>578</dd><dd>Rounded estimate at assumed sourcing rates. One filter serves five batches and one pack serves three in our model.</dd></div>
+<div><dt>School cost per batch</dt><dd class="amount"><span class="currency">RMB </span>615</dd><dd>Long-run estimate using the proposed refill price. No annual service revenue assumed.</dd></div>
+</dl>
+<div id="supplies55" class="s55-panel" role="region" aria-labelledby="s55-title">
+ <div class="s55-body">
+  <div>
+   <p class="s55-tag">Operating budget · One 72 L batch</p>
+   <h3 id="s55-title">What changes the cost of a batch?</h3>
+   <p>Filters, wash sheets and beads account for nearly 86% of our estimate. Change one assumption to see how much it matters.</p>
+   <label for="s55-case">Choose a scenario</label>
+   <select id="s55-case" aria-controls="s55-result s55-context"><option data-uf="5" data-roll="308" data-yield="10" data-bead="640" data-uses="3" data-note="Five batches per filter, ten usable sheets per roll and three batches per bead pack.">V55 baseline</option><option data-uf="2" data-roll="308" data-yield="10" data-bead="640" data-uses="3" data-note="Replacing the entire filter assembly every two batches would cost RMB 420 ÷ 2 = 210 per batch.">Filter lasts two batches</option><option data-uf="1" data-roll="308" data-yield="10" data-bead="640" data-uses="3" data-note="A fresh assembly for each batch would add RMB 336 to the baseline.">Filter lasts one batch</option><option data-uf="5" data-roll="308" data-yield="9" data-bead="640" data-uses="3" data-note="At nine usable sheets, six cost about RMB 212.53 including the assumed cutting fee.">Nine usable sheets per roll</option><option data-uf="5" data-roll="570" data-yield="10" data-bead="640" data-uses="3" data-note="At the YuanYe listed price, six sheets would cost RMB 349.20 if ten pass inspection per roll. [42]">RMB 570 membrane roll</option><option data-uf="5" data-roll="650" data-yield="10" data-bead="640" data-uses="3" data-note="Using a research-only roll as a comparison gives RMB 397.20 per set, including cutting. [32]">RMB 650 membrane roll</option><option data-uf="5" data-roll="308" data-yield="10" data-bead="640" data-uses="2" data-note="One reuse instead of two raises the bead allowance to RMB 660 ÷ 2 = 330 per batch.">Beads last two batches</option><option data-uf="5" data-roll="308" data-yield="10" data-bead="700" data-uses="3" data-note="The higher sourcing assumption gives (700 + 20) ÷ 3 = RMB 240 per batch. The proposed refill price stays fixed.">RMB 700 bead pack</option></select>
+   <p class="s55-ctx" id="s55-context">Five batches per filter, ten usable sheets per roll and three batches per bead pack.</p>
+  </div>
+  <div class="s55-view" id="s55-result" role="status" aria-atomic="true">
+   <span class="s55-hd">Team estimate per batch · RMB</span>
+   <span class="s55-sum"><span class="s55-amt">577.56</span><span class="s55-diff">Baseline</span></span>
+   <span class="s55-bar" aria-hidden="true"><i style="flex-grow:84.00"></i><i style="flex-grow:192.00"></i><i style="flex-grow:220.00"></i><i style="flex-grow:81.56"></i></span>
+   <span class="s55-vals"><span class="s55-pair"><span>Main filter</span><b>84.00</b></span><span class="s55-pair"><span>Six wash sheets</span><b>192.00</b></span><span class="s55-pair"><span>Beads and disposal</span><b>220.00</b></span><span class="s55-pair"><span>Other allowances</span><b>81.56</b></span></span>
+  </div>
+ </div>
+ <div class="s55-caption"><p>This model spreads purchases over their assumed useful life. It excludes operator labor and outside testing. We have no supplier quote for a complete set or measured service lives. [25–27]</p></div>
+ <details id="uf-evidence"><summary><span>P07</span>Can the main filter last five batches?</summary>
+  <p>We budget RMB 420 for the full assembly with its first cartridge. Replacing the assembly after five batches allocates RMB 84 to each. We still need a separate replacement cartridge quote. Our trial plan calls for up to five batches on each of three assemblies, with checks for flow, filtration and integrity after cleaning. [2, 25, 26]</p>
+  <p><a href="https://www.membrane-solutions.com.cn/uf-column-components" target="_blank" rel="noopener noreferrer">MSFUF4020U [47]</a> matches the proposed 4 m² membrane area. The catalog gives no price. A seller lists the <a href="https://jkqbkj.gys.cn/supply/4070921623.html" target="_blank" rel="noopener noreferrer">UF-4040 [48]</a> at RMB 300 for one, but its flow direction differs and the page lists conflicting areas. The US$35 <a href="https://www.made-in-china.com/showroom/71f090e7427bb013/product-detailrBMEaZbyHmAi/China-4inches-0-03-Micron-Pore-Size-Hollow-Fibre-PVDF-Ultrafiltration-Membrane-UF-300L-H.html" target="_blank" rel="noopener noreferrer">YLUF-0440 [31]</a> has 6 m² and a ten-unit minimum. None confirms the V55 assembly budget.</p>
+  <p><a href="https://doi.org/10.1016/j.jwpe.2014.05.001" target="_blank" rel="noopener noreferrer">Zulaikha et al. (2014) [49]</a> found limited flux recovery after a simple rinse with untreated restaurant wastewater as the feed. Our design filters after adsorption and uses backwashing, so we need our own service tests.</p>
+ </details>
+ <details id="sheet-evidence"><summary><span>R01</span>How does a roll become six wash sheets?</summary>
+  <p>Tianjin University’s materials platform lists the <a href="https://cailiao.tju.edu.cn/tshop/src/Goods/View/goods_id-15691346.html" target="_blank" rel="noopener noreferrer">Shanghai Dibai MD77 [41]</a> at RMB 308 for a 5 m roll of 77 mm, 3.5 kDa regenerated cellulose tubing. We assume ten usable 820 × 70 mm sheets per roll, with leftovers combined across rolls, plus RMB 7.20 per set for cutting.</p>
+  <p><b>308 × 6 ÷ 10 + 7.20 = RMB 192 per set.</b> Both yield and cutting cost await confirmation. The first purchase still requires a whole roll if we cannot buy pre-cut sets. We budget six fresh sheets for every wash, with UV on or off. [25, 26]</p>
+  <p>Other 5 m listings are RMB 570 for <a href="https://www.shyuanye.com/goods-MD3577.html" target="_blank" rel="noopener noreferrer">YuanYe MD3577-5m [42]</a> and RMB 650 for <a href="https://www.s-jbio.com/product/PNOPXD062.html" target="_blank" rel="noopener noreferrer">S-J Bio PXD062-5m [32]</a>, a research-only product. <a href="https://doi.org/10.1016/j.memsci.2005.09.033" target="_blank" rel="noopener noreferrer">Chin et al. (2006) [50]</a> studied polymer damage under UV in contact with TiO₂. We would test transmission, integrity and titanium leakage on the actual sheets.</p>
+ </details>
+ <details id="bead-evidence"><summary><span>S01</span>What would a finished bead pack cost?</summary>
+  <p>We have no price for a finished 2 kg pack of drained wet beads with a central channel. Our internal allowance is RMB 320/kg including shaping, or RMB 640 per pack. With RMB 20 for disposal and three assumed batches, the cost is (640 + 20) ÷ 3 = RMB 220 per batch. All three inputs need verification. [25, 26]</p>
+  <p>At an assumed 23% solids, the pack contains 460 g dry matter. Material listings for <a href="https://www.biomart.cn/infosupply/122471940.htm" target="_blank" rel="noopener noreferrer">magnetite [55]</a>, <a href="https://www.nan-jiang.com/products/syscysj/mkl/2107068.html" target="_blank" rel="noopener noreferrer">sodium alginate [56]</a> and <a href="https://www.biomart.cn/infosupply/122446000.htm" target="_blank" rel="noopener noreferrer">powdered carbon [57]</a> do not price food-derived carbon, tooling, production losses or quality checks. Alginate is a possible binder. A commercial magnetic carbon, <a href="https://cocowork.com/products/special-activated-carbon/zmg/index.html" target="_blank" rel="noopener noreferrer">UES ZMG [53]</a>, uses a different material and bead size.</p>
+  <p><a href="https://doi.org/10.1016/j.biortech.2023.129225" target="_blank" rel="noopener noreferrer">Ben Salem et al. (2023) [51]</a> estimated production costs per dry kilogram for peanut-shell beads used with copper ions. <a href="https://doi.org/10.3390/nano10010170" target="_blank" rel="noopener noreferrer">Yadav et al. (2020) [52]</a> observed mass loss when regenerating dye-loaded beads. Neither study establishes a wet-pack price or three uses in cafeteria wastewater.</p>
+ </details>
+</div>
+<div class="r55" id="delivery"><p class="r-kick">Pricing under review</p><h3>What remains to be priced</h3><p>The proposed RMB 13,000 price includes initial supplies. Our internal prototype budget of RMB 11,346–13,275 covers parts, machining, packing and inbound freight. It assumes students assemble the prototype without cash wages. We have no firm quote for the complete unit.</p><p>Paid assembly, shipping to the school, installation and warranty costs remain unknown. We would time a trial build and request written quotes before setting the selling price. We have no sales records from which to report a profit or loss.</p><p>A 15% gross margin is a planning target. At the proposed price, it would require delivered cost of RMB 11,050 or less. Neither prototype budget meets this target, even before delivery. [25, 27]</p></div>
 <div class="plan-grid"><div><h3>How we would reach the first school</h3><ol><li><span aria-hidden="true">01</span><div><h4>Screen ten cafeterias</h4><p>We would start with our own cafeteria and ask each site for one week of volume records and separate treatment bills. We would check budgets, access to testing, space and whether a 72 L batch fits the kitchen schedule.</p></div></li>
 <li><span aria-hidden="true">02</span><div><h4>Run one supervised comparison in year one</h4><p>We would seek permission to test all three options against the same water quality target, time limit and price ceiling. A written request for a quote would signal interest.</p></div></li>
 <li><span aria-hidden="true">03</span><div><h4>Aim for a first paid installation within three years</h4><p>If the trial meets the school’s targets, we would show nearby schools how the drum recovers beads and what each qualifying liter costs. We would sell and install directly, then return to track cleaning time and refill needs.</p></div></li>
 </ol></div>
-<div><details><summary>What goes into the batch estimate?</summary><p>The main ultrafilter costs RMB 420 ÷ 5 batches = 84 per batch. Six fresh wash sheets cost 6 × 32 = 192. Beads and retirement cost (640 + 20) ÷ 3 = 220. Other expenses add 81.56. [25, 26]</p><p>Other expenses include RMB 0.50 for power, 0.15 for water, 22.22 for waste liquid, 0.68 for catalyst, 45 for bead checks and filter maintenance, and 13 for supplies and disposal. We sum the underlying rates before rounding.</p><p><b>84 + 192 + 220 + 81.56 = RMB 577.56</b> before operator labor and external testing. For 25 treatment batches, 25 × 577.56 = RMB 14,439. Changing the main filter every batch costs 577.56 − 84 + 420 = RMB 913.56. Collection continues. [1, 26]</p></details>
-
-<details><summary>Why sell bead packs later?</summary><p>We would sell complete systems first. Later, sites with compatible washing and recovery equipment could buy a 2 kg pack for RMB 753. Substituting this price for RMB 640 sourcing cost adds (753 − 640) ÷ 3 per batch. That gives about RMB 615.22 per batch. [26, 27]</p><p>At three batches per pack, 200 batches need 67 packs, including the first. The other 66 would generate RMB 49,698 in sales. Subtracting 66 × 640 leaves RMB 7,458 before testing and delivery. We assume no annual service revenue. [27]</p></details>
-<details><summary>Would switching on UV save money?</summary><p>We budget no savings from UV. Both lamp settings use six new membrane sheets. If a pack lasts three batches instead of two, bead and retirement costs fall by 660 ÷ 2 − 660 ÷ 3 = RMB 110 per batch before lamp costs. That cannot cover RMB 192 in sheets if a different wash could safely omit them. [24, 26, 35]</p></details><details id="ax-cost-sources"><summary>Where do the estimates come from?</summary><p>We priced a student build and a separate delivery scenario. Our bill of materials, operating allowances and price calculations are internal estimates dated 24 December 2026 [8, 25–27, 43]. Supplier listings cover individual items only.</p><p>For example, the listed 365 nm emitters cost RMB 6.80 or 8.80 each. We allow RMB 471.60 for six assembled rows of seven emitters. For catalyst, the public listing is RMB 79 per 100 g and we allow RMB 95. The reference materials still need compatibility tests.</p><p>Assumptions per batch include 0.6246 kWh at RMB 0.80/kWh and 30.44 L at RMB 5/m³. The hourly assembly rate and utility rates need local quotes or bills. External laboratory charges must be added to a pilot budget.</p><p><a href="https://www.912688.com/supply/4002104433.html" rel="noopener noreferrer" target="_blank">UV LEDs [38]</a> · <a href="https://www.ehsy.com/product-AFV589" rel="noopener noreferrer" target="_blank">Gauge [39]</a> · <a href="https://huaxuejia.cn/goodsbuy/1734467" rel="noopener noreferrer" target="_blank">TiO₂ [40]</a> · <a href="https://m.yupao.com/s/yp47015/" rel="noopener noreferrer" target="_blank">Assembly listing [41]</a> · <a href="https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202610/t20261025_4917677.html" rel="noopener noreferrer" target="_blank">Wage context [42]</a> · <a href="https://fgw.beijing.gov.cn/bmcx/djcx/jzldj/202110/t20211025_2520169.htm" rel="noopener noreferrer" target="_blank">Electricity [44]</a> · <a target="_blank" rel="noopener noreferrer" href="https://fgw.beijing.gov.cn/bmcx/djcx/jzldj/202003/t20200331_1752796.htm">Water [44]</a> · <a href="https://swj.beijing.gov.cn/zwgk/zfcg/cghtgg/202402/P020240227632617242933.pdf#page=11" rel="noopener noreferrer" target="_blank">Laboratory contract [45]</a></p></details>
-<details><summary>What would it cost to test one system?</summary><p>We seek RMB 17,400 for one unit at one school. We budget RMB 11,400 for equipment, RMB 1,000 for material testing, RMB 2,000 for initial bench trials, RMB 1,000 for the demonstration and RMB 2,000 for contingencies. The high build estimate leaves only RMB 125 in reserve.</p><p>We would pursue a school grant, donated lab time and equipment loans. We would budget separately for 15 full runs across three filters and ask environmental technology companies to help after crediting supplies included in the unit. We would delay assembly if bench tests fail or funding falls short. [2, 8, 25, 27]</p></details>
+<div><details><summary>What goes into the batch estimate?</summary>
+ <p>We budget RMB 420 ÷ 5 = 84 per batch for the main filter assembly. Six fresh wash sheets add an estimated RMB 192 per batch. A bead pack and its disposal add (640 + 20) ÷ 3 = 220. The rest comes to about 81.56. [25, 26, 41]</p>
+ <p>Other allowances include RMB 0.50 for power, 0.15 for water, 22.22 for waste liquid, 0.68 for catalyst, 45 for bead checks and filter maintenance, and 13 for supplies and disposal. We sum the underlying rates before rounding.</p>
+ <p><b>84 + 192 + 220 + 81.56 = RMB 577.56</b> before operator labor and external testing. For 25 batches, 25 × 577.5558467 rounds to RMB 14,439. Changing the entire main filter every batch would cost 577.56 − 84 + 420 = RMB 913.56. The existing collection contract continues. [1, 26]</p>
+ <p>Purchases follow a different schedule. Starting from zero, 25 batches would require five filters, 25 sets of sheets and nine whole bead packs. The proposed system includes the first of each. [26]</p></details>
+ <details><summary>Why sell bead packs later?</summary>
+ <p>We would sell complete systems first. Later, sites with compatible washing and recovery equipment could buy a 2 kg refill. We calculated the proposed price by rounding up RMB 640 ÷ 0.85 to RMB 753. Substituting that price for our sourcing assumption adds (753 − 640) ÷ 3 per batch. Using unrounded costs, the school’s long-run estimate is 577.5558467 + (753 − 640) ÷ 3 ≈ RMB 615.22, before labor and outside tests. [26, 27]</p>
+ <p>In a 200-batch example at three batches per pack, 67 whole packs include one starter pack. The other 66 would generate RMB 49,698 in sales. At the assumed RMB 640 cost, that leaves RMB 7,458 before testing and delivery. Sales are hypothetical. We assume no annual service revenue. [27]</p></details>
+ <details><summary>Would switching on UV save money?</summary><p>We budget no savings from UV. Both lamp settings use six new membrane sheets. If a pack lasts three batches instead of two, bead and retirement costs fall by 660 ÷ 2 − 660 ÷ 3 = RMB 110 per batch before lamp costs. That cannot cover RMB 192 in sheets if a different wash could safely omit them. [24, 26, 35]</p></details><details id="ax-cost-sources"><summary>Where do the estimates come from?</summary><p>We estimated the cost of a student build. Our bill of materials, operating allowances and price calculations are internal estimates dated 24 December 2026 [8, 25–27, 43]. Supplier listings cover individual items only.</p><p>Bare 365 nm emitters are listed at RMB 6.80 for a 60° beam or RMB 8.80 for 120°. Six assembled rows of seven emitters have a separate RMB 471.60 allowance. [38] For TiO₂, the <a href="https://en.beyotime.com/goods.do?lcode=001008008001&amp;method=lcode" target="_blank" rel="noopener noreferrer">Beyotime Y000350-100g [54]</a> catalog value of RMB 95 for 100 g matches our budget. This 10–25 nm grade differs from the 60 nm Macklin product listed at RMB 79. Neither listing establishes activity or membrane retention. [40]</p><p>Assumptions per batch include 0.6246 kWh at RMB 0.80/kWh and 30.44 L at RMB 5/m³. We assume RMB 0.50/L to handle 44.44 L of waste liquid in the maximum-output case. These rates require local quotes and bills. External laboratory charges must be added to a pilot budget.</p><p><a href="https://www.912688.com/supply/4002104433.html" rel="noopener noreferrer" target="_blank">UV LEDs [38]</a> · <a href="https://www.ehsy.com/product-AFV589" rel="noopener noreferrer" target="_blank">Gauge [39]</a> · <a href="https://huaxuejia.cn/goodsbuy/1734467" rel="noopener noreferrer" target="_blank">TiO₂ [40]</a> · <a href="https://fgw.beijing.gov.cn/bmcx/djcx/jzldj/202110/t20211025_2520169.htm" rel="noopener noreferrer" target="_blank">Electricity [44]</a> · <a target="_blank" rel="noopener noreferrer" href="https://fgw.beijing.gov.cn/bmcx/djcx/jzldj/202003/t20200331_1752796.htm">Water [44]</a> · <a href="https://swj.beijing.gov.cn/zwgk/zfcg/cghtgg/202402/P020240227632617242933.pdf#page=11" rel="noopener noreferrer" target="_blank">Laboratory contract [45]</a></p></details>
+<details><summary>What would it cost to test one system?</summary><p>We seek RMB 17,400 for one unit at one school. We budget RMB 11,400 for equipment, RMB 1,000 for material testing, RMB 2,000 for initial bench trials, RMB 1,000 for the demonstration and RMB 2,000 for contingencies. The high build estimate leaves only RMB 125 in reserve.</p><p>We would pursue a school grant, donated lab time and equipment loans. We would budget separately for up to 15 full runs across three filters and ask environmental technology companies to help after crediting supplies included in the unit. We would delay assembly if bench tests fail or funding falls short. [2, 8, 25, 27]</p></details>
 <details><summary>How many cafeterias could use it?</summary><p>China reported <a href="https://www.samr.gov.cn/xw/xwfbt/art/2025/art_8dd5d8d3477f46579428739187fd5575.html">391,000 licensed school cafeterias in 2025</a>. Beijing reported <a href="https://scjgj.beijing.gov.cn/zwxx/mtjj/202501/t20250115_3989360.html">inspections covering 4,318 school cafeterias in 2024</a>. Neither figure measures demand. We would count eligible kitchens and trial requests in our local sample.</p></details>
-<p class="model-credit">Numbers in brackets follow the AquaLoop V55 reference list of 24 December 2026. Parts [25], batch costs [26] and sales scenarios [27] are team estimates. We still need supplier quotes, lifetime tests and evidence of demand.</p></div></div><div id="evidence" class="r55 r-files"><div><p class="r-kick">AquaLoop V55 · 24 December 2026</p>
- <h3>References and model data</h3>
- <p>Check the sources behind the design, compare the light and dark washes and retrace the costs on pages 9 and 10. The data are simulations and estimates. We have yet to test the beads in a working unit.</p></div>
- <div class="r-downloads"><a href="assets/03-AquaLoop-V55-References.pdf" target="_blank" rel="noopener"><span aria-hidden="true">↗</span>References<small>PDF · 15 pages · English</small></a>
- <a href="assets/AquaLoop-V55-Model-Data.zip" download><span aria-hidden="true">↓</span>Selected V55 model data<small>ZIP · 9 CSV tables and a reading guide</small></a></div></div></div></section>
+<p class="model-credit">Numbers in brackets follow the AquaLoop V55 reference list of 25 December 2026. Parts [25], batch costs [26] and sales scenarios [27] are team estimates. We still need supplier quotes, lifetime tests and evidence of demand.</p></div></div><div id="evidence" class="r55 r-files"><div><p class="r-kick">AquaLoop V55 · Supporting files</p>
+ <h3>Check the numbers</h3>
+ <p>Follow the numbered references to product listings and studies. The model files show how our assumptions affect a batch. All performance figures are simulations. We have yet to test the beads or a working unit.</p></div>
+ <div class="r-downloads"><a href="assets/03-AquaLoop-V55-References.pdf?v=20261225c" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span>References<small>PDF · Prices, calculations and research</small></a>
+ <a href="assets/AquaLoop-V55-Model-Data.zip?v=20261225c" download><span aria-hidden="true">↓</span>V55 model data<small>ZIP · Nine CSV files and a reading guide</small></a></div></div></div></section>
 <section id="irrigation" aria-labelledby="reuse-title"><div class="chapter wrap">
 <p class="eyebrow">Optional water reuse</p>
 <h2 id="reuse-title">A path to <em>campus irrigation.</em></h2>
@@ -361,7 +441,7 @@
 <div class="sources-body">
 <div class="credits"><h3>What supports the design</h3>
 <p>Our starting point was a conversation with a school cafeteria manager. The AquaLoop V55 drawings and simulations are from December 2026. We have yet to make the beads or test a working unit.</p>
-<p>This site was created with assistance from OpenAI <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a> and <a href="https://openai.com/codex/" target="_blank" rel="noopener noreferrer">Codex</a> in December 2026.</p>
+<p>OpenAI <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a> and <a href="https://openai.com/codex/" target="_blank" rel="noopener noreferrer">Codex</a> assisted with research, modeling, cost calculations, drafting, translation and website development in December 2026. <a href="assets/03-AquaLoop-V55-References.pdf?v=20261225c#page=3" target="_blank" rel="noopener noreferrer">[20]</a></p>
 </div>
 <div class="refs">
 <details id="methods"><summary>How we compare the washes</summary>
@@ -374,9 +454,9 @@
 <ol>
 <li><a href="https://patents.google.com/patent/US8097185B2/en" target="_blank" rel="noopener noreferrer">Earlier magnetic carbon particles</a><span>Miller, J. D., and Munoz, G. A. (2012). US 8,097,185 B2. Our research question concerns the hollow bead, the separate wash and the decision to reuse a pack.</span></li>
 <li><a href="https://www.spgykj.com/en/article/doi/10.13386/j.issn1002-0306.2018.20.005" target="_blank" rel="noopener noreferrer">Activated carbon from pomelo peel</a><span>Pang, Y. H., et al. (2018). <i>Science and Technology of Food Industry</i>, 39(20), 24–29. The study tested dyes and formaldehyde.</span></li>
-<li><a href="https://pubmed.ncbi.nlm.nih.gov/32563916/" target="_blank" rel="noopener noreferrer">Magnetic biochar for water treatment</a><span>Liyanage, A. S., et al. (2020). <i>Chemosphere</i>, 258, 127336. The authors used Douglas fir carbon and tested pharmaceuticals.</span></li>
-<li><a href="https://pubmed.ncbi.nlm.nih.gov/33511528/" target="_blank" rel="noopener noreferrer">Light-assisted carbon regeneration</a><span>Moles, S., et al. (2021). <i>Environmental Science and Pollution Research</i>, 28, 24167–24179. They mixed powdered carbon and titanium dioxide. Our design keeps them apart.</span></li>
-<li><a href="https://www.mdpi.com/2077-0375/15/6/176" target="_blank" rel="noopener noreferrer">Membrane fouling in oily wastewater</a><span>Al-Muraisy, S. A. A., et al. (2025). <i>Membranes</i>, 15(6), 176. The study compared filters for palm oil mill wastewater.</span></li>
+<li><a href="https://doi.org/10.1016/j.chemosphere.2020.127336" target="_blank" rel="noopener noreferrer">Magnetic biochar for water treatment</a><span>Liyanage, A. S., et al. (2020). <i>Chemosphere</i>, 258, 127336. The authors used Douglas fir carbon and tested pharmaceuticals.</span></li>
+<li><a href="https://doi.org/10.1007/s11356-021-12542-4" target="_blank" rel="noopener noreferrer">Light-assisted carbon regeneration</a><span>Moles, S., et al. (2021). <i>Environmental Science and Pollution Research</i>, 28, 24167–24179. They mixed powdered carbon and titanium dioxide. Our design keeps them apart.</span></li>
+<li><a href="https://doi.org/10.3390/membranes15060176" target="_blank" rel="noopener noreferrer">Membrane fouling in oily wastewater</a><span>Al-Muraisy, S. A. A., et al. (2025). <i>Membranes</i>, 15(6), 176. The study compared filters for palm oil mill wastewater.</span></li>
 <li><a href="https://patents.google.com/patent/US10987653B2/en" target="_blank" rel="noopener noreferrer">A different approach to carbon regeneration</a><span>Zhao, D., and Liu, W. (2021). US 10,987,653 B2, Example 25, Figure 33. Their catalyst was attached to the carbon. Our design keeps it in a separate membrane cell.</span></li>
 <li><a href="https://doi.org/10.1016/j.jphotochem.2006.03.028" target="_blank" rel="noopener noreferrer">Evidence for the faster reaction scenario</a><span>Sioi, M., et al. (2006). <i>Journal of Photochemistry and Photobiology A</i>, 184, 18–25. The study used a synthetic dye solution. Equation 2 and Table 2 informed our sensitivity test.</span></li>
 </ol></details>
@@ -387,7 +467,7 @@
 </div></div>
 </section>
 </main>
-<footer><div class="wrap foot"><a class="brand" href="#overview"><svg aria-hidden="true"><use href="#rings"/></svg>AquaLoop</a><div class="foot-pages"><a href="#evidence">References &amp; data</a><a href="#specs">Specifications</a><a href="#irrigation">Water reuse</a><a href="#sources">Sources &amp; credits</a></div><a href="#overview">Back to top</a></div></footer>
+<footer><div class="wrap foot"><a class="brand" href="#overview"><svg aria-hidden="true"><use href="#rings"/></svg>AquaLoop</a><div class="foot-pages"><a href="#evidence">References and data</a><a href="#specs">Specifications</a><a href="#irrigation">Water reuse</a><a href="#sources">Sources &amp; credits</a></div><a href="#overview">Back to top</a></div></footer>
 <dialog id="model" aria-labelledby="modelTitle">
 <div class="dialog-top"><h2 id="modelTitle">AquaLoop V55 in 3D</h2><button class="icon-btn" data-close aria-label="Close 3D viewer"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></div>
 <div role="group" class="modes" aria-label="Assembly views"></div>
@@ -400,4 +480,18 @@
 <button id="more" class="icon-btn" aria-label="Zoom in"><svg class="icon"><use href="#plus"/></svg></button></div>
 <button type="button" class="reveal" id="reveal" hidden>Show layers</button><div class="drag" role="status">Loading model…</div></div>
 <p id="label"></p></dialog>
-</body></html>
+<script>
+(()=>{let id=k=>document.getElementById(k),cn=!!+id('b55').dataset.cn,fmt=(n)=>n.toFixed(2);
+function go(){
+let low=+id("bcapacity").value===0,fragile=+id("baging").value===1,m=low?1:fragile?2:3;
+let shell=+id("bsource").value===1,stress=+id('bfail').value===1,p=shell?231.6354881747:367.5178411158;
+let packs=stress?8:7,good=stress?19:20,fee=stress?.65:.5,water=stress?1230:1020,uf=stress?2310:1680;
+if(stress)p+=23.7941176471*.15;
+let ac=n=>(74.09958*20+fee*water+uf+(p+20)*n)/good;
+let effort=ac(Math.max(Math.ceil(20/m),packs));
+id('buses').textContent=m;id("bloss").textContent=fragile?"7.79%":"0 / 180";
+id('bpack').textContent='¥'+fmt(p);id('bcost').textContent='¥'+fmt(ac(packs));
+id('bdyn').textContent=cn?'如果按左侧模型寿命换包，至少开 '+Math.max(Math.ceil(20/m),packs)+' 包，每合格批约 ¥'+fmt(effort)+'。':'Applying the modeled lifetime requires at least '+Math.max(Math.ceil(20/m),packs)+' packs, or ¥'+fmt(effort)+' per qualifying batch.';
+id('bwhy').textContent=cn?(low?'容量先失效，第二批前需换包。':fragile?'第二次过鼓的干重损失超过试验门槛。':'只有容量和回装模型通过，水质和实际寿命仍待测。'):(low?'Capacity runs out before the second batch.':fragile?'Dry mass loss blocks a third use.':'Only capacity and assumed handling pass. Water quality and lifetime still need testing.');
+}for(let e of document.querySelectorAll('#b55 select'))e.addEventListener('change',go);go()})()
+</script></body></html>
